@@ -1,0 +1,45 @@
+{
+  "method": "Controlled Page Visibility API input, document.hidden temporarily overridden in the test only; NOT a native background-tab measurement",
+  "before": {
+    "fps": null,
+    "frameTime": null,
+    "stars": 110,
+    "dust": 50,
+    "particles": 160,
+    "backend": "WebGL 1 · FBM fields",
+    "dpr": 1,
+    "renderDpr": 1,
+    "width": 940,
+    "height": 620,
+    "status": "Background tab",
+    "frames": 40
+  },
+  "after": {
+    "fps": null,
+    "frameTime": null,
+    "stars": 110,
+    "dust": 50,
+    "particles": 160,
+    "backend": "WebGL 1 · FBM fields",
+    "dpr": 1,
+    "renderDpr": 1,
+    "width": 940,
+    "height": 620,
+    "status": "Background tab",
+    "frames": 40
+  },
+  "resumed": {
+    "fps": null,
+    "frameTime": null,
+    "stars": 110,
+    "dust": 50,
+    "particles": 160,
+    "backend": "WebGL 1 · FBM fields",
+    "dpr": 1,
+    "renderDpr": 1,
+    "width": 940,
+    "height": 620,
+    "status": "Running",
+    "frames": 51
+  }
+}

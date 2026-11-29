@@ -1,0 +1,14 @@
+{
+  "fps": 61.5,
+  "frameTime": 16.27,
+  "stars": 110,
+  "dust": 50,
+  "particles": 160,
+  "backend": "Canvas 2D fallback",
+  "dpr": 1,
+  "renderDpr": 1,
+  "width": 940,
+  "height": 620,
+  "status": "Running",
+  "frames": 42
+}

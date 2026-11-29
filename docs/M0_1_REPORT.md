@@ -1,3 +1,5 @@
+> Historical report retained. Superseded by M0_1_RECOVERY_REPORT.md and M1_1_REPORT.md after the Owner-authorized verification recovery.
+
 # M0.1 修复报告 — 验收 gate 尚未通过
 
 日期：2026-11-28（America/New_York）。M0 有条件批准已记录。本轮仅完成 M0.1 工程修复与可执行验证；五个精确 viewport 的浏览器证据仍阻塞，依 Owner 新 brief §2.4 停止，未进入 M1.1。

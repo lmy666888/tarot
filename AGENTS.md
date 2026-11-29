@@ -1,7 +1,7 @@
 # Tarot — durable engineering instructions
 
 ## Scope and authority
-Read docs/MASTER_PROMPT.txt (unaltered Owner brief), docs/DECISIONS.md and docs/ROADMAP.md before work. Owner instructions override this file. Current authorization: Owner conditionally approved M0; execute M0.1 remediation first, then M1.1 only after functional gate passes without further approval. If M0.1 remains blocking, stop and report. M1.2–M8 are NOT authorized. Read docs/M0_CONDITIONAL_APPROVAL_M1_LAB.txt. Do not treat a passing integrity test as milestone or visual approval.
+Read docs/MASTER_PROMPT.txt (unaltered Owner brief), docs/DECISIONS.md and docs/ROADMAP.md before work. Owner instructions override this file. Current status: M0.1 exact viewport gate PASSED using independent Playwright Chromium. Full M1.1 has been implemented and is awaiting Owner visual review; do not enter M1.2–M8. Final preset/style belongs to Owner. Read docs/M0_CONDITIONAL_APPROVAL_M1_LAB.txt and docs/VERIFICATION_RECOVERY_AUTHORIZATION.txt. Independent project-local Playwright Chromium is explicitly authorized; exact viewport gate must use CSS dimensions, DPR 1 and unscaled PNGs, never rely solely on IAB. Do not treat a passing integrity test as milestone or visual approval.
 
 ## Isolation
 Only modify this independent repository /Users/mingyi/Projects/tarot. Never modify sibling snowmate, vibelearning-ai or other projects. Independent Git, dependencies, environment, server and deployment. No remote repository, public deployment or paid API calls without separate Owner authorization. No secrets in source or browser bundles. Do not use any sibling node_modules, virtualenv, browser installation or assets.
@@ -25,4 +25,14 @@ Each milestone: inspect, scope, propose, implement only that stage, test, real-b
 python3 -m venv .venv; .venv/bin/python -m pip install -r requirements.txt
 npm run audit:assets — integrity; npm run audit:release — intentionally fails until licensing verified.
 npm test — integrity/gate regression tests. npm run assets:build — lossless rebuild from protected originals.
-npm run preview:audit — loopback-only audit viewer on 4317, no product UI. Stop server after QA.
+npm run preview:audit — loopback-only audit viewer on 4317, no product UI. Owner now requests leaving the local preview running for M1.1 handoff when supported.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->

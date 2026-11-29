@@ -1,0 +1,22 @@
+{
+  "requested": {
+    "width": 1280,
+    "height": 720
+  },
+  "innerWidth": 1280,
+  "innerHeight": 720,
+  "clientWidth": 1280,
+  "clientHeight": 720,
+  "dpr": 1,
+  "visualViewport": {
+    "width": 1280,
+    "height": 720,
+    "scale": 1
+  },
+  "screenshot": {
+    "pixelWidth": 1280,
+    "pixelHeight": 720
+  },
+  "browserVersion": "159.0.8154.6",
+  "playwrightVersion": "1.65.1"
+}

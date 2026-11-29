@@ -1,0 +1,19 @@
+npm notice run tarot@0.0.0 test:e2e
+npm notice run PLAYWRIGHT_BROWSERS_PATH=.local/browsers playwright test design-lab.spec.ts
+
+Running 10 tests using 1 worker
+
+(node:5565) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/e2e/design-lab.spec.ts:8:31 › three visual directions and clean preview at 1440 (6.2s)
+  ✓   2 tests/e2e/design-lab.spec.ts:8:31 › three visual directions and clean preview at 390 (5.2s)
+  ✓   3 tests/e2e/design-lab.spec.ts:17:29 › design lab responsive layout 1920 (1.5s)
+  ✓   4 tests/e2e/design-lab.spec.ts:17:29 › design lab responsive layout 1440 (1.3s)
+  ✓   5 tests/e2e/design-lab.spec.ts:17:29 › design lab responsive layout 1280 (1.2s)
+  ✓   6 tests/e2e/design-lab.spec.ts:17:29 › design lab responsive layout 768 (1.2s)
+  ✓   7 tests/e2e/design-lab.spec.ts:17:29 › design lab responsive layout 390 (1.1s)
+  ✓   8 tests/e2e/design-lab.spec.ts:18:1 › live controls, draft switching, save, export and validated import (1.8s)
+  ✓   9 tests/e2e/design-lab.spec.ts:29:1 › pause, reduced motion, particle scaling and background visibility (2.0s)
+  ✓  10 tests/e2e/design-lab.spec.ts:37:1 › WebGL unavailable fallback, context loss and clean recovery (3.8s)
+
+  10 passed (25.6s)

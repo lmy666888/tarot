@@ -1,0 +1,29 @@
+npm notice run tarot@0.0.0 test:e2e
+npm notice run PLAYWRIGHT_BROWSERS_PATH=.local/browsers playwright test
+
+Running 20 tests using 1 worker
+
+(node:6707) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/e2e/audit-responsive.spec.ts:4:30 › exact viewport and complete audit 1920x1080 (959ms)
+  ✓   2 tests/e2e/audit-responsive.spec.ts:4:30 › exact viewport and complete audit 1440x900 (819ms)
+  ✓   3 tests/e2e/audit-responsive.spec.ts:4:30 › exact viewport and complete audit 1280x720 (822ms)
+  ✓   4 tests/e2e/audit-responsive.spec.ts:4:30 › exact viewport and complete audit 768x1024 (1.3s)
+  ✓   5 tests/e2e/audit-responsive.spec.ts:4:30 › exact viewport and complete audit 390x844 (1.2s)
+  ✓   6 tests/e2e/design-lab.spec.ts:8:31 › three visual directions and clean preview at 1440 (6.1s)
+  ✓   7 tests/e2e/design-lab.spec.ts:8:31 › three visual directions and clean preview at 390 (5.2s)
+  ✓   8 tests/e2e/design-lab.spec.ts:17:29 › design lab responsive layout 1920 (1.5s)
+  ✓   9 tests/e2e/design-lab.spec.ts:17:29 › design lab responsive layout 1440 (1.3s)
+  ✓  10 tests/e2e/design-lab.spec.ts:17:29 › design lab responsive layout 1280 (1.2s)
+  ✓  11 tests/e2e/design-lab.spec.ts:17:29 › design lab responsive layout 768 (1.2s)
+  ✓  12 tests/e2e/design-lab.spec.ts:17:29 › design lab responsive layout 390 (1.1s)
+  ✓  13 tests/e2e/design-lab.spec.ts:18:1 › live controls, draft switching, save, export and validated import (1.8s)
+  ✓  14 tests/e2e/design-lab.spec.ts:30:1 › pause, reduced motion, particle scaling (2.0s)
+  ✓  15 tests/e2e/design-lab.spec.ts:38:1 › WebGL unavailable fallback, context loss and clean recovery (3.8s)
+  ✓  16 tests/e2e/reliability.spec.ts:4:1 › every layer toggle is real, Canvas unavailable stays usable, and keyboard can exit clean mode (2.8s)
+  ✓  17 tests/e2e/reliability.spec.ts:17:1 › navigation teardown clears animation work across repeated visits (3.8s)
+  ✓  18 tests/e2e/reliability.spec.ts:25:1 › controlled Page Visibility input stops and restarts the single animation loop (1.8s)
+  ✓  19 tests/e2e/reliability.spec.ts:32:1 › touch emulation can switch presets and inspect the original card without drawing (1.1s)
+  ✓  20 tests/e2e/reliability.spec.ts:35:1 › paused Canvas fallback still updates edited field parameters (1.7s)
+
+  20 passed (42.0s)

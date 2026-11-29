@@ -1,0 +1,653 @@
+{
+  "method": "Sequential quiet run; verified actual selected preset; 3 diagnostic samples per preset after settling; FPS and frame time are rendered frame cadence on rAF, capped near 60, not GPU timers. Native macOS arm64; headed vs headless distinguished. No physical phone/heap/GPU timings.",
+  "results": [
+    {
+      "environment": "Headless Chromium",
+      "device": "macOS desktop viewport",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "browserVersion": "159.0.8154.6",
+      "preset": "gothic",
+      "samples": [
+        {
+          "fps": 41.6,
+          "frameTime": 24.01,
+          "stars": 110,
+          "dust": 50,
+          "particles": 160,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 151
+        },
+        {
+          "fps": 42,
+          "frameTime": 23.81,
+          "stars": 110,
+          "dust": 50,
+          "particles": 160,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 186
+        },
+        {
+          "fps": 42.9,
+          "frameTime": 23.33,
+          "stars": 110,
+          "dust": 50,
+          "particles": 160,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 221
+        }
+      ]
+    },
+    {
+      "environment": "Headless Chromium",
+      "device": "macOS desktop viewport",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "browserVersion": "159.0.8154.6",
+      "preset": "astral",
+      "samples": [
+        {
+          "fps": 42.9,
+          "frameTime": 23.33,
+          "stars": 210,
+          "dust": 80,
+          "particles": 290,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 293
+        },
+        {
+          "fps": 42.9,
+          "frameTime": 23.33,
+          "stars": 210,
+          "dust": 80,
+          "particles": 290,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 328
+        },
+        {
+          "fps": 42.5,
+          "frameTime": 23.53,
+          "stars": 210,
+          "dust": 80,
+          "particles": 290,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 362
+        }
+      ]
+    },
+    {
+      "environment": "Headless Chromium",
+      "device": "macOS desktop viewport",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "browserVersion": "159.0.8154.6",
+      "preset": "golden",
+      "samples": [
+        {
+          "fps": 40.8,
+          "frameTime": 24.51,
+          "stars": 70,
+          "dust": 90,
+          "particles": 160,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 430
+        },
+        {
+          "fps": 42,
+          "frameTime": 23.81,
+          "stars": 70,
+          "dust": 90,
+          "particles": 160,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 465
+        },
+        {
+          "fps": 42,
+          "frameTime": 23.81,
+          "stars": 70,
+          "dust": 90,
+          "particles": 160,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 500
+        }
+      ]
+    },
+    {
+      "environment": "Headless Chromium",
+      "device": "Emulated mobile CSS viewport, DPR 2; not a physical phone",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "browserVersion": "159.0.8154.6",
+      "preset": "gothic",
+      "samples": [
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 42,
+          "dust": 19,
+          "particles": 61,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 188
+        },
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 42,
+          "dust": 19,
+          "particles": 61,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 237
+        },
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 42,
+          "dust": 19,
+          "particles": 61,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 286
+        }
+      ]
+    },
+    {
+      "environment": "Headless Chromium",
+      "device": "Emulated mobile CSS viewport, DPR 2; not a physical phone",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "browserVersion": "159.0.8154.6",
+      "preset": "astral",
+      "samples": [
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 80,
+          "dust": 30,
+          "particles": 110,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 384
+        },
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 80,
+          "dust": 30,
+          "particles": 110,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 433
+        },
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 80,
+          "dust": 30,
+          "particles": 110,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 482
+        }
+      ]
+    },
+    {
+      "environment": "Headless Chromium",
+      "device": "Emulated mobile CSS viewport, DPR 2; not a physical phone",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "browserVersion": "159.0.8154.6",
+      "preset": "golden",
+      "samples": [
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 27,
+          "dust": 34,
+          "particles": 61,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 580
+        },
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 27,
+          "dust": 34,
+          "particles": 61,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 629
+        },
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 27,
+          "dust": 34,
+          "particles": 61,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 677
+        }
+      ]
+    },
+    {
+      "environment": "Headed Chromium",
+      "device": "macOS desktop viewport",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "browserVersion": "159.0.8154.6",
+      "preset": "gothic",
+      "samples": [
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 110,
+          "dust": 50,
+          "particles": 160,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 186
+        },
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 110,
+          "dust": 50,
+          "particles": 160,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 235
+        },
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 110,
+          "dust": 50,
+          "particles": 160,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 283
+        }
+      ]
+    },
+    {
+      "environment": "Headed Chromium",
+      "device": "macOS desktop viewport",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "browserVersion": "159.0.8154.6",
+      "preset": "astral",
+      "samples": [
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 210,
+          "dust": 80,
+          "particles": 290,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 381
+        },
+        {
+          "fps": 58.1,
+          "frameTime": 17.2,
+          "stars": 210,
+          "dust": 80,
+          "particles": 290,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 428
+        },
+        {
+          "fps": 59.7,
+          "frameTime": 16.75,
+          "stars": 210,
+          "dust": 80,
+          "particles": 290,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 476
+        }
+      ]
+    },
+    {
+      "environment": "Headed Chromium",
+      "device": "macOS desktop viewport",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "browserVersion": "159.0.8154.6",
+      "preset": "golden",
+      "samples": [
+        {
+          "fps": 59.4,
+          "frameTime": 16.84,
+          "stars": 70,
+          "dust": 90,
+          "particles": 160,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 621
+        },
+        {
+          "fps": 59.4,
+          "frameTime": 16.84,
+          "stars": 70,
+          "dust": 90,
+          "particles": 160,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 669
+        },
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 70,
+          "dust": 90,
+          "particles": 160,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 1,
+          "renderDpr": 1,
+          "width": 1100,
+          "height": 760,
+          "status": "Running",
+          "frames": 718
+        }
+      ]
+    },
+    {
+      "environment": "Headed Chromium",
+      "device": "Emulated mobile CSS viewport, DPR 2; not a physical phone",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "browserVersion": "159.0.8154.6",
+      "preset": "gothic",
+      "samples": [
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 42,
+          "dust": 19,
+          "particles": 61,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 171
+        },
+        {
+          "fps": 59.4,
+          "frameTime": 16.84,
+          "stars": 42,
+          "dust": 19,
+          "particles": 61,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 219
+        },
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 42,
+          "dust": 19,
+          "particles": 61,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 268
+        }
+      ]
+    },
+    {
+      "environment": "Headed Chromium",
+      "device": "Emulated mobile CSS viewport, DPR 2; not a physical phone",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "browserVersion": "159.0.8154.6",
+      "preset": "astral",
+      "samples": [
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 80,
+          "dust": 30,
+          "particles": 110,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 366
+        },
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 80,
+          "dust": 30,
+          "particles": 110,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 415
+        },
+        {
+          "fps": 59.4,
+          "frameTime": 16.84,
+          "stars": 80,
+          "dust": 30,
+          "particles": 110,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 463
+        }
+      ]
+    },
+    {
+      "environment": "Headed Chromium",
+      "device": "Emulated mobile CSS viewport, DPR 2; not a physical phone",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "browserVersion": "159.0.8154.6",
+      "preset": "golden",
+      "samples": [
+        {
+          "fps": 60,
+          "frameTime": 16.67,
+          "stars": 27,
+          "dust": 34,
+          "particles": 61,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 560
+        },
+        {
+          "fps": 59.4,
+          "frameTime": 16.84,
+          "stars": 27,
+          "dust": 34,
+          "particles": 61,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 657
+        },
+        {
+          "fps": 58.1,
+          "frameTime": 17.2,
+          "stars": 27,
+          "dust": 34,
+          "particles": 61,
+          "backend": "WebGL 1 · FBM fields",
+          "dpr": 2,
+          "renderDpr": 1.25,
+          "width": 390,
+          "height": 690,
+          "status": "Running",
+          "frames": 704
+        }
+      ]
+    }
+  ]
+}

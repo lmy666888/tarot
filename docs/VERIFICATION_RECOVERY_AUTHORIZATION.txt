@@ -1,0 +1,452 @@
+# M0.1 Verification Recovery & M1.1 Execution Authorization
+
+## 0. Owner Decision
+
+已完整审阅 M0.1_REPORT.md 和 M1_1_STATUS.md。
+
+接受 M0.1 已完成的工程成果：
+
+- Commit: `083fc9fcf8baff79ebc4bb9759cb38ba36b80d1a`
+- 12 项自动化测试通过。
+- 81 个原始文件 SHA-256 不变。
+- 243 个派生资源。
+- 素材质量分级。
+- 响应式图片容器修复。
+- 独立授权登记。
+- WebP 有损与无损比较。
+- 非破坏性素材处理流程。
+
+当前不需要重新执行素材整理、重新设计审计页面或重新生成全部派生资源。
+
+M0.1 唯一需要优先解除的开发阻塞是精确 viewport 浏览器验收。
+
+本次明确授权：
+
+1. 自主诊断浏览器测试基础设施。
+2. 在 Tarot 独立仓库中安装必要的开发测试依赖。
+3. 使用独立 Playwright Chromium 完成浏览器验收。
+4. 在 M0.1 gate 通过后直接实施完整 M1.1。
+5. 不需要在 M0.1 与 M1.1 之间再次申请 Owner 批准。
+
+不得进入 M1.2–M8。
+
+---
+
+## 1. Root Cause Hypothesis
+
+M0.1 报告存在明确的数学关联：
+
+- 1920 / 3.72 ≈ 516
+- 1440 / 3.72 ≈ 387
+- 1280 / 3.72 ≈ 344
+- 768 / 3.72 ≈ 206
+- 390 / 3.72 ≈ 105
+
+实际报告 DPR：
+
+`3.7200000286`
+
+这表明 Codex IAB 的 viewport 控制很可能存在 Physical Pixel 与 CSS Pixel 的转换问题。
+
+这是待验证假设，不是已经确认的内部根因。
+
+不允许为了修复浏览器工具问题而修改产品的正常 CSS 布局逻辑。
+
+禁止：
+
+- CSS 反向缩放。
+- 人工拉伸截图。
+- 修改截图文件尺寸冒充真实 viewport。
+- 修改 macOS 全局显示设置。
+- 修改 IAB 内部实现。
+- 绕过浏览器安全控制。
+- 将未通过的验收标记为通过。
+
+---
+
+## 2. Independent Playwright Test Infrastructure
+
+停止将 Codex IAB 作为精确 viewport 验收的唯一渠道。
+
+优先使用独立 Playwright Chromium。
+
+允许在当前 Tarot 项目中安装 `@playwright/test` 作为开发依赖，并安装其正常支持的 Chromium 浏览器。
+
+例如：
+
+```bash
+npm install -D @playwright/test
+npx playwright install chromium
+```
+
+如果已有等价测试依赖，优先复用，不重复安装。
+
+建立可复跑的 Playwright 配置及测试脚本。
+
+建议：
+
+```text
+playwright.config.ts
+tests/e2e/audit-responsive.spec.ts
+tests/e2e/helpers/viewport.ts
+```
+
+文件名可以根据现有项目结构调整。
+
+使用：
+
+- Headless Chromium。
+- 独立 Browser Context。
+- 显式 viewport。
+- deviceScaleFactor: 1。
+- screenshot scale: css。
+- fullPage: false。
+- 正常浏览器缩放比例。
+
+不要依赖宿主机物理显示器分辨率。
+
+桌面与移动端 CSS viewport 验收必须分别创建独立 Browser Context。
+
+移动设备 touch、isMobile 和 DPR 的真实性测试可作为额外测试，不替代精确 CSS viewport gate。
+
+---
+
+## 3. Browser Infrastructure Preflight
+
+在打开实际审计页面之前，先使用最小测试页面验证浏览器基础设施。
+
+针对每个 viewport 记录：
+
+- Requested width。
+- Requested height。
+- window.innerWidth。
+- window.innerHeight。
+- document.documentElement.clientWidth。
+- document.documentElement.clientHeight。
+- window.devicePixelRatio。
+- visualViewport.width。
+- visualViewport.height。
+- visualViewport.scale。
+- Actual screenshot pixel width。
+- Actual screenshot pixel height。
+- Browser version。
+- Playwright version。
+
+目标尺寸：
+
+- 1920 × 1080
+- 1440 × 900
+- 1280 × 720
+- 768 × 1024
+- 390 × 844
+
+只有当真实 CSS viewport 与请求尺寸完全一致，并且 viewport 截图的 CSS 像素尺寸正确时，才认为测试基础设施通过。
+
+注意正常滚动条可能影响 documentElement.clientWidth，不应将其与 window.innerWidth 的语义混淆。
+
+如果独立 Chromium 无法启动，按以下顺序排查：
+
+1. Playwright 浏览器安装状态。
+2. 当前 Node 版本兼容性。
+3. 浏览器可执行文件与权限。
+4. 本地测试服务器状态。
+5. Browser Context 配置。
+6. 使用正常受支持的其他浏览器后端，例如 Playwright WebKit。
+
+允许使用正常的项目依赖安装与浏览器测试工具。
+
+不允许关闭系统安全保护或绕过权限审批。
+
+不要因为第一个工具失败就立即结束任务。
+
+---
+
+## 4. M0.1 Responsive Acceptance Gate
+
+浏览器基础设施通过后，打开真实的：
+
+`http://127.0.0.1:4317/audit.html`
+
+测试全部五个规定尺寸。
+
+必须验证：
+
+### Layout
+
+- 无非预期 horizontal overflow。
+- 无非预期图片裁切。
+- 图片保持原始宽高比。
+- 卡牌名称与罗马数字未被容器遮挡。
+- 图片容器不会被长文本撑破。
+- 所有响应式 grid 正常布局。
+
+### Asset Integrity
+
+- 全部 81 个素材加载成功。
+- 全部 81 个素材可成功 decode。
+- 78 张牌映射保持正确。
+- 243 个派生文件仍通过现有测试。
+- 原始 81 个文件 SHA-256 保持不变。
+
+### Visual Evidence
+
+每个规定尺寸提供：
+
+- 原始 viewport PNG 截图。
+- 对应实际 viewport JSON。
+- 图片加载与布局检查结果。
+
+由于审计页包含大量素材，还应提供：
+
+- 页面滚动至中部的截图。
+- 页面滚动至底部的截图。
+- 代表性高、中、低分辨率牌面的完整显示证据。
+
+不要使用首页截图证明整个长页面都已完成视觉检查。
+
+允许额外生成 full-page 截图，但必须明确区分其尺寸与 viewport 截图。
+
+新增自动化测试必须能够由单一命令复跑，例如：
+
+`npm run test:e2e`
+
+现有 `npm test` 必须继续通过。
+
+如果所有功能验收通过，更新 M0.1 状态并进入 M1.1。
+
+不需要再次请求 Owner 批准。
+
+---
+
+## 5. M1.1 — Atmospheric Rendering Engine
+
+M0.1 gate 通过后，立即执行此前 Owner 已批准的完整 M1.1 brief。
+
+此前 M1.1 的全部要求继续有效，不得因本次修复指令而缩减。
+
+核心交付：
+
+- `/design-lab`
+- Atmosphere Engine
+- Original Background Layer
+- Dark Matter Layer
+- Nebula Layer
+- Starfield Layer
+- Golden Dust Layer
+- Sacred Geometry Layer
+- Lighting Layer
+- Parallax Controller
+- Vignette Layer
+
+必须使用 Owner 已提供的原始背景素材作为视觉基础。
+
+不得擅自替换原始背景、卡背或装饰素材。
+
+本阶段目标是高质量、电影级、具有欧洲中世纪神秘主义艺术风格的动态背景。
+
+不是普通 SaaS 网站。
+
+不是廉价紫色渐变背景。
+
+不是简单的粒子特效模板。
+
+不是仅用于演示技术能力的 WebGL Demo。
+
+必须优先考虑真实艺术效果、空间纵深、层次关系和整体氛围。
+
+---
+
+## 6. Rendering Technology Decision
+
+允许自主评估：
+
+- CSS。
+- Canvas 2D。
+- WebGL。
+- GLSL Shader。
+- Hybrid Rendering。
+
+根据真实视觉质量、性能、维护成本决定实现方案。
+
+不要为了技术复杂度引入不必要的框架。
+
+如果使用 WebGL Shader 实现暗物质：
+
+- 优先考虑连续噪声场。
+- 可评估 FBM。
+- 可评估 Domain Warping。
+- 具有自然缓慢的流体运动。
+- 避免明显平铺与机械循环。
+- 保留原始背景的可辨认性。
+- 提供低性能设备降级策略。
+
+所有动态效果必须在真实运行页面中实现。
+
+---
+
+## 7. Interactive Visual Design Lab
+
+实现三个可切换、可实时调整的视觉预设：
+
+### Gothic Sanctuary
+
+深黑、暗金、庄严、哥特式神秘主义。
+
+### Astral Abyss
+
+深邃宇宙、暗物质、深蓝紫色、星尘与空间纵深。
+
+### Golden Arcana
+
+古典鎏金、神圣几何、占星圆环、精细金属光泽。
+
+所有预设共享同一个渲染引擎与配置体系。
+
+控制面板必须支持此前 brief 中的全部参数，包括：
+
+- Background。
+- Dark Matter。
+- Nebula。
+- Starfield。
+- Golden Dust。
+- Sacred Geometry。
+- Parallax。
+- Global Lighting。
+
+支持：
+
+- 实时调整。
+- Reset。
+- 保存配置。
+- JSON 导入。
+- JSON 导出。
+- Copy configuration。
+- Preset switching。
+- Clean Preview。
+- Card Preview。
+- Content Preview。
+- Mobile Preview。
+- Pause animation。
+
+参数必须真实控制渲染结果。
+
+不得提供无实际效果的装饰性控制器。
+
+---
+
+## 8. Performance and Reliability
+
+针对 Owner 的 macOS arm64 开发环境及常见移动设备进行验证。
+
+必须实现：
+
+- 动态粒子预算。
+- 移动端降级。
+- prefers-reduced-motion。
+- 后台标签页暂停。
+- 手动暂停。
+- WebGL 不可用时的 fallback。
+- Context lost 处理（如适用）。
+- 页面卸载后的资源释放。
+- 避免重复 animation loop。
+- 避免重复事件监听器。
+
+提供实际测量：
+
+- FPS。
+- Frame time。
+- Active particle count。
+- Rendering backend。
+- DPR。
+
+区分 headless browser 性能与真实有界面浏览器性能。
+
+如果 GPU、内存或移动端性能无法可靠测量，明确标记为未测量。
+
+不得将模拟设备测试描述为真实物理手机测试。
+
+---
+
+## 9. Evidence and Final Delivery
+
+完成后提供：
+
+### M0.1
+
+- 浏览器基础设施诊断报告。
+- 五尺寸实际 viewport 数据。
+- 五尺寸真实截图。
+- 完整自动化测试结果。
+- 原始素材完整性结果。
+
+### M1.1
+
+- 实际可访问的 Design Lab URL。
+- 三种预设桌面截图。
+- 三种预设移动端截图。
+- Clean Preview 截图。
+- 真实动态效果录屏。
+- 参数配置文件。
+- 渲染架构说明。
+- 性能测量。
+- 已知问题。
+- Git commit hash。
+- 启动与测试命令。
+
+所有截图和录屏必须来自真实运行的项目。
+
+如果录屏工具不可用，明确说明，不得伪造。
+
+交付时保持本地预览服务运行（如果当前执行环境允许），方便 Owner 立即打开 Design Lab。
+
+如果服务无法持续运行，提供准确的重新启动命令。
+
+---
+
+## 10. Governance
+
+保持独立仓库：
+
+`/Users/mingyi/Projects/tarot`
+
+禁止影响其他项目。
+
+禁止公开部署。
+
+禁止擅自创建远程仓库。
+
+禁止覆盖原始素材。
+
+未知授权继续阻塞公开发布，但不阻塞已批准的本地开发。
+
+58 张低清素材保留为已知技术债务。
+
+不需要在 M1.1 前重新寻找或 AI 重绘牌面。
+
+保留现有 AGENTS.md、ROADMAP.md、DECISIONS.md 及审批记录。
+
+新增浏览器测试规范，确保未来所有视觉阶段不再依赖存在尺寸问题的 IAB 作为唯一验收渠道。
+
+---
+
+## 11. Execution and Stop Conditions
+
+本次授权范围：
+
+M0.1 Browser Verification Recovery → M0.1 Gate Pass → Full M1.1 Implementation → M1.1 Evidence → Owner Review。
+
+不要仅提交诊断计划。
+
+不要在完成 M0.1 后重复申请 M1.1 权限。
+
+不要因为单一浏览器工具失败而放弃正常可用的替代工具。
+
+如果经过合理的替代方案排查后仍无法完成真实浏览器验收，保留证据并停止，不得伪造通过。
+
+M1.1 完成后停止。
+
+不得进入 M1.2、M1.3、M1.4、M1.5、M1.6 或 M2–M8。
+
+最终背景风格由 Owner 在真实 Design Lab 中亲自调整并批准。
+
+Build the actual visual experience, not another planning document.

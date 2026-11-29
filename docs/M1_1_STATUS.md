@@ -1,3 +1,5 @@
+> Historical report retained. Superseded by M0_1_RECOVERY_REPORT.md and M1_1_REPORT.md after the Owner-authorized verification recovery.
+
 # M1.1 状态报告
 
 状态：NOT STARTED，M0.1 prerequisite blocked。

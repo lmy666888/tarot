@@ -2,7 +2,7 @@
   "name": "tarot",
   "version": "0.0.0",
   "private": true,
-  "description": "Tarot M0.1 asset remediation; M1.1 blocked by responsive verification",
+  "description": "Local M1.1 configurable atmosphere design laboratory",
   "engines": {
     "node": ">=24 <25"
   },
@@ -13,6 +13,29 @@
     "test": ".venv/bin/python -m unittest discover -s tests -v",
     "preview:audit": ".venv/bin/python -m http.server 4317 --bind 127.0.0.1 --directory public",
     "assets:variants": ".venv/bin/python scripts/process_variants.py",
-    "audit:build": ".venv/bin/python scripts/build_audit.py"
+    "audit:build": ".venv/bin/python scripts/build_audit.py",
+    "test:e2e": "PLAYWRIGHT_BROWSERS_PATH=.local/browsers playwright test",
+    "dev": "next dev --hostname 127.0.0.1 --port 4317",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 4317",
+    "typecheck": "tsc --noEmit",
+    "test:config": "node --test tests/unit/*.test.ts",
+    "lint": "eslint src tests playwright.config.ts next.config.ts",
+    "measure:lab": "PLAYWRIGHT_BROWSERS_PATH=.local/browsers node scripts/measure-and-record.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.16.0",
+    "typescript": "~6.0.0",
+    "typescript-eslint": "^8.74.0"
+  },
+  "dependencies": {
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }

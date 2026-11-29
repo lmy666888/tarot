@@ -1,0 +1,33 @@
+import type {AtmosphereConfig} from '../../config/atmosphere.defaults.ts';
+const vertex=`attribute vec2 a_position;void main(){gl_Position=vec4(a_position,0.,1.);}`;
+// Continuous value noise, nested FBM and domain warping: no repeating timeline.
+const fragment=`precision highp float;
+uniform vec2 u_resolution;uniform float u_time;uniform vec4 u_dark;uniform vec3 u_darkColor;uniform vec4 u_nebula;uniform vec3 u_nebulaColor;uniform float u_turbulence;
+float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x),f.y);}
+float fbm(vec2 p){float v=0.,a=.5;mat2 r=mat2(.8,-.6,.6,.8);for(int i=0;i<5;i++){v+=a*noise(p);p=r*p*2.03+vec2(4.7,9.2);a*=.5;}return v;}
+void main(){vec2 uv=gl_FragCoord.xy/u_resolution;vec2 p=(uv-.5)*vec2(u_resolution.x/u_resolution.y,1.);
+float td=u_time*u_dark.w*.09;vec2 q=vec2(fbm(p*u_dark.z+td),fbm(p*u_dark.z+vec2(8.3,2.8)-td*.8));
+float d=fbm(p*u_dark.z+u_turbulence*2.8*q+vec2(td,-td*.4));float dark=smoothstep(.15+(1.-u_dark.x)*.45,.9,d)*u_dark.y;
+float tn=u_time*u_nebula.w*.08;vec2 nq=vec2(fbm(p*1.6+tn),fbm(p*1.9-tn+vec2(2.8,7.1)));float nf=fbm(p*2.1+nq*3.+tn);float filament=pow(max(0.,1.-abs(nf-.53)*5.),3.);float center=exp(-length(p*vec2(.75,1.3))*1.3);float neb=filament*center*u_nebula.x*u_nebula.y;
+vec3 light=u_nebulaColor*neb*1.9;float alpha=clamp(dark+neb*.6,0.,.94);vec3 rgb=(u_darkColor*dark+light)/max(.01,alpha);gl_FragColor=vec4(rgb,alpha);}`;
+function rgb(hex:string){return [1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255)}
+export class FieldRenderer {
+ gl:WebGLRenderingContext|null=null;ctx:CanvasRenderingContext2D|null=null;program:WebGLProgram|null=null;buffer:WebGLBuffer|null=null;shaders:WebGLShader[]=[];lost=false;width=1;height=1;lastFallback=-1;lastConfig:AtmosphereConfig|null=null;
+ constructor(public canvas:HTMLCanvasElement,public fallback:HTMLCanvasElement,public notify:(backend:string)=>void){
+  this.ctx=fallback.getContext('2d');try{this.gl=canvas.getContext('webgl',{alpha:true,premultipliedAlpha:false,antialias:false,powerPreference:'low-power'});}catch{}
+  if(this.gl){try{this.initialize()}catch{this.gl=null;this.notify('Canvas 2D fallback')}}else this.notify(this.ctx?'Canvas 2D fallback':'CSS static fallback');
+  canvas.addEventListener('webglcontextlost',this.onLost);canvas.addEventListener('webglcontextrestored',this.onRestore);
+ }
+ onLost=(e:Event)=>{e.preventDefault();this.lost=true;this.notify(this.ctx?'Canvas 2D fallback · context lost':'CSS static fallback')};
+ onRestore=()=>{this.lost=false;try{this.initialize()}catch{this.gl=null;this.notify('Canvas 2D fallback')}};
+ initialize(){const gl=this.gl!;this.shaders=[];for(const [type,source] of [[gl.VERTEX_SHADER,vertex],[gl.FRAGMENT_SHADER,fragment]] as const){const shader=gl.createShader(type)!;gl.shaderSource(shader,source);gl.compileShader(shader);if(!gl.getShaderParameter(shader,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(shader)??'Shader failed');this.shaders.push(shader)}
+  this.program=gl.createProgram()!;for(const s of this.shaders)gl.attachShader(this.program,s);gl.linkProgram(this.program);if(!gl.getProgramParameter(this.program,gl.LINK_STATUS))throw new Error('Link failed');gl.useProgram(this.program);this.buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,this.buffer);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,-1,1,1,-1,1,1]),gl.STATIC_DRAW);const a=gl.getAttribLocation(this.program,'a_position');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);this.notify('WebGL 1 · FBM fields');
+ }
+ resize(width:number,height:number){this.width=width;this.height=height;const scale=Math.min(1,720/width,500/height);this.canvas.width=Math.max(1,Math.round(width*scale));this.canvas.height=Math.max(1,Math.round(height*scale));this.fallback.width=Math.max(1,Math.round(width/10));this.fallback.height=Math.max(1,Math.round(height/10));this.lastFallback=-1;}
+ render(config:AtmosphereConfig,time:number){const gl=this.gl;if(gl&&!this.lost&&this.program){this.canvas.style.visibility='visible';this.fallback.style.visibility='hidden';gl.viewport(0,0,this.canvas.width,this.canvas.height);gl.useProgram(this.program);const u=(s:string)=>gl.getUniformLocation(this.program!,s);gl.uniform2f(u('u_resolution'),this.canvas.width,this.canvas.height);gl.uniform1f(u('u_time'),time);gl.uniform4f(u('u_dark'),config.darkMatter.density,config.darkMatter.enabled?config.darkMatter.opacity:0,config.darkMatter.spatialScale,config.darkMatter.flowSpeed);gl.uniform3fv(u('u_darkColor'),rgb(config.darkMatter.color));gl.uniform4f(u('u_nebula'),config.nebula.enabled?config.nebula.opacity:0,config.nebula.intensity,0,config.nebula.motionSpeed);gl.uniform3fv(u('u_nebulaColor'),rgb(config.nebula.color));gl.uniform1f(u('u_turbulence'),config.darkMatter.turbulence);gl.drawArrays(gl.TRIANGLES,0,6);}
+  else{this.canvas.style.visibility='hidden';this.fallback.style.visibility='visible';this.renderFallback(config,time)}
+ }
+ renderFallback(c:AtmosphereConfig,time:number){const ctx=this.ctx;if(!ctx||(c===this.lastConfig&&Math.abs(time-this.lastFallback)<.075))return;this.lastConfig=c;this.lastFallback=time;const w=this.fallback.width,h=this.fallback.height;const image=ctx.createImageData(w,h);const dark=rgb(c.darkMatter.color),neb=rgb(c.nebula.color);for(let y=0;y<h;y++)for(let x=0;x<w;x++){let px=x/w*c.darkMatter.spatialScale*5,py=y/h*c.darkMatter.spatialScale*5;const t=time*c.darkMatter.flowSpeed*.08;let n=0,amp=.5;for(let o=0;o<4;o++){n+=amp*(Math.sin(px+Math.sin(py+t)*c.darkMatter.turbulence)+Math.cos(py*.91-t+Math.sin(px*.73)))*.25;px=px*1.9+4;py=py*2.03+7;amp*=.5}const a=c.darkMatter.enabled?Math.max(0,Math.min(1,(n+.5)*c.darkMatter.density))*c.darkMatter.opacity:0;const light=c.nebula.enabled?Math.pow(Math.max(0,1-Math.abs(n+.12)*4),3)*c.nebula.opacity*c.nebula.intensity*(.8+.2*Math.sin(x/w*3+time*c.nebula.motionSpeed*.2)):0;const i=(y*w+x)*4;for(let k=0;k<3;k++)image.data[i+k]=Math.min(255,(dark[k]*a+neb[k]*light)*255/Math.max(.02,a+light*.3));image.data[i+3]=Math.min(235,(a+light*.3)*255)}ctx.putImageData(image,0,0);}
+ destroy(){this.canvas.removeEventListener('webglcontextlost',this.onLost);this.canvas.removeEventListener('webglcontextrestored',this.onRestore);if(this.gl&&!this.lost){if(this.buffer)this.gl.deleteBuffer(this.buffer);if(this.program)this.gl.deleteProgram(this.program);for(const s of this.shaders)this.gl.deleteShader(s)}this.program=null;this.buffer=null;this.ctx=null;this.gl=null;}
+}

@@ -1,0 +1,47 @@
+{
+  "method": "Headed Chromium two tabs, disabled automated focus emulation through standard CDP; document.hidden not overridden",
+  "documentHidden": false,
+  "before": {
+    "fps": 120,
+    "frameTime": 8.33,
+    "stars": 110,
+    "dust": 50,
+    "particles": 160,
+    "backend": "WebGL 1 · FBM fields",
+    "dpr": 1,
+    "renderDpr": 1,
+    "width": 940,
+    "height": 760,
+    "status": "Running",
+    "frames": 156
+  },
+  "after": {
+    "fps": 120,
+    "frameTime": 8.33,
+    "stars": 110,
+    "dust": 50,
+    "particles": 160,
+    "backend": "WebGL 1 · FBM fields",
+    "dpr": 1,
+    "renderDpr": 1,
+    "width": 940,
+    "height": 760,
+    "status": "Running",
+    "frames": 253
+  },
+  "resumed": {
+    "fps": 118.8,
+    "frameTime": 8.42,
+    "stars": 110,
+    "dust": 50,
+    "particles": 160,
+    "backend": "WebGL 1 · FBM fields",
+    "dpr": 1,
+    "renderDpr": 1,
+    "width": 940,
+    "height": 760,
+    "status": "Running",
+    "frames": 446
+  },
+  "framesStopped": false
+}

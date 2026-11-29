@@ -9,3 +9,6 @@ Reveal 2.5–4s: selected → ascension to center/scale → dim/focus → energy
 Shared renderer configured by ElementalTheme {id,primaryColor,secondaryColor,particleType,particleDensity,glowIntensity,motionSpeed,ringStyle,revealEffect}. Major: cosmic purple/gold orbit; swords: silver-blue air/blades; wands: dark-red fire/amber embers; cups: moonlit blue fluid/ripples; pentacles: bronze/green minerals/heavy geometric motion. No five copied engines. Important individual card VFX deferred.
 
 Audio engine interface only until assets supplied: opt-in, master/ambient/SFX/mute; default silent. M3 needs a genuinely operable demo or recording, screenshots alone do not prove interaction.
+
+## M1.1 actual engine
+One render coordinator capped near60 draw frames/s; raw WebGL continuous procedural fields, seeded independent star/dust motions, slow SVG geometry and smoothed pointer parallax. Phase time freezes on manual pause/reduced motion/hidden. Smaller scene widths reduce particle budgets; reduced motion disables moving particles and pointer parallax. WebGL lost/unavailable falls back to Canvas; no Canvas retains CSS/original/SVG. Geometry/card preview is not a draw or flip sequence. M3 reveals remain unimplemented.

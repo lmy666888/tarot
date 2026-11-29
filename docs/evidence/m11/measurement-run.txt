@@ -1,0 +1,3 @@
+npm notice run tarot@0.0.0 measure:lab
+npm notice run PLAYWRIGHT_BROWSERS_PATH=.local/browsers node scripts/measure-and-record.mjs
+Saved headed/headless desktop/mobile performance and actual browser recording. Background verification is a separate script.
