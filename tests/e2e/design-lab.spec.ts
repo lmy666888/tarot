@@ -1,10 +1,10 @@
 import {test,expect,type Page} from '@playwright/test';
 import {mkdir,writeFile} from 'node:fs/promises';
 import {viewports,metrics} from './helpers/viewport';
-const evidence='docs/evidence/m11';
-const diag=async(page:Page)=>JSON.parse(await page.locator('#current-diagnostics').textContent()??'{}');
-const config=async(page:Page)=>JSON.parse(await page.locator('#current-configuration').textContent()??'{}');
-async function ready(page:Page){await page.goto('/design-lab');await expect.poll(async()=>(await diag(page)).backend).not.toBe('Initializing');await expect(page.getByTestId('atmosphere')).toBeVisible()}
+const evidence='docs/evidence/mvp/lab-regression';
+const diag=async(page:Page)=>JSON.parse(await page.locator('main.design-lab:visible #current-diagnostics').textContent()??'{}');
+const config=async(page:Page)=>JSON.parse(await page.locator('main.design-lab:visible #current-configuration').textContent()??'{}');
+async function ready(page:Page){await page.goto('/design-lab');await expect(page.locator('#current-diagnostics')).toHaveCount(1);await expect.poll(async()=>(await diag(page)).backend).not.toBe('Initializing');await expect(page.getByTestId('atmosphere')).toBeVisible()}
 for(const width of [1440,390])test(`three visual directions and clean preview at ${width}`,async({browser})=>{
  const size={width,height:width===390?844:900};const context=await browser.newContext({viewport:size,deviceScaleFactor:1});const page=await context.newPage();await mkdir(evidence,{recursive:true});const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
  try{await ready(page);for(const [id,name] of [['gothic','Gothic Sanctuary'],['astral','Astral Abyss'],['golden','Golden Arcana']]){

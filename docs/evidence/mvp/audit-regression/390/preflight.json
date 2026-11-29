@@ -1,0 +1,22 @@
+{
+  "requested": {
+    "width": 390,
+    "height": 844
+  },
+  "innerWidth": 390,
+  "innerHeight": 844,
+  "clientWidth": 390,
+  "clientHeight": 844,
+  "dpr": 1,
+  "visualViewport": {
+    "width": 390,
+    "height": 844,
+    "scale": 1
+  },
+  "screenshot": {
+    "pixelWidth": 390,
+    "pixelHeight": 844
+  },
+  "browserVersion": "159.0.8154.6",
+  "playwrightVersion": "1.65.1"
+}

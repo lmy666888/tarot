@@ -1,0 +1,3214 @@
+[
+  {
+    "id": "major-00",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 0,
+    "name": {
+      "en": "The Fool",
+      "zh": "愚者"
+    },
+    "romanNumeral": "0",
+    "imagePath": "/assets/variants/major-00/standard.webp",
+    "element": "air",
+    "story": {
+      "en": "A traveler reaches a cliff with a small bundle, a white rose, and a lively dog. The bright sky makes the unknown seem inviting, while the ground asks for attention. This opening scene holds curiosity and exposure together. As a modern reflection, it asks how to begin with enough openness to learn and enough awareness to choose the next foothold.",
+      "zh": "旅人带着小包袱和白玫瑰走到悬崖边，身旁的小狗活跃地跃起。明亮的天空让未知充满吸引力，脚下的地形却要求留心。这一开场同时容纳好奇与脆弱。作为现代反思，它邀请你保留学习所需的开放，也看清下一步的落脚处。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A dog leaps beside the traveler.",
+          "zh": "小狗在旅人身旁跃起。"
+        },
+        "traditional": {
+          "en": "Companion on the outward journey.",
+          "zh": "出发旅途上的伙伴。"
+        },
+        "reflection": {
+          "en": "Modern reflection: listen to practical feedback before stepping forward.",
+          "zh": "现代反思：向前迈步前，听取切实的提醒。"
+        }
+      },
+      {
+        "image": {
+          "en": "A white rose is held near the cliff.",
+          "zh": "旅人在悬崖旁手持白玫瑰。"
+        },
+        "traditional": {
+          "en": "Innocence at a threshold.",
+          "zh": "门槛前的纯真。"
+        },
+        "reflection": {
+          "en": "Modern reflection: protect curiosity without assuming you know the terrain.",
+          "zh": "现代反思：守护好奇心，同时承认自己尚不熟悉地形。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Beginnings",
+          "zh": "开始"
+        },
+        {
+          "en": "Curiosity",
+          "zh": "好奇"
+        },
+        {
+          "en": "Openness",
+          "zh": "开放"
+        }
+      ],
+      "general": {
+        "en": "A fresh experience may be available before you feel fully prepared. Choose a small, reversible first step and learn from contact with reality.",
+        "zh": "新的体验可能在你完全准备好之前出现。先选一个可以调整的小步骤，通过实际接触来学习。"
+      },
+      "love": {
+        "en": "Bring curiosity to meeting someone or rediscovering a partner. Share your intentions so spontaneity has room alongside consent and reliability.",
+        "zh": "用好奇心认识新的人，或重新认识伴侣。说清自己的意愿，让随性与同意、可靠相伴。"
+      },
+      "career": {
+        "en": "A beginner mindset can help with a new role or experiment. Define what you want to learn before committing major resources.",
+        "zh": "面对新岗位或实验，初学者心态会有帮助。投入大量资源前，先明确想学到什么。"
+      },
+      "personalGrowth": {
+        "en": "Let yourself be inexperienced without treating that as failure. Notice how quickly an unfamiliar situation can become a useful teacher.",
+        "zh": "允许自己尚无经验，不必把它视为失败。观察陌生情境如何成为有价值的老师。"
+      },
+      "advice": {
+        "en": "Try one concrete new thing, check the practical risks, and keep a way to change course.",
+        "zh": "尝试一件具体的新事，检查实际风险，并保留转向的余地。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Recklessness",
+          "zh": "冒进"
+        },
+        {
+          "en": "Hesitation",
+          "zh": "迟疑"
+        },
+        {
+          "en": "Unexamined risk",
+          "zh": "未审视的风险"
+        }
+      ],
+      "general": {
+        "en": "Enthusiasm may be skipping a necessary check, or fear may be blocking every beginning. Identify which pattern is active before deciding your pace.",
+        "zh": "热情可能跳过必要检查，恐惧也可能堵住所有开始。先辨认是哪种情况，再决定步调。"
+      },
+      "love": {
+        "en": "Unclear expectations can make a playful connection feel unstable. Discuss availability and boundaries before interpreting excitement as commitment.",
+        "zh": "期待不明会让轻松的关系变得不稳。把心动解读为承诺前，先讨论时间投入和边界。"
+      },
+      "career": {
+        "en": "An appealing opportunity needs basic research. Test the task, clarify pay or scope, and resist promises that rely only on charisma.",
+        "zh": "诱人的机会也需要基本调查。试做任务、确认报酬或范围，不要仅凭个人魅力作出承诺。"
+      },
+      "personalGrowth": {
+        "en": "Ask whether you are avoiding mistakes so intensely that you cannot practice. A modest experiment can be safer than endless imagined scenarios.",
+        "zh": "看看自己是否因过度避免犯错而无法练习。一个适度的小实验，可能比无休止的想象更稳妥。"
+      },
+      "advice": {
+        "en": "Pause long enough to name the risk and the learning goal; then choose deliberately whether to proceed.",
+        "zh": "停下来说明风险和学习目标，然后有意识地决定是否前进。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What am I ready to try without needing to master it first?",
+        "zh": "有什么事，我愿意在尚未精通时就开始尝试？"
+      },
+      {
+        "en": "Which practical warning deserves my attention before I begin?",
+        "zh": "开始之前，哪一条实际提醒值得认真听取？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-00.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "beginnings",
+      "curiosity",
+      "risk"
+    ]
+  },
+  {
+    "id": "major-01",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 1,
+    "name": {
+      "en": "The Magician",
+      "zh": "魔术师"
+    },
+    "romanNumeral": "I",
+    "imagePath": "/assets/variants/major-01/standard.webp",
+    "element": "air",
+    "story": {
+      "en": "A figure stands before a table carrying a cup, sword, wand, and pentacle. One hand lifts a wand while the other points toward the earth; flowers surround the working space. Instead of waiting for an additional gift, the scene gathers available resources into a deliberate act. A modern reading asks how attention, skill, and honest intention can become something tangible.",
+      "zh": "人物站在摆有圣杯、宝剑、权杖和星币的桌前，一手举杖，一手指向地面，四周花草生长。画面没有等待额外的天赋，而是把已有资源集合成有意识的行动。现代阅读借此询问：注意力、技能与诚实的意图，怎样转化为具体成果？"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Four suit objects rest on the table.",
+          "zh": "桌上摆放四种牌组的物件。"
+        },
+        "traditional": {
+          "en": "Resources of embodied life.",
+          "zh": "现实生活中的资源。"
+        },
+        "reflection": {
+          "en": "Modern reflection: take inventory before seeking another tool.",
+          "zh": "现代反思：寻找新工具前，先盘点现有资源。"
+        }
+      },
+      {
+        "image": {
+          "en": "One hand rises and the other points downward.",
+          "zh": "一手上举，一手下指。"
+        },
+        "traditional": {
+          "en": "Connection of above and below.",
+          "zh": "上与下的连接。"
+        },
+        "reflection": {
+          "en": "Modern reflection: translate an idea into a visible action.",
+          "zh": "现代反思：让想法落实为可见的行动。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Initiative",
+          "zh": "主动"
+        },
+        {
+          "en": "Skill",
+          "zh": "技能"
+        },
+        {
+          "en": "Focus",
+          "zh": "专注"
+        }
+      ],
+      "general": {
+        "en": "You may have enough tools to make a meaningful start. Focus your effort on one clear outcome rather than displaying every ability at once.",
+        "zh": "你可能已经拥有足以起步的工具。把力量集中在一个明确结果上，不必同时展示所有本领。"
+      },
+      "love": {
+        "en": "Clear expression can turn attraction into understanding. Say what you can offer and invite the other person to do the same.",
+        "zh": "清楚的表达能把吸引转化为理解。说明自己能够给予什么，也邀请对方同样表达。"
+      },
+      "career": {
+        "en": "Use a practical demonstration to support your proposal. Competence becomes easier to trust when people can see how your method works.",
+        "zh": "用实际演示支持提案。当别人看见方法如何运作，能力就更容易获得信任。"
+      },
+      "personalGrowth": {
+        "en": "Practice agency by distinguishing what you can influence from what you merely wish for. Repeated skillful action builds confidence.",
+        "zh": "区分自己能够影响的事与单纯期待的事，以此练习主动性。持续而熟练的行动会积累信心。"
+      },
+      "advice": {
+        "en": "Choose one resource you already possess and use it to complete a small, useful result today.",
+        "zh": "选择一种已有资源，今天就用它完成一个小而有用的成果。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Misdirection",
+          "zh": "误导"
+        },
+        {
+          "en": "Scattered effort",
+          "zh": "精力分散"
+        },
+        {
+          "en": "Unused ability",
+          "zh": "能力闲置"
+        }
+      ],
+      "general": {
+        "en": "There may be a gap between presentation and substance. Check whether your tools serve a clear purpose or simply create an impression.",
+        "zh": "呈现与实质之间可能存在落差。检查工具是在服务明确目的，还是只在制造印象。"
+      },
+      "love": {
+        "en": "Persuasive words need consistent behavior behind them. Notice whether both people can speak freely without being steered or pressured.",
+        "zh": "动听的话需要一致的行动支撑。留意双方是否都能自由表达，而不被引导或施压。"
+      },
+      "career": {
+        "en": "Many simultaneous projects may be weakening delivery. Narrow the scope and verify claims with work samples, data, or a realistic plan.",
+        "zh": "同时推进太多项目可能削弱交付。收窄范围，用样例、数据或可行计划验证说法。"
+      },
+      "personalGrowth": {
+        "en": "An unused talent may need practice rather than another identity label. Notice where self-presentation has replaced the discomfort of learning.",
+        "zh": "闲置的才华可能需要练习，而非另一个身份标签。观察自己是否用形象经营替代了学习的不适。"
+      },
+      "advice": {
+        "en": "Remove one distraction and make one promise you can demonstrably keep.",
+        "zh": "移除一个干扰，并作出一个能够用行动兑现的承诺。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Which tool or skill am I overlooking because it feels ordinary?",
+        "zh": "哪种工具或技能，因为太熟悉而被我忽略？"
+      },
+      {
+        "en": "Where do my actions need to catch up with my words?",
+        "zh": "在哪件事上，我的行动需要追上自己的话？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-01.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "agency",
+      "skills",
+      "communication"
+    ]
+  },
+  {
+    "id": "major-02",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 2,
+    "name": {
+      "en": "The High Priestess",
+      "zh": "女祭司"
+    },
+    "romanNumeral": "II",
+    "imagePath": "/assets/variants/major-02/standard.webp",
+    "element": "water",
+    "story": {
+      "en": "The High Priestess sits between a dark pillar and a light one, with a patterned veil behind her. A crescent rests near her feet and a partly covered scroll lies in her hands. The composition offers signs without exposing everything. As a modern reflection, this is a space for attentive listening, private knowledge, and patience while incomplete information gradually becomes clearer.",
+      "zh": "女祭司坐在深色与浅色柱子之间，身后挂着有图案的帷幕。新月靠近脚边，手中的卷轴部分被衣袍遮住。画面给出线索，却没有把一切揭开。现代反思将此视为认真聆听、尊重私密知识的空间，也提醒人在信息尚未齐全时保持耐心。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A scroll is partly concealed by her robe.",
+          "zh": "卷轴部分藏在衣袍下。"
+        },
+        "traditional": {
+          "en": "Knowledge partly withheld.",
+          "zh": "尚未完全显露的知识。"
+        },
+        "reflection": {
+          "en": "Modern reflection: uncertainty can invite inquiry rather than a premature conclusion.",
+          "zh": "现代反思：不确定可以引出探究，不必急着下结论。"
+        }
+      },
+      {
+        "image": {
+          "en": "A black and a white pillar frame the seat.",
+          "zh": "黑白两柱围住座位。"
+        },
+        "traditional": {
+          "en": "Threshold of a sanctuary.",
+          "zh": "圣所的门槛。"
+        },
+        "reflection": {
+          "en": "Modern reflection: hold contrasting perspectives without rushing to erase either.",
+          "zh": "现代反思：容纳不同视角，不急于抹去任何一方。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Inner listening",
+          "zh": "内在聆听"
+        },
+        {
+          "en": "Discernment",
+          "zh": "辨识"
+        },
+        {
+          "en": "Patience",
+          "zh": "耐心"
+        }
+      ],
+      "general": {
+        "en": "Give subtle impressions time to become understandable. Treat intuition as a prompt for observation and questions rather than proof of hidden facts.",
+        "zh": "让细微感受有时间变得清楚。把直觉当作观察与提问的起点，而非隐秘事实的证明。"
+      },
+      "love": {
+        "en": "Quiet attention may reveal a need that loud discussion misses. Respect privacy and ask directly instead of assuming you know another person’s feelings.",
+        "zh": "安静留心可能发现喧闹讨论中遗漏的需要。尊重隐私，并直接询问，不要假定自己知道对方感受。"
+      },
+      "career": {
+        "en": "Research and careful listening can be more useful than immediate visibility. Notice what remains undocumented before making a recommendation.",
+        "zh": "研究与仔细聆听可能比立即表现更有价值。提出建议前，留意哪些信息尚未被记录。"
+      },
+      "personalGrowth": {
+        "en": "Create enough silence to recognize your own preferences. Distinguish a steady inner signal from anxiety, projection, or someone else’s expectations.",
+        "zh": "给自己留出安静，辨认真实偏好。区分稳定的内在感受、焦虑、投射与他人的期待。"
+      },
+      "advice": {
+        "en": "Write down what you sense, what you know, and what you still need to ask.",
+        "zh": "分别写下自己的感受、已知事实，以及仍需询问的问题。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Blocked intuition",
+          "zh": "直觉受阻"
+        },
+        {
+          "en": "Secrecy",
+          "zh": "隐瞒"
+        },
+        {
+          "en": "Overinterpretation",
+          "zh": "过度解读"
+        }
+      ],
+      "general": {
+        "en": "Silence may have become avoidance, or ambiguity may be inviting excessive interpretation. Seek the missing fact that would make a decision more grounded.",
+        "zh": "沉默可能变成回避，模糊也可能引发过度解读。寻找能让决定更踏实的缺失事实。"
+      },
+      "love": {
+        "en": "Guessing motives can erode trust. Ask a respectful question and allow the other person to choose what they are ready to share.",
+        "zh": "揣测动机会损害信任。尊重地提问，也允许对方决定愿意分享多少。"
+      },
+      "career": {
+        "en": "Important information may be inaccessible or simply unrequested. Clarify who holds it and what permission or process is needed to obtain it.",
+        "zh": "重要资料可能无法取得，也可能只是尚未索取。确认谁掌握资料，以及获取它所需的权限或流程。"
+      },
+      "personalGrowth": {
+        "en": "You may be outsourcing your judgment to a supposed hidden authority. Return to your own experience and compare it with observable evidence.",
+        "zh": "你可能把判断交给了某个被认为掌握秘密的权威。回到自身经验，并与可观察的证据比较。"
+      },
+      "advice": {
+        "en": "Replace one assumption with a direct question, and give yourself permission to say you do not yet know.",
+        "zh": "用一个直接的问题替代一个假设，也允许自己说“我还不知道”。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What do I notice when I stop trying to force an answer?",
+        "zh": "不再强迫自己得到答案时，我注意到了什么？"
+      },
+      {
+        "en": "Which uncertainty requires a question rather than another interpretation?",
+        "zh": "哪种不确定需要提问，而不是继续解读？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-02.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "intuition",
+      "privacy",
+      "uncertainty"
+    ]
+  },
+  {
+    "id": "major-03",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 3,
+    "name": {
+      "en": "The Empress",
+      "zh": "皇后"
+    },
+    "romanNumeral": "III",
+    "imagePath": "/assets/variants/major-03/standard.webp",
+    "element": "earth",
+    "story": {
+      "en": "The Empress sits among trees, flowing water, and ripe grain. Her patterned robe and starry crown place human comfort within a growing landscape, while a shield nearby bears the sign of Venus. This scene makes creation look material and sustained. In modern reflection, care means tending the conditions that let a body, relationship, or creative project develop at its own pace.",
+      "zh": "皇后坐在树林、流水与成熟谷物之间。带图案的衣袍和星冠，让人的舒适置身于生长的大地中，旁边的盾牌带有金星符号。创造在此显得具体而持续。现代反思中的照料，是培育条件，让身体、关系或创作按自身节奏发展。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Ripe grain grows in the foreground.",
+          "zh": "前景长着成熟的谷物。"
+        },
+        "traditional": {
+          "en": "Generative abundance.",
+          "zh": "滋生万物的丰盛。"
+        },
+        "reflection": {
+          "en": "Modern reflection: growth needs regular nourishment and time.",
+          "zh": "现代反思：成长需要持续的滋养和时间。"
+        }
+      },
+      {
+        "image": {
+          "en": "A Venus sign appears on a nearby shield.",
+          "zh": "旁边的盾牌上有金星符号。"
+        },
+        "traditional": {
+          "en": "Love and embodied beauty.",
+          "zh": "爱与有形的美。"
+        },
+        "reflection": {
+          "en": "Modern reflection: notice how comfort and pleasure support your capacity to create.",
+          "zh": "现代反思：留意舒适与愉悦怎样支持创造力。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Nurture",
+          "zh": "滋养"
+        },
+        {
+          "en": "Creativity",
+          "zh": "创造"
+        },
+        {
+          "en": "Abundance",
+          "zh": "丰盛"
+        }
+      ],
+      "general": {
+        "en": "Something can grow through patient, tangible care. Attend to the environment and resources that support development instead of demanding an immediate result.",
+        "zh": "事物能在耐心而具体的照料中成长。关注支持发展的环境和资源，不必立刻索取结果。"
+      },
+      "love": {
+        "en": "Warmth can be expressed through ordinary acts of care. Ask what feels nourishing to both people, rather than assuming one style of affection fits all.",
+        "zh": "温暖可以通过日常照料表达。询问什么能滋养双方，不要假设同一种示爱方式适合所有人。"
+      },
+      "career": {
+        "en": "Creative work benefits from adequate time, materials, and constructive feedback. Invest in the process that sustains quality rather than exhausting the maker.",
+        "zh": "创作需要充足的时间、材料与建设性反馈。投资于维持品质的过程，也照顾创造者的精力。"
+      },
+      "personalGrowth": {
+        "en": "Your body and senses are part of your learning. Explore rest, beauty, and making things without measuring every moment by productivity.",
+        "zh": "身体与感官也是学习的一部分。体验休息、美感与制作，不必用产出衡量每一刻。"
+      },
+      "advice": {
+        "en": "Nourish one neglected condition: food, rest, workspace, affection, or uninterrupted creative time.",
+        "zh": "滋养一个被忽略的条件：饮食、休息、工作空间、关爱，或不受打扰的创作时间。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Depletion",
+          "zh": "耗竭"
+        },
+        {
+          "en": "Overgiving",
+          "zh": "过度付出"
+        },
+        {
+          "en": "Creative blockage",
+          "zh": "创作受阻"
+        }
+      ],
+      "general": {
+        "en": "Care may be flowing outward faster than it is replenished. Restore the conditions of growth before asking yourself to produce more.",
+        "zh": "照料可能不断向外流出，却来不及补充。要求自己产出更多之前，先恢复成长的条件。"
+      },
+      "love": {
+        "en": "Overhelping can blur the line between affection and control. Check whether care is welcome and whether your own needs have a place.",
+        "zh": "过度帮忙可能模糊关爱与控制的界线。确认照料是否受到欢迎，也看看自己的需要能否被容纳。"
+      },
+      "career": {
+        "en": "A project may be suffering from inadequate resources or endless polishing. Identify whether it needs support, a realistic limit, or permission to be finished.",
+        "zh": "项目可能缺乏资源，也可能陷入无尽润色。辨认它需要的是支持、合理限制，还是允许完成。"
+      },
+      "personalGrowth": {
+        "en": "Comparison can disconnect you from your own creative rhythm. Begin with a small sensory activity that has no audience to impress.",
+        "zh": "比较会让你脱离自己的创作节奏。先做一项无需取悦观众的感官活动。"
+      },
+      "advice": {
+        "en": "Receive one form of support and decline one demand that exceeds your capacity.",
+        "zh": "接受一种支持，并拒绝一项超出能力的要求。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What am I growing, and what conditions does it actually need?",
+        "zh": "我正在培育什么，它真正需要哪些条件？"
+      },
+      {
+        "en": "Where has caring for others displaced care for myself?",
+        "zh": "在哪些地方，照顾他人挤占了自我照料？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-03.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "nurture",
+      "creativity",
+      "embodiment"
+    ]
+  },
+  {
+    "id": "major-04",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 4,
+    "name": {
+      "en": "The Emperor",
+      "zh": "皇帝"
+    },
+    "romanNumeral": "IV",
+    "imagePath": "/assets/variants/major-04/standard.webp",
+    "element": "fire",
+    "story": {
+      "en": "A crowned ruler sits on a stone throne decorated with rams’ heads. Armor shows beneath the robe, and bare mountains rise behind the seat. The landscape differs sharply from the Empress’s garden: order here depends on a structure that can endure pressure. A modern reflection asks how responsibility, boundaries, and clear decisions can protect people without turning stability into excessive control.",
+      "zh": "戴冠的统治者坐在饰有公羊头的石座上，衣袍下露出铠甲，背后是裸露的山岭。这里与皇后的花园形成鲜明差异：秩序依赖能承受压力的结构。现代反思由此追问，责任、边界与清晰决策，怎样保护人，而不把稳定变成过度控制。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Rams’ heads decorate the stone throne.",
+          "zh": "公羊头装饰着石座。"
+        },
+        "traditional": {
+          "en": "Worldly authority.",
+          "zh": "现实层面的权威。"
+        },
+        "reflection": {
+          "en": "Modern reflection: leadership requires responsibility for its effects.",
+          "zh": "现代反思：领导意味着承担其影响带来的责任。"
+        }
+      },
+      {
+        "image": {
+          "en": "Armor is visible below the ruler’s robe.",
+          "zh": "统治者的衣袍下可见铠甲。"
+        },
+        "traditional": {
+          "en": "Prepared executive power.",
+          "zh": "有准备的执行力量。"
+        },
+        "reflection": {
+          "en": "Modern reflection: build protection that still allows flexibility.",
+          "zh": "现代反思：建立保护，同时保留弹性。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Structure",
+          "zh": "结构"
+        },
+        {
+          "en": "Responsibility",
+          "zh": "责任"
+        },
+        {
+          "en": "Boundaries",
+          "zh": "边界"
+        }
+      ],
+      "general": {
+        "en": "Clear roles and dependable structure can reduce uncertainty. Use authority to make expectations understandable and resources accessible.",
+        "zh": "清晰的角色与可靠结构能减少不确定。运用权责，让期待更易理解，让资源能够被使用。"
+      },
+      "love": {
+        "en": "Reliability may matter more than a dramatic gesture. Discuss commitments, shared responsibilities, and boundaries that help both people feel secure.",
+        "zh": "可靠可能比隆重的表达更重要。讨论承诺、共同责任，以及让双方安心的边界。"
+      },
+      "career": {
+        "en": "Build a workable plan with ownership, deadlines, and a way to review decisions. Leadership is strongest when accountability accompanies discretion.",
+        "zh": "建立明确负责人、期限和复盘方式的可行计划。自主决策与问责相伴时，领导才更稳固。"
+      },
+      "personalGrowth": {
+        "en": "A chosen routine can give your priorities a durable home. Try a rule that serves your values instead of obeying rules merely for approval.",
+        "zh": "自主选择的日常安排能让重要之事得到持续照顾。尝试服务于价值观的规则，而非只为得到认可而服从。"
+      },
+      "advice": {
+        "en": "State one boundary clearly and pair it with the responsibility you are willing to carry.",
+        "zh": "清楚说明一条边界，同时说明自己愿意承担的责任。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Rigidity",
+          "zh": "僵化"
+        },
+        {
+          "en": "Domination",
+          "zh": "支配"
+        },
+        {
+          "en": "Weak structure",
+          "zh": "结构薄弱"
+        }
+      ],
+      "general": {
+        "en": "A system may be too controlling or too inconsistent to support people. Look at how decisions are made and who can question them.",
+        "zh": "一个体系可能控制过强，也可能缺乏一致性，因而无法支持人。观察决策方式，以及谁有权提出疑问。"
+      },
+      "love": {
+        "en": "Security can become restrictive when one person sets all the terms. Revisit agreements so both people retain voice, choice, and personal space.",
+        "zh": "当一方决定所有条件时，安全感可能变成束缚。重新讨论约定，让双方保有表达、选择与个人空间。"
+      },
+      "career": {
+        "en": "Micromanagement or unclear ownership can slow useful work. Clarify decision rights and replace arbitrary intervention with transparent criteria.",
+        "zh": "过度干预或职责不清会拖慢工作。明确决策权限，用透明标准替代随意介入。"
+      },
+      "personalGrowth": {
+        "en": "Notice whether your inner discipline sounds like punishment. A sustainable structure includes recovery and room to revise an unhelpful rule.",
+        "zh": "留意内在纪律是否像惩罚。可持续的结构应包含恢复，也允许修改无益的规则。"
+      },
+      "advice": {
+        "en": "Identify one rule to clarify, one power to share, or one unnecessary restriction to remove.",
+        "zh": "找出一条需要澄清的规则、一项可以分享的权力，或一个可以移除的多余限制。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What structure would make my life steadier without making it smaller?",
+        "zh": "什么结构能让生活更稳，却不缩小生活的空间？"
+      },
+      {
+        "en": "How can people affected by my decisions be heard?",
+        "zh": "受我的决定影响的人，怎样能被听见？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-04.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "structure",
+      "leadership",
+      "boundaries"
+    ]
+  },
+  {
+    "id": "major-05",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 5,
+    "name": {
+      "en": "The Hierophant",
+      "zh": "教皇"
+    },
+    "romanNumeral": "V",
+    "imagePath": "/assets/variants/major-05/standard.webp",
+    "element": "earth",
+    "story": {
+      "en": "A ceremonial teacher sits between pillars, raising a hand before two kneeling figures. Crossed keys lie below and a triple cross rises beside the throne. The scene places learning inside an institution with visible roles and inherited practices. In modern reflection, it invites a thoughtful relationship with tradition: receive what has been preserved, understand its purpose, and examine whether it still serves your values.",
+      "zh": "礼仪中的导师坐在柱间，向两位跪立人物举手示意。交叉的钥匙位于下方，三重十字立在宝座旁。学习在这里发生于具有明确角色与传承实践的制度中。现代反思邀请人审慎面对传统：接纳被保存的经验，理解其目的，再检视它是否仍服务于自己的价值。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Two figures kneel before the teacher.",
+          "zh": "两个人物跪在导师面前。"
+        },
+        "traditional": {
+          "en": "Institutional transmission.",
+          "zh": "制度中的传授。"
+        },
+        "reflection": {
+          "en": "Modern reflection: learn from a mentor while retaining your own judgment.",
+          "zh": "现代反思：向导师学习，也保留自己的判断。"
+        }
+      },
+      {
+        "image": {
+          "en": "Two keys cross at the teacher’s feet.",
+          "zh": "导师脚边放着交叉的钥匙。"
+        },
+        "traditional": {
+          "en": "Authority to admit and teach.",
+          "zh": "准入与教导的权柄。"
+        },
+        "reflection": {
+          "en": "Modern reflection: ask who has access to knowledge and who is excluded.",
+          "zh": "现代反思：询问谁能接近知识，谁被排除在外。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Tradition",
+          "zh": "传统"
+        },
+        {
+          "en": "Mentorship",
+          "zh": "指导"
+        },
+        {
+          "en": "Shared values",
+          "zh": "共同价值"
+        }
+      ],
+      "general": {
+        "en": "A tested practice or experienced guide may provide useful orientation. Understand the reasoning behind a tradition before deciding how to adopt it.",
+        "zh": "成熟实践或有经验的指导者可能提供方向。采纳一项传统之前，先理解它背后的理由。"
+      },
+      "love": {
+        "en": "Shared values can support a commitment. Talk about family expectations, rituals, or definitions of partnership rather than assuming agreement.",
+        "zh": "共同价值能支持承诺。讨论家庭期待、仪式或对伴侣关系的定义，不要假设彼此完全一致。"
+      },
+      "career": {
+        "en": "Apprenticeship, professional standards, or formal study may offer a path forward. Choose instruction that welcomes questions and explains its methods.",
+        "zh": "学徒学习、专业标准或正规课程可能带来进路。选择欢迎提问并能解释方法的教学。"
+      },
+      "personalGrowth": {
+        "en": "Consider which inherited beliefs still feel chosen. Meaningful belonging can coexist with a thoughtful examination of what your community teaches.",
+        "zh": "思考哪些继承而来的信念仍是你主动选择的。有意义的归属，可以与对群体教导的审慎检视并存。"
+      },
+      "advice": {
+        "en": "Ask a knowledgeable person why a practice exists, then decide what part deserves a place in your life.",
+        "zh": "向熟悉的人询问一项实践为何存在，再决定哪些部分值得留在生活中。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Dogma",
+          "zh": "教条"
+        },
+        {
+          "en": "Conformity pressure",
+          "zh": "从众压力"
+        },
+        {
+          "en": "Independent inquiry",
+          "zh": "独立探究"
+        }
+      ],
+      "general": {
+        "en": "A received rule may be losing its relevance, or rejection of all guidance may be leaving you unsupported. Examine the rule and its effects specifically.",
+        "zh": "既有规则可能失去适用性，而拒绝一切指导也可能让你缺乏支持。具体检视规则及其影响。"
+      },
+      "love": {
+        "en": "External expectations may be crowding out the relationship’s own needs. Build agreements around freely chosen values rather than appearances alone.",
+        "zh": "外界期待可能挤占关系本身的需要。根据自由选择的价值建立约定，不要只顾外在形式。"
+      },
+      "career": {
+        "en": "An established procedure may need challenge or adaptation. Gather reasons and propose an alternative that preserves useful safeguards.",
+        "zh": "既定流程可能需要质疑或调整。收集理由，提出保留有效保障的替代方案。"
+      },
+      "personalGrowth": {
+        "en": "You can question an authority without having every replacement answer. Seek communities where disagreement does not require self-erasure.",
+        "zh": "质疑权威时，不必已经拥有全部替代答案。寻找允许分歧、无需抹去自我的群体。"
+      },
+      "advice": {
+        "en": "Name one inherited expectation you want to keep and one you want to renegotiate.",
+        "zh": "说出一项你愿意保留的既有期待，以及一项你想重新协商的期待。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Which tradition supports my values in practice?",
+        "zh": "哪一项传统在实践中支持了我的价值？"
+      },
+      {
+        "en": "Can I ask questions in the communities where I seek belonging?",
+        "zh": "在我寻求归属的群体中，我能够提问吗？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-05.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "tradition",
+      "learning",
+      "belonging"
+    ]
+  },
+  {
+    "id": "major-06",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 6,
+    "name": {
+      "en": "The Lovers",
+      "zh": "恋人"
+    },
+    "romanNumeral": "VI",
+    "imagePath": "/assets/variants/major-06/standard.webp",
+    "element": "air",
+    "story": {
+      "en": "Two unclothed figures stand beneath a radiant winged figure. Different trees rise behind them, and a mountain occupies the distance between their bodies. The scene gives connection an atmosphere of exposure and significance. A modern reading broadens the encounter beyond romance: attraction becomes a question of honest choice, mutual recognition, and whether your commitments express the values you actually want to live.",
+      "zh": "两位未着衣的人物站在明亮的有翼形象下，各自背后生长着不同的树，远山出现在两人之间。画面让相遇带着坦露与郑重。现代阅读把它扩展到爱情之外：吸引也关乎诚实选择、彼此承认，以及自己的承诺是否体现真正愿意实践的价值。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Two figures stand openly beneath an angel.",
+          "zh": "两个人物坦露地站在天使下方。"
+        },
+        "traditional": {
+          "en": "Human love and covenant.",
+          "zh": "人间之爱与盟约。"
+        },
+        "reflection": {
+          "en": "Modern reflection: connection deepens when choice and consent are explicit.",
+          "zh": "现代反思：当选择与同意被清楚表达，连接才可能加深。"
+        }
+      },
+      {
+        "image": {
+          "en": "A serpent winds around the tree behind one figure.",
+          "zh": "一方背后的树上缠绕着蛇。"
+        },
+        "traditional": {
+          "en": "Knowledge and its consequences.",
+          "zh": "知识及其后果。"
+        },
+        "reflection": {
+          "en": "Modern reflection: examine the cost and responsibility of a compelling choice.",
+          "zh": "现代反思：检视一个有吸引力的选择所带来的代价与责任。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Alignment",
+          "zh": "契合"
+        },
+        {
+          "en": "Connection",
+          "zh": "连接"
+        },
+        {
+          "en": "Choice",
+          "zh": "选择"
+        }
+      ],
+      "general": {
+        "en": "A meaningful decision may ask you to align desire with principle. Choose with awareness of what your yes commits you to and what it leaves behind.",
+        "zh": "重要决定可能要求欲望与原则保持一致。选择时，看清自己的同意意味着承担什么，也意味着放下什么。"
+      },
+      "love": {
+        "en": "Mutual openness can strengthen attraction and trust. Explore whether your values and expectations support the kind of bond you both want.",
+        "zh": "相互开放能增强吸引与信任。探索双方的价值与期待，是否支持彼此想要的关系。"
+      },
+      "career": {
+        "en": "A partnership or role may be attractive because it fits your values. Check shared priorities and how disagreements will be handled before committing.",
+        "zh": "合作或岗位可能因契合价值而有吸引力。投入前，确认共同优先项，以及处理分歧的方式。"
+      },
+      "personalGrowth": {
+        "en": "Notice where your daily choices reveal your actual commitments. Integrity grows when you can acknowledge desire without surrendering discernment.",
+        "zh": "观察日常选择如何显露真实承诺。能够承认欲望，又保留辨识力时，内在一致性便会增长。"
+      },
+      "advice": {
+        "en": "State the value behind your choice and invite an honest conversation with anyone directly affected.",
+        "zh": "说明选择背后的价值，并邀请直接受到影响的人坦诚交流。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Misalignment",
+          "zh": "不契合"
+        },
+        {
+          "en": "Ambivalence",
+          "zh": "矛盾"
+        },
+        {
+          "en": "Divided loyalty",
+          "zh": "忠诚分裂"
+        }
+      ],
+      "general": {
+        "en": "Desire, obligation, and values may be pulling in different directions. Make the competing needs visible before seeking a quick resolution.",
+        "zh": "欲望、义务与价值可能把你拉向不同方向。寻求迅速解决之前，先把相互竞争的需要说清楚。"
+      },
+      "love": {
+        "en": "A difference in expectations deserves conversation rather than a verdict about compatibility. Check consent, reciprocity, and what each person can honestly offer.",
+        "zh": "期待差异需要交流，而非立即裁定是否适合。检查同意、互惠，以及双方能够诚实给予的内容。"
+      },
+      "career": {
+        "en": "A collaboration may look appealing while concealing conflicting priorities. Clarify incentives and responsibilities before allowing pressure to decide for you.",
+        "zh": "合作看似诱人，却可能隐藏优先项冲突。明确动机与责任，不要让压力替你决定。"
+      },
+      "personalGrowth": {
+        "en": "You may be choosing approval at the expense of a central value. Explore what a more congruent choice would require and what support it needs.",
+        "zh": "你可能为了获得认可而牺牲重要价值。探索更一致的选择需要什么，以及需要哪些支持。"
+      },
+      "advice": {
+        "en": "Delay a pressured commitment long enough to explain your doubts and hear the other perspective.",
+        "zh": "面对受压的承诺，留出时间说明疑虑，并听取另一方的视角。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What value do I want this choice to express?",
+        "zh": "我希望这个选择体现什么价值？"
+      },
+      {
+        "en": "Have I confused strong attraction with shared intention?",
+        "zh": "我是否把强烈吸引等同于共同意愿？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-06.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "relationships",
+      "values",
+      "choice"
+    ]
+  },
+  {
+    "id": "major-07",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 7,
+    "name": {
+      "en": "The Chariot",
+      "zh": "战车"
+    },
+    "romanNumeral": "VII",
+    "imagePath": "/assets/variants/major-07/standard.webp",
+    "element": "water",
+    "story": {
+      "en": "A charioteer stands beneath a starry canopy while a black sphinx and a white sphinx rest before the vehicle. A city remains behind the figure, and no ordinary reins visibly connect the driver to the pair. The scene turns movement into a problem of coordination. In modern reflection, progress depends on directing different motives toward a chosen destination without pretending tension has disappeared.",
+      "zh": "战车上的人物站在星光华盖下，黑白两只狮身人面兽卧在车前，城市留在身后，驾驶者与双兽间看不到通常的缰绳。画面把前进变成协调的问题。现代反思认为，进展来自把不同动机引向选定目标，同时承认张力仍然存在。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Black and white sphinxes sit before the vehicle.",
+          "zh": "黑白两只狮身人面兽卧在战车前。"
+        },
+        "traditional": {
+          "en": "Triumph through directed power.",
+          "zh": "经引导的力量所取得的胜利。"
+        },
+        "reflection": {
+          "en": "Modern reflection: coordinate conflicting motives instead of denying one.",
+          "zh": "现代反思：协调相互冲突的动机，不必否认其中一方。"
+        }
+      },
+      {
+        "image": {
+          "en": "A canopy patterned with stars covers the driver.",
+          "zh": "有星星图案的华盖覆在驾驶者上方。"
+        },
+        "traditional": {
+          "en": "A princely vehicle of conquest.",
+          "zh": "象征征服的王者座驾。"
+        },
+        "reflection": {
+          "en": "Modern reflection: let a clear purpose organize effort.",
+          "zh": "现代反思：让明确的目的组织行动。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Direction",
+          "zh": "方向"
+        },
+        {
+          "en": "Determination",
+          "zh": "决心"
+        },
+        {
+          "en": "Coordination",
+          "zh": "协调"
+        }
+      ],
+      "general": {
+        "en": "Progress may require a firm destination and coordinated effort. Define success clearly enough that competing impulses can be managed rather than followed in turn.",
+        "zh": "进展可能需要坚定目标与协调行动。清楚定义成功，让不同冲动得到管理，而非轮流掌舵。"
+      },
+      "love": {
+        "en": "A shared direction can help a relationship move forward. Make sure initiative is mutual and that one person is not driving past the other’s pace.",
+        "zh": "共同方向有助于关系前进。确保主动性来自双方，也避免一方的节奏越过另一方。"
+      },
+      "career": {
+        "en": "Bring priorities, people, and deadlines into one workable route. Determination helps most when accompanied by a way to measure progress and adjust.",
+        "zh": "把优先项、人员与期限整合为可行路线。决心搭配衡量进度与调整的方法时更有帮助。"
+      },
+      "personalGrowth": {
+        "en": "Practice keeping a promise to yourself through distraction. Self-direction can hold strong feelings without allowing every feeling to determine the route.",
+        "zh": "练习在干扰中兑现对自己的承诺。自主引导能够容纳强烈感受，又不让每个感受决定路线。"
+      },
+      "advice": {
+        "en": "Choose a destination, identify two competing pressures, and decide how each will be handled.",
+        "zh": "选定目的地，找出两种相互竞争的压力，并决定如何分别应对。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Loss of direction",
+          "zh": "方向迷失"
+        },
+        {
+          "en": "Force",
+          "zh": "强推"
+        },
+        {
+          "en": "Competing agendas",
+          "zh": "目标冲突"
+        }
+      ],
+      "general": {
+        "en": "Pushing harder may amplify a conflict in direction. Stop long enough to establish whether the goal and the method still belong together.",
+        "zh": "继续用力可能放大方向冲突。停一下，确认目标与方法是否仍相互配合。"
+      },
+      "love": {
+        "en": "A race to define the relationship can obscure what either person wants. Slow down and negotiate a pace that preserves choice.",
+        "zh": "急着定义关系，可能遮住双方真正的愿望。放慢脚步，协商能够保留选择的节奏。"
+      },
+      "career": {
+        "en": "Misaligned goals or constant urgency may be wasting effort. Reset the brief and clarify who decides when priorities collide.",
+        "zh": "目标不一致或持续紧迫感可能浪费努力。重设任务说明，并明确优先项冲突时由谁决定。"
+      },
+      "personalGrowth": {
+        "en": "Control may be masking fear of uncertainty. Build tolerance for a measured pause without treating it as defeat.",
+        "zh": "控制欲可能掩盖对不确定的恐惧。练习接受有意识的暂停，不把它视为失败。"
+      },
+      "advice": {
+        "en": "Reduce speed, check the destination, and remove one unnecessary struggle before resuming.",
+        "zh": "减速、核对方向，在继续之前减少一项不必要的争执。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Where am I going, and whose definition of success am I using?",
+        "zh": "我要去哪里，又在使用谁对成功的定义？"
+      },
+      {
+        "en": "What needs coordination rather than more force?",
+        "zh": "什么需要协调，而不是更多强推？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-07.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "direction",
+      "will",
+      "progress"
+    ]
+  },
+  {
+    "id": "major-08",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 8,
+    "name": {
+      "en": "Strength",
+      "zh": "力量"
+    },
+    "romanNumeral": "VIII",
+    "imagePath": "/assets/variants/major-08/standard.webp",
+    "element": "fire",
+    "story": {
+      "en": "A woman bends toward a lion, her hands near its mouth. Flowers link the figures, and an infinity-shaped sign floats above her head. The contrast between human gentleness and animal power makes this an unusual picture of strength. In modern reflection, courage involves staying present with strong impulses, using patience and clear limits instead of assuming that force is the only effective response.",
+      "zh": "女子俯身靠近狮子，双手放在它的嘴边。花环连接两者，头顶悬着无限形状的符号。人的温和与动物力量形成对比，呈现出不同寻常的力量。现代反思把勇气理解为陪伴强烈冲动，以耐心与清楚边界回应，而不认定武力是唯一有效的方式。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Hands rest at the lion’s jaws without a weapon.",
+          "zh": "双手放在狮子的上下颚旁，没有武器。"
+        },
+        "traditional": {
+          "en": "Fortitude governing passion.",
+          "zh": "坚毅引导激情。"
+        },
+        "reflection": {
+          "en": "Modern reflection: work with an emotion before acting on it.",
+          "zh": "现代反思：行动之前，先与情绪相处并理解它。"
+        }
+      },
+      {
+        "image": {
+          "en": "A garland of flowers connects woman and lion.",
+          "zh": "花环连接女子与狮子。"
+        },
+        "traditional": {
+          "en": "A gentle bond of spiritual strength.",
+          "zh": "灵性力量所形成的温和联结。"
+        },
+        "reflection": {
+          "en": "Modern reflection: kindness can be firm without becoming harsh.",
+          "zh": "现代反思：善意也可以坚定，无需变得苛刻。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Courage",
+          "zh": "勇气"
+        },
+        {
+          "en": "Compassion",
+          "zh": "慈悲"
+        },
+        {
+          "en": "Steadiness",
+          "zh": "稳定"
+        }
+      ],
+      "general": {
+        "en": "A difficult situation may respond to patient firmness. Recognize the intensity involved and choose a response that preserves dignity as well as boundaries.",
+        "zh": "困难情境可能需要耐心而坚定的回应。承认其中的强度，同时维护尊严与边界。"
+      },
+      "love": {
+        "en": "Gentleness can make a vulnerable conversation possible. Listen without ridicule, while remembering that compassion does not require accepting harmful behavior.",
+        "zh": "温柔能让脆弱的谈话成为可能。不带嘲讽地聆听，同时记住慈悲不要求接纳伤害行为。"
+      },
+      "career": {
+        "en": "Steady leadership can lower the temperature of conflict. Address the issue directly and give people room to recover and improve.",
+        "zh": "稳定的领导能降低冲突强度。直接处理问题，也给人恢复与改进的空间。"
+      },
+      "personalGrowth": {
+        "en": "You can feel anger, fear, or desire without being reduced to it. Practice naming the impulse and choosing the behavior that follows.",
+        "zh": "你可以感到愤怒、恐惧或欲望，却不必被它们定义。练习说出冲动，再选择接下来的行为。"
+      },
+      "advice": {
+        "en": "Take one calming breath, name a clear limit, and respond with the least force that can do the job.",
+        "zh": "先平稳呼吸，说出明确限制，再以足够有效的最小力度回应。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Self-doubt",
+          "zh": "自我怀疑"
+        },
+        {
+          "en": "Strain",
+          "zh": "紧绷"
+        },
+        {
+          "en": "Suppressed emotion",
+          "zh": "情绪压抑"
+        }
+      ],
+      "general": {
+        "en": "Constant self-control may be consuming more energy than you can replenish. Strength may now mean acknowledging a limit and accepting support.",
+        "zh": "持续自控可能消耗了来不及补充的精力。此时的力量可能意味着承认限度、接受支持。"
+      },
+      "love": {
+        "en": "Resentment may grow where someone is always expected to be patient. Say what is difficult before endurance becomes silent withdrawal.",
+        "zh": "当一方总被要求耐心时，怨气可能积累。在忍耐变成沉默退缩前，说出困难。"
+      },
+      "career": {
+        "en": "Pressure to remain composed may hide overload. Share the practical constraints and seek a realistic distribution of responsibility.",
+        "zh": "必须始终镇定的压力可能掩盖过载。说明实际限制，争取合理分配责任。"
+      },
+      "personalGrowth": {
+        "en": "A harsh inner voice can make normal emotion feel like failure. Practice a kinder form of discipline that includes recovery.",
+        "zh": "苛刻的内在声音会把正常情绪变成失败。练习更友善、也包含恢复的纪律。"
+      },
+      "advice": {
+        "en": "Reduce one demand and ask for specific help instead of proving that you can carry everything.",
+        "zh": "减少一项要求，并寻求具体帮助，无需证明自己能承担一切。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What would firm kindness look like in this situation?",
+        "zh": "在此情境中，坚定的善意会是什么样子？"
+      },
+      {
+        "en": "Where am I confusing strength with never needing help?",
+        "zh": "在哪些地方，我把力量等同于永远不需要帮助？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-08.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "courage",
+      "emotions",
+      "compassion"
+    ]
+  },
+  {
+    "id": "major-09",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 9,
+    "name": {
+      "en": "The Hermit",
+      "zh": "隐士"
+    },
+    "romanNumeral": "IX",
+    "imagePath": "/assets/variants/major-09/standard.webp",
+    "element": "earth",
+    "story": {
+      "en": "An older figure stands on a high, pale ridge, holding a lantern and a staff. A star shines inside the lantern, but its light reaches only a small part of the surrounding space. The image offers guidance without flooding the whole landscape. In modern reflection, solitude can help you gather understanding and eventually share it, while remembering that perspective remains partial and human connection still matters.",
+      "zh": "年长的人物站在高处浅色山脊上，手持灯笼与长杖。星光在灯中亮起，却只照到周围一小片空间。画面给出引导，没有照亮整片景观。现代反思认为，独处能帮助人整理理解，并在适当时分享；同时也提醒，视角终究有限，与人的连接依然重要。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A star shines inside the raised lantern.",
+          "zh": "举起的灯笼里有一颗星。"
+        },
+        "traditional": {
+          "en": "A beacon of attainment.",
+          "zh": "有所领悟后的灯火。"
+        },
+        "reflection": {
+          "en": "Modern reflection: share what experience has genuinely taught you.",
+          "zh": "现代反思：分享经验真正教会你的事。"
+        }
+      },
+      {
+        "image": {
+          "en": "A staff supports the standing figure.",
+          "zh": "长杖支撑着站立的人物。"
+        },
+        "traditional": {
+          "en": "Prudent support on a solitary path.",
+          "zh": "独行道路上的审慎支撑。"
+        },
+        "reflection": {
+          "en": "Modern reflection: a reflective practice can steady an uncertain step.",
+          "zh": "现代反思：稳定的反思习惯能支持尚不确定的脚步。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Contemplation",
+          "zh": "沉思"
+        },
+        {
+          "en": "Discernment",
+          "zh": "辨识"
+        },
+        {
+          "en": "Guidance",
+          "zh": "引导"
+        }
+      ],
+      "general": {
+        "en": "A quiet interval may help separate your own judgment from surrounding noise. Seek depth rather than a quick answer that merely settles discomfort.",
+        "zh": "安静的间隔有助于区分自身判断与外界噪音。追求深入理解，而非只为消除不适的快速答案。"
+      },
+      "love": {
+        "en": "Personal space can strengthen connection when its purpose is understood. Explain your need for reflection and agree on a way to reconnect.",
+        "zh": "当目的被理解时，个人空间可以加强连接。说明反思的需要，并约定重新联系的方式。"
+      },
+      "career": {
+        "en": "Concentrated study or an experienced mentor may be useful. Make room for careful work before deciding what deserves public presentation.",
+        "zh": "专注研究或有经验的导师可能有所帮助。先为深入工作留出空间，再决定什么值得公开呈现。"
+      },
+      "personalGrowth": {
+        "en": "Review experience without demanding an instant lesson from every difficulty. Insight often emerges when you can notice patterns over time.",
+        "zh": "回顾经验，不必要求每个困难立刻提供教训。当你能长期观察模式时，领悟往往会逐渐出现。"
+      },
+      "advice": {
+        "en": "Create a short period of undistracted reflection and record one insight worth carrying back into daily life.",
+        "zh": "安排一段不受干扰的反思时间，记下一点值得带回日常生活的领悟。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Isolation",
+          "zh": "孤立"
+        },
+        {
+          "en": "Withdrawal",
+          "zh": "退缩"
+        },
+        {
+          "en": "Endless searching",
+          "zh": "无尽寻索"
+        }
+      ],
+      "general": {
+        "en": "Reflection may have become a way to postpone contact or action. Ask whether more solitude is adding understanding or repeating the same loop.",
+        "zh": "反思可能变成拖延接触与行动的方式。看看更多独处是在增加理解，还是重复相同循环。"
+      },
+      "love": {
+        "en": "Distance without explanation can be painful. Offer a simple account of your needs and check whether withdrawing is preventing a necessary conversation.",
+        "zh": "没有解释的距离可能令人难受。简单说明需要，并检查退缩是否在阻止必要的谈话。"
+      },
+      "career": {
+        "en": "Private expertise may be disconnected from feedback. Share a draft or question with someone who can help test your conclusions.",
+        "zh": "独自积累的专长可能缺少反馈。向能帮助检验结论的人分享草稿或问题。"
+      },
+      "personalGrowth": {
+        "en": "You do not need complete self-understanding before belonging with others. Let trustworthy company interrupt an unhelpful cycle of self-analysis.",
+        "zh": "不必完全理解自己，才有资格与人相处。让可靠的陪伴打断无益的自我分析循环。"
+      },
+      "advice": {
+        "en": "Reach out to one trusted person with a specific question or an invitation to spend time together.",
+        "zh": "联系一位信任的人，提出一个具体问题，或邀请对方一起相处。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Is my solitude making me clearer, or simply less reachable?",
+        "zh": "独处让我更清晰，还是只让别人更难接近我？"
+      },
+      {
+        "en": "What knowledge am I ready to share rather than keep refining alone?",
+        "zh": "什么知识已经可以分享，不必继续独自完善？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-09.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "solitude",
+      "wisdom",
+      "mentorship"
+    ]
+  },
+  {
+    "id": "major-10",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 10,
+    "name": {
+      "en": "Wheel of Fortune",
+      "zh": "命运之轮"
+    },
+    "romanNumeral": "X",
+    "imagePath": "/assets/variants/major-10/standard.webp",
+    "element": "fire",
+    "story": {
+      "en": "A great wheel hangs among clouds, surrounded by winged figures reading books. A sphinx rests above it while other creatures rise and descend along its sides. Movement and stillness occupy the same picture. In modern reflection, changing conditions are neither a personal verdict nor a guarantee of luck; the question is how to adapt while keeping a dependable center in your choices and habits.",
+      "zh": "巨轮悬在云间，周围有读书的有翼形象。狮身人面兽停在顶端，其他生物沿两侧升降。运动与静止同时存在于画面。现代反思认为，条件变化既不是对个人价值的裁定，也不是好运保证；问题在于如何适应变化，同时在选择与习惯中保留可靠的中心。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Creatures rise and fall around a large wheel.",
+          "zh": "生物围绕巨轮上升和下降。"
+        },
+        "traditional": {
+          "en": "The flux of life.",
+          "zh": "生命的流转。"
+        },
+        "reflection": {
+          "en": "Modern reflection: changing conditions invite flexible plans.",
+          "zh": "现代反思：变化的条件需要可调整的计划。"
+        }
+      },
+      {
+        "image": {
+          "en": "A sphinx sits at the wheel’s top.",
+          "zh": "狮身人面兽坐在轮顶。"
+        },
+        "traditional": {
+          "en": "Equilibrium amid movement.",
+          "zh": "运动中的平衡。"
+        },
+        "reflection": {
+          "en": "Modern reflection: decide what remains a priority when circumstances shift.",
+          "zh": "现代反思：决定环境改变时，什么仍值得优先守护。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Change",
+          "zh": "变化"
+        },
+        {
+          "en": "Cycles",
+          "zh": "周期"
+        },
+        {
+          "en": "Adaptation",
+          "zh": "适应"
+        }
+      ],
+      "general": {
+        "en": "Conditions may be shifting in ways you did not choose. Notice the opening, review your options, and separate opportunity from a promise of certainty.",
+        "zh": "条件可能在未经选择的情况下改变。留意新空间，审视选项，并区分机会与确定性的承诺。"
+      },
+      "love": {
+        "en": "A relationship may be entering a different phase. Talk about how changing circumstances affect time, expectations, and the support each person needs.",
+        "zh": "关系可能进入不同阶段。讨论环境变化如何影响时间、期待，以及双方需要的支持。"
+      },
+      "career": {
+        "en": "External timing can affect even well-prepared work. Keep a flexible plan and use an emerging opportunity without relying on luck alone.",
+        "zh": "外部时机也会影响准备充分的工作。保持灵活计划，利用出现的机会，同时保留扎实准备。"
+      },
+      "personalGrowth": {
+        "en": "Look for recurring patterns without assuming they must repeat forever. A cycle becomes useful knowledge when it informs a different response.",
+        "zh": "寻找反复出现的模式，但不要认定它们必然永远重复。当周期促成新的回应，它才成为有用知识。"
+      },
+      "advice": {
+        "en": "Prepare an alternative route and identify one stable practice you can keep through changing conditions.",
+        "zh": "准备一条替代路线，并找出一种能在变化中继续保持的稳定习惯。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Resistance to change",
+          "zh": "抗拒变化"
+        },
+        {
+          "en": "Unhelpful cycle",
+          "zh": "无益循环"
+        },
+        {
+          "en": "Timing friction",
+          "zh": "时机不合"
+        }
+      ],
+      "general": {
+        "en": "You may be fighting a change that requires adjustment, or repeating a response that no longer works. Review the pattern rather than assigning blame to fate.",
+        "zh": "你可能在抵抗需要适应的变化，或重复已经失效的回应。检视模式，不必把责任交给命运。"
+      },
+      "love": {
+        "en": "Repeated conflict may follow a recognizable sequence. Describe the sequence together and change one part before it reaches the familiar impasse.",
+        "zh": "重复冲突可能遵循可辨认的顺序。一起描述这个顺序，在它走向熟悉的僵局前改变一环。"
+      },
+      "career": {
+        "en": "A delay may call for revised timing rather than abandonment. Check dependencies and improve what remains within your control.",
+        "zh": "延误可能需要调整时机，而非放弃。检查依赖条件，改善仍在掌握范围内的部分。"
+      },
+      "personalGrowth": {
+        "en": "Believing that nothing can change can itself maintain a cycle. Identify one response you have not yet tried and the support needed to try it.",
+        "zh": "相信什么都无法改变，本身也可能维持循环。找出一种尚未尝试的回应，以及尝试所需的支持。"
+      },
+      "advice": {
+        "en": "Name the recurring pattern and change one practical input instead of waiting for your luck to turn.",
+        "zh": "说出反复出现的模式，改变一个实际输入，不必只等运气改变。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What is changing outside my control, and what response remains mine?",
+        "zh": "什么正在我的控制之外改变，而我仍能选择怎样回应？"
+      },
+      {
+        "en": "Which repeating pattern would a small new action interrupt?",
+        "zh": "哪种重复模式，可以被一个小小的新行动打断？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-10.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "change",
+      "cycles",
+      "adaptation"
+    ]
+  },
+  {
+    "id": "major-11",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 11,
+    "name": {
+      "en": "Justice",
+      "zh": "正义"
+    },
+    "romanNumeral": "XI",
+    "imagePath": "/assets/variants/major-11/standard.webp",
+    "element": "air",
+    "story": {
+      "en": "A crowned figure sits between pillars with scales in one hand and an upright sword in the other. A curtain closes the space behind the seat, giving the encounter a formal focus. The picture joins weighing with deciding. In modern reflection, fairness asks for evidence, attention to consequences, and the humility to correct a conclusion when another perspective or a missing fact becomes available.",
+      "zh": "戴冠的人物坐在柱间，一手持天平，一手持直立宝剑。身后的帷幕围出正式而专注的空间。画面把衡量与决断联系起来。现代反思中的公正需要证据、对后果的关注，也需要谦逊：当新的视角或遗漏的事实出现时，愿意修正结论。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Scales hang from one hand.",
+          "zh": "一只手悬持天平。"
+        },
+        "traditional": {
+          "en": "Weighing deeds and consequences.",
+          "zh": "衡量行为与后果。"
+        },
+        "reflection": {
+          "en": "Modern reflection: give relevant evidence a fair hearing.",
+          "zh": "现代反思：让相关证据得到公正聆听。"
+        }
+      },
+      {
+        "image": {
+          "en": "A sword is held upright.",
+          "zh": "另一只手持直立的剑。"
+        },
+        "traditional": {
+          "en": "Decisive judgment.",
+          "zh": "明确的判断。"
+        },
+        "reflection": {
+          "en": "Modern reflection: make a decision you can explain and revise if needed.",
+          "zh": "现代反思：作出能够解释、必要时也能修订的决定。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Fairness",
+          "zh": "公正"
+        },
+        {
+          "en": "Accountability",
+          "zh": "问责"
+        },
+        {
+          "en": "Clarity",
+          "zh": "清晰"
+        }
+      ],
+      "general": {
+        "en": "A decision may need an honest review of facts and consequences. Apply the same standards to yourself that you ask others to meet.",
+        "zh": "决定可能需要诚实检视事实与后果。对自己应用与要求他人相同的标准。"
+      },
+      "love": {
+        "en": "Balanced agreements require both perspectives to be heard. Discuss what each person gives, needs, and considers a fair repair after conflict.",
+        "zh": "平衡的约定需要听见双方视角。讨论各自给予什么、需要什么，以及冲突后怎样修复才算公平。"
+      },
+      "career": {
+        "en": "Document expectations and use transparent criteria when evaluating work. A clear process can support a difficult decision without personalizing disagreement.",
+        "zh": "记录期待，使用透明标准评估工作。清晰流程能支持困难决定，也避免把分歧人格化。"
+      },
+      "personalGrowth": {
+        "en": "Accountability means noticing your part without claiming responsibility for everything. Separate a useful acknowledgment from excessive self-blame.",
+        "zh": "负责意味着看见自己的部分，而非承担所有责任。区分有用的承认与过度自责。"
+      },
+      "advice": {
+        "en": "List the relevant facts, hear the affected people, and explain the standard behind your choice.",
+        "zh": "列出相关事实，听取受影响者的声音，并说明选择背后的标准。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Bias",
+          "zh": "偏见"
+        },
+        {
+          "en": "Avoided responsibility",
+          "zh": "回避责任"
+        },
+        {
+          "en": "Uneven standards",
+          "zh": "标准不一"
+        }
+      ],
+      "general": {
+        "en": "A conclusion may be resting on selective evidence or unequal rules. Reopen the process and ask what information or voice was left out.",
+        "zh": "结论可能建立在选择性证据或不平等规则上。重新审视过程，询问哪些信息或声音被遗漏。"
+      },
+      "love": {
+        "en": "Keeping score may be replacing a real conversation about needs. Name a specific imbalance without turning the other person into the whole problem.",
+        "zh": "计较输赢可能取代了对需要的真实交流。指出具体失衡，不把对方整个人当作问题。"
+      },
+      "career": {
+        "en": "An evaluation may lack consistent criteria or a chance to respond. Seek clarification and document the process before drawing broader conclusions.",
+        "zh": "评估可能缺少一致标准或回应机会。先寻求澄清并记录流程，再作进一步判断。"
+      },
+      "personalGrowth": {
+        "en": "Defensiveness and self-condemnation can both block learning. Identify the actual action, its effect, and one proportionate repair.",
+        "zh": "防御与自我谴责都可能阻碍学习。辨认具体行为、其影响，以及一种适度的补救。"
+      },
+      "advice": {
+        "en": "Check one assumption for bias and correct one inconsistency you can directly influence.",
+        "zh": "检查一个可能带有偏见的假设，并修正一个自己能够影响的不一致。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What evidence would make me revise this judgment?",
+        "zh": "什么证据会让我修正这个判断？"
+      },
+      {
+        "en": "What part is mine to repair, and what is not mine to carry?",
+        "zh": "哪部分是我应当修复的，哪部分不应由我承担？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-11.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "fairness",
+      "decisions",
+      "accountability"
+    ]
+  },
+  {
+    "id": "major-12",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 12,
+    "name": {
+      "en": "The Hanged Man",
+      "zh": "倒吊人"
+    },
+    "romanNumeral": "XII",
+    "imagePath": "/assets/variants/major-12/standard.webp",
+    "element": "water",
+    "story": {
+      "en": "A figure hangs by one ankle from a leafy wooden frame. One leg bends across the other, the hands are hidden, and a bright halo surrounds a calm face. Despite the awkward position, the image does not show a struggle. In modern reflection, a pause can change the angle from which a problem is seen, provided that waiting remains a conscious choice with humane limits.",
+      "zh": "人物单脚悬在长着叶子的木架上，一条腿弯过另一条，双手藏在身后，平静面容周围有光环。姿势虽然特殊，画面却未显出挣扎。现代反思认为，暂停可以改变看待问题的角度，前提是等待仍然出于清醒选择，并保有人性的限度。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A halo surrounds the inverted head.",
+          "zh": "倒置的头部周围有光环。"
+        },
+        "traditional": {
+          "en": "Awakening within suspension.",
+          "zh": "悬置中的觉醒。"
+        },
+        "reflection": {
+          "en": "Modern reflection: a different angle may reveal a missed assumption.",
+          "zh": "现代反思：不同角度可能揭示遗漏的假设。"
+        }
+      },
+      {
+        "image": {
+          "en": "Leaves grow on the wooden frame.",
+          "zh": "木架上长着叶子。"
+        },
+        "traditional": {
+          "en": "Life held in suspension.",
+          "zh": "处于悬置之中的生命。"
+        },
+        "reflection": {
+          "en": "Modern reflection: a pause can contain development that is not yet visible.",
+          "zh": "现代反思：暂停也可能包含尚未显现的成长。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Perspective",
+          "zh": "视角"
+        },
+        {
+          "en": "Pause",
+          "zh": "暂停"
+        },
+        {
+          "en": "Letting go",
+          "zh": "放手"
+        }
+      ],
+      "general": {
+        "en": "A deliberate pause may reveal what effort alone has missed. Release one fixed expectation and observe the problem from another position.",
+        "zh": "有意识的暂停可能显露单靠努力遗漏的内容。松开一个固定期待，换个位置观察问题。"
+      },
+      "love": {
+        "en": "Listening from the other person’s position may change the conversation. Give space for reflection while keeping mutual needs and limits visible.",
+        "zh": "从对方的位置聆听，可能改变谈话。留出反思空间，也让双方需要与限度保持清楚。"
+      },
+      "career": {
+        "en": "A blocked project may benefit from reframing rather than acceleration. Test whether the goal, assumptions, or measure of success needs revision.",
+        "zh": "受阻项目可能需要重新设问，而非加速。检查目标、假设或成功标准是否需要修订。"
+      },
+      "personalGrowth": {
+        "en": "Notice the identity or outcome you are gripping most tightly. You can loosen that grip without giving up your dignity or agency.",
+        "zh": "留意自己最紧抓的身份或结果。松开执着，不等于放弃尊严或主动性。"
+      },
+      "advice": {
+        "en": "Schedule a bounded pause and write the question you want a new perspective to illuminate.",
+        "zh": "安排有时限的暂停，并写下希望新视角照亮的问题。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Stagnation",
+          "zh": "停滞"
+        },
+        {
+          "en": "Unchosen sacrifice",
+          "zh": "非自愿牺牲"
+        },
+        {
+          "en": "Avoidance",
+          "zh": "回避"
+        }
+      ],
+      "general": {
+        "en": "Waiting may have lost its purpose or end point. Distinguish useful surrender from postponing a decision that still requires your participation.",
+        "zh": "等待可能已经失去目的或终点。区分有益的放下，与推迟一个仍需要自己参与的决定。"
+      },
+      "love": {
+        "en": "One person may be sacrificing repeatedly without a shared agreement. Discuss whether the pause is mutual and what would make it fair.",
+        "zh": "一方可能在没有共同约定的情况下反复牺牲。讨论暂停是否出于双方意愿，以及怎样才公平。"
+      },
+      "career": {
+        "en": "A stalled process needs a review date and a decision owner. Identify the smallest piece that can move while the larger issue remains unresolved.",
+        "zh": "停滞流程需要复查日期和决策负责人。找出大问题未解决时，仍能推进的最小部分。"
+      },
+      "personalGrowth": {
+        "en": "Endurance is not automatically meaningful. Ask whether an old story about selflessness is preventing a necessary boundary.",
+        "zh": "忍耐并不会自动带来意义。询问有关无私的旧叙事，是否阻止自己建立必要边界。"
+      },
+      "advice": {
+        "en": "Choose a date to reassess the wait, and name one action that returns choice to you.",
+        "zh": "选择重新评估等待的日期，并说出一种能把选择权带回自己的行动。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What changes when I view this from the opposite position?",
+        "zh": "从相反位置看待此事时，什么发生了变化？"
+      },
+      {
+        "en": "What would tell me that this pause has served its purpose?",
+        "zh": "什么迹象会告诉我，这次暂停已经完成其目的？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-12.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "pause",
+      "perspective",
+      "release"
+    ]
+  },
+  {
+    "id": "major-13",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 13,
+    "name": {
+      "en": "Death",
+      "zh": "死神"
+    },
+    "romanNumeral": "XIII",
+    "imagePath": "/assets/variants/major-13/standard.webp",
+    "element": "water",
+    "story": {
+      "en": "A skeletal rider on a white horse passes figures of different ages and status. A black banner carries a pale flower, and the sun appears between distant towers. The scene places an ending beside a continuing horizon. In modern reflection, this card explores transition, grief, and renewal: allowing a finished form to end can make room for life to reorganize. It does not predict literal death.",
+      "zh": "白马上的骷髅骑士经过不同年龄与身份的人物。黑旗上有浅色花朵，太阳出现在远处双塔之间。画面把终结与仍然延伸的地平线放在一起。现代反思借此探索转变、哀伤与更新：让已经完成的形式结束，能给生活重新组织的空间。它不预言现实中的死亡。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A pale flower appears on the black banner.",
+          "zh": "黑旗上有一朵浅色花。"
+        },
+        "traditional": {
+          "en": "Life within transformation.",
+          "zh": "转化之中的生命。"
+        },
+        "reflection": {
+          "en": "Modern reflection: identify what remains alive when one form ends.",
+          "zh": "现代反思：辨认一种形式结束后，什么依然有生命力。"
+        }
+      },
+      {
+        "image": {
+          "en": "The sun lies between two distant towers.",
+          "zh": "太阳位于远处两塔之间。"
+        },
+        "traditional": {
+          "en": "Continuity beyond passage.",
+          "zh": "穿越后的延续。"
+        },
+        "reflection": {
+          "en": "Modern reflection: leave room for an unfamiliar next chapter.",
+          "zh": "现代反思：为尚不熟悉的下一章留出空间。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Transformation",
+          "zh": "转化"
+        },
+        {
+          "en": "Closure",
+          "zh": "结束"
+        },
+        {
+          "en": "Renewal",
+          "zh": "更新"
+        }
+      ],
+      "general": {
+        "en": "A chapter may need an honest ending before another can develop. Let transition include grief and practical closure rather than demanding instant reinvention.",
+        "zh": "一段经历可能需要诚实结束，下一段才有发展空间。允许转变包含哀伤与实际收尾，不必立刻焕然一新。"
+      },
+      "love": {
+        "en": "A relationship pattern may be ready to change, whether the bond continues or ends. Discuss what has finished and what each person now needs.",
+        "zh": "一种关系模式可能需要改变，无论关系继续还是结束。讨论哪些已经完成，以及双方如今需要什么。"
+      },
+      "career": {
+        "en": "An outdated role, process, or project may be consuming resources. Plan a responsible handover or closure so effort can support what remains viable.",
+        "zh": "过时的角色、流程或项目可能持续耗费资源。安排负责的交接或收尾，让努力支持仍有生命力的部分。"
+      },
+      "personalGrowth": {
+        "en": "You can outgrow a former identity without denying its importance. Acknowledge what it gave you and what you no longer need to carry.",
+        "zh": "你可以长成超出旧身份的自己，而无需否定它的重要。承认它曾给予什么，以及如今不必再背负什么。"
+      },
+      "advice": {
+        "en": "Complete one unfinished goodbye and make one practical space for the next phase.",
+        "zh": "完成一个尚未完成的告别，并为下一阶段腾出一个实际空间。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Resisted ending",
+          "zh": "抗拒结束"
+        },
+        {
+          "en": "Lingering attachment",
+          "zh": "持续依恋"
+        },
+        {
+          "en": "Incomplete transition",
+          "zh": "转变未竟"
+        }
+      ],
+      "general": {
+        "en": "A necessary change may be meeting understandable resistance. Name what you fear losing and seek support for a gradual, concrete transition.",
+        "zh": "必要变化可能遇到可以理解的抗拒。说出害怕失去什么，并为渐进而具体的转变寻求支持。"
+      },
+      "love": {
+        "en": "Holding to an old version of the bond may prevent an honest conversation. Explore whether the relationship can change without requiring either person to disappear.",
+        "zh": "紧抓关系旧貌可能妨碍坦诚交流。探索关系能否改变，同时让双方都保有自己。"
+      },
+      "career": {
+        "en": "A completed project may still occupy attention because closure is unclear. Confirm remaining obligations and release work that no longer has a useful purpose.",
+        "zh": "已完成的项目可能因收尾不清而继续占用注意力。确认剩余义务，并放下不再有用的工作。"
+      },
+      "personalGrowth": {
+        "en": "Letting go can happen in stages. Distinguish honoring the past from using it to avoid the uncertainty of the present.",
+        "zh": "放手可以分阶段进行。区分尊重过去，与借过去回避当下的不确定。"
+      },
+      "advice": {
+        "en": "Choose one manageable closure task and allow the emotional adjustment to take its own time.",
+        "zh": "选择一项可处理的收尾任务，并允许情绪调整按自身节奏进行。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What has already ended in practice, even if I have not acknowledged it?",
+        "zh": "什么在实际上已经结束，只是我还没有承认？"
+      },
+      {
+        "en": "What can I honor from the past without carrying its whole structure forward?",
+        "zh": "过去的什么值得尊重，却不必连同整个旧结构一起带走？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-13.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "transformation",
+      "closure",
+      "renewal"
+    ]
+  },
+  {
+    "id": "major-14",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 14,
+    "name": {
+      "en": "Temperance",
+      "zh": "节制"
+    },
+    "romanNumeral": "XIV",
+    "imagePath": "/assets/variants/major-14/standard.webp",
+    "element": "fire",
+    "story": {
+      "en": "A winged figure pours liquid between two cups, standing with one foot on land and the other in water. A path leads toward distant heights and a bright crown. The picture treats balance as an active exchange rather than a frozen midpoint. In modern reflection, integration asks for careful proportion, repeated adjustment, and enough patience to discover how apparently different parts of life can cooperate.",
+      "zh": "有翼的人物在两杯之间倒水，一脚踩在陆地，一脚放在水中。小路通往远处高地与明亮冠冕。画面把平衡呈现为主动交换，而非静止的中点。现代反思中的整合，需要合宜比例、反复调整，以及足够耐心，去发现看似不同的生活部分怎样相互配合。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Liquid flows between two cups.",
+          "zh": "液体在两只杯子之间流动。"
+        },
+        "traditional": {
+          "en": "Harmonizing different natures.",
+          "zh": "调和不同性质。"
+        },
+        "reflection": {
+          "en": "Modern reflection: useful balance involves ongoing adjustment.",
+          "zh": "现代反思：有用的平衡需要持续调整。"
+        }
+      },
+      {
+        "image": {
+          "en": "One foot touches land and one touches water.",
+          "zh": "一脚触地，一脚触水。"
+        },
+        "traditional": {
+          "en": "Joining material and inward life.",
+          "zh": "连接物质生活与内在生命。"
+        },
+        "reflection": {
+          "en": "Modern reflection: combine practical structure with emotional awareness.",
+          "zh": "现代反思：把实际结构与情绪觉察结合起来。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Integration",
+          "zh": "整合"
+        },
+        {
+          "en": "Moderation",
+          "zh": "适度"
+        },
+        {
+          "en": "Patience",
+          "zh": "耐心"
+        }
+      ],
+      "general": {
+        "en": "A measured combination may work better than an all-or-nothing choice. Adjust gradually and notice what proportion supports a sustainable rhythm.",
+        "zh": "适度组合可能比全有或全无的选择更有效。逐步调整，观察什么比例支持持续的节奏。"
+      },
+      "love": {
+        "en": "Differences can become workable through patient negotiation. Look for a rhythm that respects both people instead of making one person the standard.",
+        "zh": "差异能够通过耐心协商变得可行。寻找尊重双方的节奏，不必以其中一人为唯一标准。"
+      },
+      "career": {
+        "en": "Combine complementary skills and improve the process through small trials. Allow enough time for coordination instead of expecting instant harmony.",
+        "zh": "结合互补技能，通过小规模试验改善流程。为协调留出时间，不必期待立即和谐。"
+      },
+      "personalGrowth": {
+        "en": "Integration means allowing multiple needs to coexist. Experiment with a routine that includes work, rest, feeling, and thoughtful action.",
+        "zh": "整合意味着允许多种需要共存。尝试包含工作、休息、感受与审慎行动的日常安排。"
+      },
+      "advice": {
+        "en": "Change one variable at a time and observe the effect before making another adjustment.",
+        "zh": "一次改变一个因素，观察效果后再作下一次调整。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Imbalance",
+          "zh": "失衡"
+        },
+        {
+          "en": "Excess",
+          "zh": "过度"
+        },
+        {
+          "en": "Poor coordination",
+          "zh": "协调不良"
+        }
+      ],
+      "general": {
+        "en": "An uneven pace or excessive response may be making life harder to sustain. Identify the overloaded area and restore a workable proportion.",
+        "zh": "不均匀的节奏或过度回应，可能让生活难以持续。找出过载的部分，恢复可行比例。"
+      },
+      "love": {
+        "en": "Compromise may have become one-sided or conflict may be simmering beneath politeness. Discuss the actual difference instead of preserving a fragile appearance of peace.",
+        "zh": "妥协可能变成单方面承担，冲突也可能藏在客气之下。讨论真实差异，不必只维持脆弱的和平表象。"
+      },
+      "career": {
+        "en": "Poor handoffs or incompatible schedules may be undermining good work. Repair coordination before asking individuals to compensate with more effort.",
+        "zh": "交接不良或时间表冲突可能削弱好工作。先修复协调，再要求个人投入更多努力。"
+      },
+      "personalGrowth": {
+        "en": "You may be alternating between extremes because neither arrangement includes all your needs. Seek a smaller, repeatable rhythm.",
+        "zh": "你可能在极端之间摆动，因为两端都未容纳全部需要。寻找更小、更能重复的节奏。"
+      },
+      "advice": {
+        "en": "Reduce one excess and restore one basic support, then reassess after a realistic interval.",
+        "zh": "减少一项过度投入，恢复一项基础支持，并在合理间隔后重新评估。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Which two parts of my life need a better exchange?",
+        "zh": "生活中的哪两个部分，需要更好的交流与配合？"
+      },
+      {
+        "en": "What small adjustment would make my pace more sustainable?",
+        "zh": "什么小调整能让我的步调更可持续？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-14.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "balance",
+      "integration",
+      "patience"
+    ]
+  },
+  {
+    "id": "major-15",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 15,
+    "name": {
+      "en": "The Devil",
+      "zh": "恶魔"
+    },
+    "romanNumeral": "XV",
+    "imagePath": "/assets/variants/major-15/standard.webp",
+    "element": "earth",
+    "story": {
+      "en": "A horned figure stands above two people linked to a pedestal by chains. A torch points downward, and the human figures carry animal features while retaining human faces. The image gives bondage a visible structure. In modern reflection, it can help examine habits, incentives, and unequal power without shaming desire; freedom begins by understanding the real constraints and finding support for a credible next choice.",
+      "zh": "长角的人物站在两个人上方，两人被锁链连接到台座。火炬朝下，人的面孔仍在，却带有动物特征。画面把束缚呈现为可见结构。现代反思借此检视习惯、诱因与权力不平等，同时不羞辱欲望；自由始于理解真实限制，并为下一步可信的选择寻找支持。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Chains join two people to a pedestal.",
+          "zh": "锁链把两人连接到台座。"
+        },
+        "traditional": {
+          "en": "Bondage to material life.",
+          "zh": "对物质生活的束缚。"
+        },
+        "reflection": {
+          "en": "Modern reflection: identify both internal habits and external constraints.",
+          "zh": "现代反思：同时辨认内在习惯与外在限制。"
+        }
+      },
+      {
+        "image": {
+          "en": "A torch is held pointing toward the ground.",
+          "zh": "火炬被朝地面举着。"
+        },
+        "traditional": {
+          "en": "Desire turned toward the material.",
+          "zh": "转向物质的欲求。"
+        },
+        "reflection": {
+          "en": "Modern reflection: ask what a powerful reward costs over time.",
+          "zh": "现代反思：询问强烈奖励在长期中带来什么代价。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Attachment",
+          "zh": "依附"
+        },
+        {
+          "en": "Constraint",
+          "zh": "束缚"
+        },
+        {
+          "en": "Power dynamics",
+          "zh": "权力关系"
+        }
+      ],
+      "general": {
+        "en": "A compelling pattern may offer a reward while narrowing your choices. Examine its costs and the practical conditions that keep it in place.",
+        "zh": "某种强烈模式可能提供奖励，也缩小选择。检视它的代价，以及让它持续存在的实际条件。"
+      },
+      "love": {
+        "en": "Attraction and dependence deserve honest attention. Notice whether consent, autonomy, and access to support remain available to both people.",
+        "zh": "吸引与依赖需要诚实关注。观察双方是否都保有同意、自主权，以及获得支持的渠道。"
+      },
+      "career": {
+        "en": "Status, money, or fear may be binding you to an unsustainable arrangement. Assess realistic alternatives and the resources needed to change it.",
+        "zh": "地位、金钱或恐惧可能把你困在不可持续的安排里。评估现实替代方案，以及改变所需的资源。"
+      },
+      "personalGrowth": {
+        "en": "Explore a habit without turning it into your identity. Curiosity about triggers and rewards can reveal where another response becomes possible.",
+        "zh": "探索习惯，不把它变成自己的全部身份。对诱因与奖励的好奇，有助于发现其他回应的可能。"
+      },
+      "advice": {
+        "en": "Name the reward, the cost, and one source of support for widening your options.",
+        "zh": "说出奖励、代价，以及一个能帮助扩大选择的支持来源。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Loosening bonds",
+          "zh": "松动束缚"
+        },
+        {
+          "en": "Denial",
+          "zh": "否认"
+        },
+        {
+          "en": "Reclaimed choice",
+          "zh": "收回选择"
+        }
+      ],
+      "general": {
+        "en": "A binding pattern may be becoming visible enough to change. Improvement can be gradual; use practical support rather than relying on willpower alone.",
+        "zh": "束缚模式可能已经清晰到可以改变。改善可以逐步发生，借助实际支持，不必只靠意志。"
+      },
+      "love": {
+        "en": "You may be renegotiating dependence or recognizing control. Protect room for choice and seek trustworthy support if a conversation alone is insufficient.",
+        "zh": "你可能正在重新协商依赖，或认出控制。保护选择空间；若单靠交流不足，寻求可靠支持。"
+      },
+      "career": {
+        "en": "An exit or healthier agreement may be possible with preparation. Check obligations and resources before making a change you cannot easily reverse.",
+        "zh": "经过准备，可能出现退出或改善约定的机会。作出难以撤回的改变前，先核对义务与资源。"
+      },
+      "personalGrowth": {
+        "en": "Shame may tempt you to hide a recurring difficulty. Acknowledge the pattern with compassion and track small increases in genuine choice.",
+        "zh": "羞耻可能让人隐藏反复出现的困难。带着体谅承认模式，并记录真实选择空间的小幅增加。"
+      },
+      "advice": {
+        "en": "Take one supported step that reduces dependence, and recognize progress without demanding immediate liberation.",
+        "zh": "采取一个有支持的步骤来减少依赖，并承认进展，不必要求立即完全解脱。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What does this pattern give me, and what does it take away?",
+        "zh": "这种模式给了我什么，又拿走了什么？"
+      },
+      {
+        "en": "Which constraints need practical support rather than self-blame?",
+        "zh": "哪些限制需要实际支持，而不是自我责备？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-15.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "attachment",
+      "power",
+      "freedom"
+    ]
+  },
+  {
+    "id": "major-16",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 16,
+    "name": {
+      "en": "The Tower",
+      "zh": "高塔"
+    },
+    "romanNumeral": "XVI",
+    "imagePath": "/assets/variants/major-16/standard.webp",
+    "element": "fire",
+    "story": {
+      "en": "Lightning strikes a high tower, dislodging its crown while flames and figures fall through a dark sky. The image gives sudden exposure an unmistakable intensity. In modern reflection, the Tower can describe a belief, plan, or structure that no longer withstands the facts. It invites stabilization, honest assessment, and rebuilding; it does not announce an inevitable disaster or make suffering a requirement for growth.",
+      "zh": "闪电击中高塔，冠状顶端脱落，火焰与人物出现在黑暗天空中。画面强烈呈现突然暴露的时刻。现代反思中的高塔，可以指某种信念、计划或结构不再经得起事实。它邀请人先稳定、诚实评估，再重建；并不宣告灾难必然发生，也不把受苦当作成长的条件。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Lightning strikes and a crown lifts from the tower.",
+          "zh": "闪电击塔，冠状顶端被掀起。"
+        },
+        "traditional": {
+          "en": "The breaking of false doctrine.",
+          "zh": "虚假教义的破裂。"
+        },
+        "reflection": {
+          "en": "Modern reflection: facts can overturn an assumption you relied upon.",
+          "zh": "现代反思：事实可能推翻曾经依靠的假设。"
+        }
+      },
+      {
+        "image": {
+          "en": "Two figures fall beside the burning walls.",
+          "zh": "两个人物从燃烧的墙边坠落。"
+        },
+        "traditional": {
+          "en": "The human cost of collapse.",
+          "zh": "崩塌中的人之代价。"
+        },
+        "reflection": {
+          "en": "Modern reflection: attend to people and immediate needs before extracting a lesson.",
+          "zh": "现代反思：先照顾人和眼前需要，再讨论教训。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Disruption",
+          "zh": "冲击"
+        },
+        {
+          "en": "Revelation",
+          "zh": "显露"
+        },
+        {
+          "en": "Reassessment",
+          "zh": "重新评估"
+        }
+      ],
+      "general": {
+        "en": "New information may challenge a structure that seemed secure. Stabilize what needs immediate care, then examine what can be repaired or replaced.",
+        "zh": "新信息可能挑战看似稳固的结构。先稳定眼前需要照顾的部分，再检视哪些能够修复或替换。"
+      },
+      "love": {
+        "en": "An unexpected truth can unsettle a relationship’s assumptions. Allow space for honest response and practical boundaries before deciding what follows.",
+        "zh": "意外真相可能动摇关系中的假设。先为真实回应与实际边界留出空间，再决定下一步。"
+      },
+      "career": {
+        "en": "A plan may need rapid revision when a weakness becomes visible. Communicate facts clearly, protect essential work, and avoid defending a failed premise.",
+        "zh": "弱点显露时，计划可能需要迅速修订。清楚交流事实，保护关键工作，不必继续捍卫失效前提。"
+      },
+      "personalGrowth": {
+        "en": "A shaken belief can be disorienting without making your whole identity invalid. Let understanding be rebuilt from specific evidence and lived experience.",
+        "zh": "信念动摇可能让人迷失，却不意味着整个自我无效。以具体证据与生活经验重新建立理解。"
+      },
+      "advice": {
+        "en": "Handle the immediate need first, ask for support, and postpone sweeping conclusions until you have clearer information.",
+        "zh": "先处理眼前需要，寻求支持，待信息更清楚后再作全面结论。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Avoided reckoning",
+          "zh": "回避检视"
+        },
+        {
+          "en": "Early repair",
+          "zh": "及早修复"
+        },
+        {
+          "en": "Internal upheaval",
+          "zh": "内在震荡"
+        }
+      ],
+      "general": {
+        "en": "A weakness may be noticed before it becomes more disruptive, or its implications may be kept out of view. Address the specific problem without catastrophizing.",
+        "zh": "弱点可能在扩大影响之前被发现，也可能一直被回避。处理具体问题，不必把它推演成最坏结局。"
+      },
+      "love": {
+        "en": "A fragile peace may depend on leaving something unsaid. Choose a safe, constructive way to discuss what the relationship’s current structure cannot hold.",
+        "zh": "脆弱和平可能依赖于某事不被说出。选择安全而有建设性的方式，讨论现有关系结构容纳不了的内容。"
+      },
+      "career": {
+        "en": "Ignoring a known flaw can make repair harder. Raise a documented concern and propose a manageable correction before expanding the project.",
+        "zh": "忽略已知缺陷会让修复更困难。扩大项目前，提出有记录的问题和可处理的修正方案。"
+      },
+      "personalGrowth": {
+        "en": "You may be quietly revising a belief while appearing unchanged. Give yourself time to integrate the shift and seek company that can tolerate uncertainty.",
+        "zh": "你可能正悄悄修改信念，外表却似乎未变。给自己时间整合变化，寻求能够容纳不确定的陪伴。"
+      },
+      "advice": {
+        "en": "Make one preventive repair and distinguish the actual issue from the frightening story surrounding it.",
+        "zh": "完成一项预防性修复，并区分实际问题与围绕它的可怕想象。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Which assumption is no longer supported by the facts?",
+        "zh": "哪一个假设已经不再受到事实支持？"
+      },
+      {
+        "en": "What needs stabilizing before I decide what this experience means?",
+        "zh": "在决定这段经历意味着什么之前，什么需要先得到稳定？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-16.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "disruption",
+      "truth",
+      "rebuilding"
+    ]
+  },
+  {
+    "id": "major-17",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 17,
+    "name": {
+      "en": "The Star",
+      "zh": "星星"
+    },
+    "romanNumeral": "XVII",
+    "imagePath": "/assets/variants/major-17/standard.webp",
+    "element": "air",
+    "story": {
+      "en": "Beneath a large star and seven smaller ones, a kneeling figure pours water onto the land and into a pool. A bird rests in a tree nearby. The open body and unhurried exchange give the landscape a quality of replenishment. In modern reflection, hope becomes a practice of restoring trust, sharing what can be given, and noticing small signs that life remains capable of growth.",
+      "zh": "大星与七颗小星之下，跪姿人物把水分别倒向土地与池中，附近树上停着鸟。坦露的身体与从容的交换，让景观带着补充与恢复的意味。现代反思让希望成为一种实践：修复信任，分享能够给予的内容，并看见生活仍能生长的细小迹象。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Water pours from two vessels onto land and into a pool.",
+          "zh": "水从两个容器倒向土地与水池。"
+        },
+        "traditional": {
+          "en": "Freely given life and renewal.",
+          "zh": "自由给予的生命与更新。"
+        },
+        "reflection": {
+          "en": "Modern reflection: replenish both your inner resources and everyday surroundings.",
+          "zh": "现代反思：同时补充内在资源与日常环境。"
+        }
+      },
+      {
+        "image": {
+          "en": "One large star shines among seven smaller stars.",
+          "zh": "一颗大星在七颗小星之间闪耀。"
+        },
+        "traditional": {
+          "en": "Interior light.",
+          "zh": "内在之光。"
+        },
+        "reflection": {
+          "en": "Modern reflection: keep a modest direction even when the whole route is unknown.",
+          "zh": "现代反思：即使不知完整路线，也能保留一个朴素方向。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Hope",
+          "zh": "希望"
+        },
+        {
+          "en": "Restoration",
+          "zh": "恢复"
+        },
+        {
+          "en": "Trust",
+          "zh": "信任"
+        }
+      ],
+      "general": {
+        "en": "Recovery may begin through small, credible signs of possibility. Let hope coexist with realism and give your resources time to replenish.",
+        "zh": "恢复可能始于微小而可信的可能性。让希望与现实感并存，也给资源补充的时间。"
+      },
+      "love": {
+        "en": "Gentle honesty can help rebuild trust after strain. Offer warmth without demanding that either person feel completely healed before connecting.",
+        "zh": "温和诚实能帮助紧张之后的信任重建。给予温暖，无需要求双方完全恢复后才能连接。"
+      },
+      "career": {
+        "en": "A meaningful vision may restore motivation. Translate it into a manageable contribution and seek collaborators who support steady development.",
+        "zh": "有意义的愿景可能恢复动力。把它转化为可承担的贡献，并寻找支持稳步发展的伙伴。"
+      },
+      "personalGrowth": {
+        "en": "Notice what helps you feel less defended and more able to participate in life. Restoration can be quiet and still be real.",
+        "zh": "留意什么让你不必那么防备，也更能参与生活。恢复可以安静，却依然真实。"
+      },
+      "advice": {
+        "en": "Choose one replenishing practice and one small action that supports the future you hope for.",
+        "zh": "选择一种恢复精力的习惯，以及一个支持理想未来的小行动。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Discouragement",
+          "zh": "灰心"
+        },
+        {
+          "en": "Disconnected hope",
+          "zh": "希望脱节"
+        },
+        {
+          "en": "Depleted faith",
+          "zh": "信念耗损"
+        }
+      ],
+      "general": {
+        "en": "Possibility may feel distant because energy or trust has been depleted. Begin with a believable next step instead of requiring immediate optimism.",
+        "zh": "精力或信任耗损时，可能性会显得遥远。先从可信的下一步开始，不必要求立刻乐观。"
+      },
+      "love": {
+        "en": "Disappointment may be making openness feel risky. Name what would help trust return and distinguish a present person from an old hurt.",
+        "zh": "失望可能让开放显得危险。说出什么有助于信任回归，并区分眼前的人与过去的伤。"
+      },
+      "career": {
+        "en": "An inspiring goal may have lost contact with daily work. Reconnect it to a concrete task or reconsider whether it is still your goal.",
+        "zh": "鼓舞人心的目标可能与日常工作脱节。把它重新连接到具体任务，或确认它是否仍属于你。"
+      },
+      "personalGrowth": {
+        "en": "You may be judging your recovery by someone else’s pace. Track a small sign of increased capacity rather than measuring only your mood.",
+        "zh": "你可能按别人的速度评判自己的恢复。记录能力有所增加的小迹象，而不只衡量心情。"
+      },
+      "advice": {
+        "en": "Ask for one realistic form of support and reduce the pressure to feel hopeful on command.",
+        "zh": "寻求一种现实支持，并减少必须立刻感到希望的压力。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What small evidence of renewal can I honestly recognize?",
+        "zh": "我能诚实承认的微小更新迹象是什么？"
+      },
+      {
+        "en": "What restores trust without asking me to ignore reality?",
+        "zh": "什么能够恢复信任，同时不要求我忽略现实？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-17.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "hope",
+      "restoration",
+      "trust"
+    ]
+  },
+  {
+    "id": "major-18",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 18,
+    "name": {
+      "en": "The Moon",
+      "zh": "月亮"
+    },
+    "romanNumeral": "XVIII",
+    "imagePath": "/assets/variants/major-18/standard.webp",
+    "element": "water",
+    "story": {
+      "en": "A moon with a face shines above a dog and a wolf, while a small crustacean rises from water. A winding path passes between two towers into the distance. The scene offers a route but limited visibility, with familiar and unfamiliar life reacting together. In modern reflection, imagination can enrich an experience or amplify uncertainty; careful observation helps separate feeling, interpretation, and what can actually be checked.",
+      "zh": "带面孔的月亮照着狗与狼，小小甲壳动物从水中升起。曲折小路穿过双塔，伸向远方。画面给出路线，却限制视野，熟悉与陌生的生命同时回应。现代反思认为，想象既能丰富体验，也会放大不确定；仔细观察有助于区分感受、解读与实际能够核查的内容。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A path leads between two towers toward the distance.",
+          "zh": "小路穿过两塔，伸向远处。"
+        },
+        "traditional": {
+          "en": "Passage into the unknown.",
+          "zh": "通往未知的道路。"
+        },
+        "reflection": {
+          "en": "Modern reflection: take a limited next step when the full picture is unclear.",
+          "zh": "现代反思：全貌不清时，采取范围有限的下一步。"
+        }
+      },
+      {
+        "image": {
+          "en": "A dog and a wolf lift their heads toward the moon.",
+          "zh": "狗与狼朝月亮抬头。"
+        },
+        "traditional": {
+          "en": "Instinctive fears in reflected light.",
+          "zh": "反射光下的本能恐惧。"
+        },
+        "reflection": {
+          "en": "Modern reflection: a strong feeling deserves attention without becoming evidence by itself.",
+          "zh": "现代反思：强烈感受值得关注，却不能独自成为证据。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Ambiguity",
+          "zh": "模糊"
+        },
+        {
+          "en": "Imagination",
+          "zh": "想象"
+        },
+        {
+          "en": "Uncertainty",
+          "zh": "不确定"
+        }
+      ],
+      "general": {
+        "en": "Important details may be unclear, allowing imagination to fill the gaps. Slow down, distinguish impressions from evidence, and tolerate a provisional answer.",
+        "zh": "重要细节可能尚不清楚，想象因而填补空白。放慢步调，区分印象与证据，接受暂时性的答案。"
+      },
+      "love": {
+        "en": "Anxiety or idealization may be coloring how you read another person. Ask a grounded question and avoid treating a feeling as proof of intent.",
+        "zh": "焦虑或理想化可能影响你对他人的理解。提出扎实的问题，不把感受当作对方意图的证明。"
+      },
+      "career": {
+        "en": "An unclear brief or incomplete information can create unnecessary worry. Confirm assumptions in writing before building a larger plan around them.",
+        "zh": "说明不清或资料不全会制造额外担忧。围绕假设制定更大计划前，先以书面确认。"
+      },
+      "personalGrowth": {
+        "en": "Dreams, images, and feelings can offer material for reflection without requiring literal interpretation. Notice recurring themes and how they relate to daily experience.",
+        "zh": "梦、意象与感受可以成为反思材料，不必按字面解释。观察反复主题，以及它们与日常经验的关系。"
+      },
+      "advice": {
+        "en": "Write three columns: what happened, what you felt, and what you inferred. Verify one inference if possible.",
+        "zh": "分三栏写下发生的事、自己的感受与作出的推断。若可以，核查其中一个推断。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Emerging clarity",
+          "zh": "逐渐清晰"
+        },
+        {
+          "en": "Confusion loop",
+          "zh": "困惑循环"
+        },
+        {
+          "en": "Unexamined fear",
+          "zh": "未审视的恐惧"
+        }
+      ],
+      "general": {
+        "en": "A confusing situation may be clearing, or repeated speculation may be obscuring it further. Check which new fact has actually changed your understanding.",
+        "zh": "困惑情境可能逐渐清晰，也可能被反复猜测进一步遮蔽。检查哪条新事实真正改变了理解。"
+      },
+      "love": {
+        "en": "A misunderstanding may become discussable when assumptions are named. Give each person room to explain without forcing certainty about every feeling.",
+        "zh": "当假设被说出，误解就可能得到讨论。给双方解释空间，不必要求每种感受都完全确定。"
+      },
+      "career": {
+        "en": "Contradictory messages need clarification at the source. Avoid circulating an interpretation as established fact until the relevant details are confirmed.",
+        "zh": "相互矛盾的信息需要向来源澄清。相关细节确认前，不要把解释当成既定事实传播。"
+      },
+      "personalGrowth": {
+        "en": "You may be learning to recognize a fear pattern earlier. Ground yourself in present observations and seek support when reflection becomes a distressing loop.",
+        "zh": "你可能正在学会更早识别恐惧模式。回到当下观察；当反思变成令人痛苦的循环时，寻求支持。"
+      },
+      "advice": {
+        "en": "Update one belief using verified information, and leave the unresolved part explicitly unresolved.",
+        "zh": "用核实的信息更新一个信念，并明确保留尚未解决的部分。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Which part of this story is observation, and which part is interpretation?",
+        "zh": "这个故事中，哪些是观察，哪些是解读？"
+      },
+      {
+        "en": "What fact could I check before letting fear choose my next step?",
+        "zh": "在让恐惧决定下一步之前，我能核查什么事实？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-18.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "uncertainty",
+      "imagination",
+      "discernment"
+    ]
+  },
+  {
+    "id": "major-19",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 19,
+    "name": {
+      "en": "The Sun",
+      "zh": "太阳"
+    },
+    "romanNumeral": "XIX",
+    "imagePath": "/assets/variants/major-19/standard.webp",
+    "element": "fire",
+    "story": {
+      "en": "A child rides a white horse beneath a large sun, carrying a flowing red banner. Sunflowers rise behind a low wall, and the scene opens outward with bright visibility. Unlike the Moon’s limited light, this image makes recognition feel direct and embodied. In modern reflection, joy can mean meeting a moment openly, acknowledging real progress, and sharing warmth without needing every difficulty to have disappeared.",
+      "zh": "孩子骑着白马，在大太阳下举着飘动的红旗。低墙后长着向日葵，明亮视野向外展开。与月亮的有限光线不同，这里让理解显得直接而有形。现代反思中的喜悦，可以是开放地面对一刻、承认真正进展，并分享温暖，而不要求所有困难都已消失。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A child rides a white horse with a red banner.",
+          "zh": "孩子骑着白马，举着红旗。"
+        },
+        "traditional": {
+          "en": "Renewed simplicity and vitality.",
+          "zh": "更新后的纯真与生命力。"
+        },
+        "reflection": {
+          "en": "Modern reflection: let a real achievement be enjoyed without overcomplicating it.",
+          "zh": "现代反思：让真实成就被享受，不必把它复杂化。"
+        }
+      },
+      {
+        "image": {
+          "en": "A large sun shines over sunflowers and a wall.",
+          "zh": "大太阳照着向日葵与围墙。"
+        },
+        "traditional": {
+          "en": "Direct illumination.",
+          "zh": "直接的照明。"
+        },
+        "reflection": {
+          "en": "Modern reflection: clear information can release energy once spent on guessing.",
+          "zh": "现代反思：清晰信息能释放原本用于猜测的精力。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Joy",
+          "zh": "喜悦"
+        },
+        {
+          "en": "Clarity",
+          "zh": "清晰"
+        },
+        {
+          "en": "Vitality",
+          "zh": "活力"
+        }
+      ],
+      "general": {
+        "en": "Something may be easier to see and appreciate now. Recognize the progress that is real, while keeping expectations proportionate to the evidence.",
+        "zh": "某些事现在可能更容易看清与欣赏。承认真正进展，同时让期待与证据相称。"
+      },
+      "love": {
+        "en": "Warmth and straightforward expression can support closeness. Make room for shared pleasure and say clearly what you appreciate about the other person.",
+        "zh": "温暖与直接表达有助于亲近。为共同快乐留出空间，并清楚说出欣赏对方的地方。"
+      },
+      "career": {
+        "en": "Visible results or a clear explanation may bring useful recognition. Share credit and use the increased confidence to support the next practical step.",
+        "zh": "可见成果或清楚说明可能带来认可。分享功劳，并用增长的信心支持下一步实际行动。"
+      },
+      "personalGrowth": {
+        "en": "Notice where you feel engaged, playful, and at ease in your own presence. Enjoyment can be information about what sustains you.",
+        "zh": "观察何时自己投入、好玩，也能自在地与自己相处。愉悦能提示什么在持续滋养你。"
+      },
+      "advice": {
+        "en": "Celebrate one specific success and share one honest expression of appreciation.",
+        "zh": "庆祝一项具体成功，并表达一份真诚欣赏。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Muted joy",
+          "zh": "喜悦减弱"
+        },
+        {
+          "en": "Overexposure",
+          "zh": "过度曝光"
+        },
+        {
+          "en": "Unrealistic optimism",
+          "zh": "不切实际的乐观"
+        }
+      ],
+      "general": {
+        "en": "Joy may be obscured by pressure to appear happy, or confidence may be outrunning the facts. Return to a modest pleasure and a clear assessment.",
+        "zh": "必须显得快乐的压力可能遮住喜悦，信心也可能跑在事实前面。回到朴素快乐与清楚评估。"
+      },
+      "love": {
+        "en": "A cheerful surface may be leaving less pleasant feelings unheard. Invite an honest conversation that allows affection and difficulty to coexist.",
+        "zh": "欢快表面可能让不愉快的感受无处被听见。邀请诚实交流，让关爱与困难能够同时存在。"
+      },
+      "career": {
+        "en": "Visibility can bring pressure or inflated promises. Check capacity before expanding commitments, and protect time for the work behind the presentation.",
+        "zh": "受到关注也会带来压力或夸大承诺。扩大投入前检查能力，并保护呈现背后的工作时间。"
+      },
+      "personalGrowth": {
+        "en": "You do not need to earn joy by eliminating every flaw. Let a small good experience count without turning it into proof that everything is fine.",
+        "zh": "不必消除所有缺点才有资格快乐。承认小小的好体验，也无需把它当作一切都好的证明。"
+      },
+      "advice": {
+        "en": "Reduce one performance demand and choose a simple pleasure that does not need an audience.",
+        "zh": "减少一项表演性的要求，选择一种不需要观众的简单快乐。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What progress can I appreciate without exaggerating it?",
+        "zh": "什么进展值得欣赏，又不必夸大？"
+      },
+      {
+        "en": "Where do I feel free to be warm and unguarded?",
+        "zh": "在哪里，我能够温暖而不必设防地存在？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-19.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "joy",
+      "clarity",
+      "vitality"
+    ]
+  },
+  {
+    "id": "major-20",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 20,
+    "name": {
+      "en": "Judgement",
+      "zh": "审判"
+    },
+    "romanNumeral": "XX",
+    "imagePath": "/assets/variants/major-20/standard.webp",
+    "element": "fire",
+    "story": {
+      "en": "An angel sounds a trumpet above figures rising with lifted arms from open tombs. The banner bears a cross, and the response extends beyond a single family in the foreground. The image stages an awakening that asks for an answer. In modern reflection, it can mark an honest life review, a renewed sense of purpose, or a chance to respond differently to something you can no longer ignore.",
+      "zh": "天使在上方吹响号角，人们从打开的墓中起身举臂。旗帜带着十字，回应者不止前景的一家人。画面呈现要求回应的觉醒。现代反思可借此进行诚实的人生回顾、重新认识目的，或把它视为一个机会：面对无法继续忽视的事，作出不同于以往的回应。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "An angel blows a trumpet with a cross-marked banner.",
+          "zh": "天使吹着带十字旗的号角。"
+        },
+        "traditional": {
+          "en": "A summons to transformation.",
+          "zh": "召唤转化。"
+        },
+        "reflection": {
+          "en": "Modern reflection: recognize a call to action that fits your considered values.",
+          "zh": "现代反思：认出与审慎价值相符的行动召唤。"
+        }
+      },
+      {
+        "image": {
+          "en": "Figures rise from open tombs with arms extended.",
+          "zh": "人物从打开的墓中起身并伸开双臂。"
+        },
+        "traditional": {
+          "en": "Renewal in response.",
+          "zh": "回应中的更新。"
+        },
+        "reflection": {
+          "en": "Modern reflection: a past identity need not dictate your next response.",
+          "zh": "现代反思：过去的身份不必决定下一次回应。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Awakening",
+          "zh": "觉醒"
+        },
+        {
+          "en": "Review",
+          "zh": "回顾"
+        },
+        {
+          "en": "Renewed purpose",
+          "zh": "重获目的"
+        }
+      ],
+      "general": {
+        "en": "A period of honest review may clarify what now asks for your response. Use the past as information and choose a direction with renewed responsibility.",
+        "zh": "诚实回顾可能澄清如今需要你回应的事。把过去当作信息，并带着更新的责任感选择方向。"
+      },
+      "love": {
+        "en": "Acknowledging the history of a bond can make a new agreement possible. A second chance needs changed behavior and mutual willingness, not memory alone.",
+        "zh": "承认关系历史，可能让新约定成为可能。第二次机会需要行为变化与双方意愿，而不只靠回忆。"
+      },
+      "career": {
+        "en": "Review your work in light of the contribution you want to make. A renewed role or direction becomes clearer when you name what experience has taught you.",
+        "zh": "根据想作出的贡献回顾工作。说清经验教会了什么，新的角色或方向就更容易明确。"
+      },
+      "personalGrowth": {
+        "en": "You can take responsibility without sentencing yourself to a permanent identity. Let reflection lead toward repair, learning, and a more deliberate response.",
+        "zh": "你可以承担责任，而不把自己判定为永远如此。让反思走向修复、学习与更有意识的回应。"
+      },
+      "advice": {
+        "en": "Write a brief life review: what to acknowledge, what to repair, and what to answer next.",
+        "zh": "写一份简短回顾：什么需要承认，什么需要修复，接下来需要回应什么。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Self-judgment",
+          "zh": "自我审判"
+        },
+        {
+          "en": "Avoided call",
+          "zh": "回避召唤"
+        },
+        {
+          "en": "Unfinished review",
+          "zh": "回顾未竟"
+        }
+      ],
+      "general": {
+        "en": "A needed review may be delayed by fear of judgment or a demand for certainty. Begin with one honest acknowledgment rather than a sweeping verdict.",
+        "zh": "对评价的恐惧或对确定性的要求，可能拖延必要回顾。先作出一个诚实承认，不必急着全面裁决。"
+      },
+      "love": {
+        "en": "Old accusations may be replaying without creating repair. Focus on specific behavior, present willingness, and whether a renewed agreement is realistic.",
+        "zh": "旧指责可能不断重演，却没有带来修复。关注具体行为、当下意愿，以及重新约定是否现实。"
+      },
+      "career": {
+        "en": "You may be ignoring feedback because it feels like a judgment of your whole ability. Separate actionable information from unfair or vague criticism.",
+        "zh": "你可能因为反馈像是对全部能力的否定而忽视它。区分可执行信息与不公或含糊的批评。"
+      },
+      "personalGrowth": {
+        "en": "A harsh inner tribunal can keep you from learning. Review the event with context and identify a response that is proportionate and possible.",
+        "zh": "苛刻的内在法庭会阻碍学习。结合背景回顾事件，找出适度且能够做到的回应。"
+      },
+      "advice": {
+        "en": "Choose one piece of useful feedback and convert it into a specific action you can review later.",
+        "zh": "选择一条有用反馈，把它转化为日后可以复查的具体行动。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What am I being asked to respond to more consciously?",
+        "zh": "什么正在邀请我作出更有意识的回应？"
+      },
+      {
+        "en": "How can I review the past without turning it into a permanent sentence?",
+        "zh": "我怎样回顾过去，而不把它变成永久判决？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-20.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "awakening",
+      "review",
+      "purpose"
+    ]
+  },
+  {
+    "id": "major-21",
+    "arcana": "major",
+    "suit": "major",
+    "rank": 21,
+    "name": {
+      "en": "The World",
+      "zh": "世界"
+    },
+    "romanNumeral": "XXI",
+    "imagePath": "/assets/variants/major-21/standard.webp",
+    "element": "earth",
+    "story": {
+      "en": "A dancing figure holds two wands inside an oval wreath. At the four corners, a human face, eagle, lion, and bull look inward from clouds. The composition gathers movement into a complete frame without making the dancer still. In modern reflection, completion is the integration of experience: recognize the whole journey, honor what was learned, and make a conscious transition rather than immediately chasing another unfinished task.",
+      "zh": "舞动的人物在椭圆花环中手持两根杖。四角的人面、鹰、狮与牛从云中向内望。构图把运动收进完整边框，却没有让舞者静止。现代反思中的完成，是经验的整合：看见整段旅程、尊重所学，并有意识地过渡，而非立刻追逐下一项未竟任务。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "An oval wreath surrounds a dancing figure.",
+          "zh": "椭圆花环围住舞动的人物。"
+        },
+        "traditional": {
+          "en": "Wholeness and consummation.",
+          "zh": "整体与圆满。"
+        },
+        "reflection": {
+          "en": "Modern reflection: completion can include movement into a new phase.",
+          "zh": "现代反思：完成也能包含走向新阶段的运动。"
+        }
+      },
+      {
+        "image": {
+          "en": "Four different creatures occupy the corners.",
+          "zh": "四种不同形象位于四角。"
+        },
+        "traditional": {
+          "en": "A comprehensive cosmic order.",
+          "zh": "包容整体的宇宙秩序。"
+        },
+        "reflection": {
+          "en": "Modern reflection: recognize how different parts of your experience belong together.",
+          "zh": "现代反思：看见不同经验部分如何共同构成整体。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Completion",
+          "zh": "完成"
+        },
+        {
+          "en": "Integration",
+          "zh": "整合"
+        },
+        {
+          "en": "Belonging",
+          "zh": "归属"
+        }
+      ],
+      "general": {
+        "en": "A cycle may be ready for acknowledgment and closure. Gather what you have learned and let completion register before choosing the next undertaking.",
+        "zh": "一个阶段可能已经值得确认与收尾。整理所学，让完成真正被感受到，再选择下一项投入。"
+      },
+      "love": {
+        "en": "A bond may feel more integrated into the wider shape of life. Recognize the distinct people within the partnership and the world of connections around it.",
+        "zh": "关系可能更完整地融入生活。看见伴侣关系中的独立个人，也看见周围更广阔的连接。"
+      },
+      "career": {
+        "en": "A substantial piece of work may be reaching delivery or public use. Finish the handover, document the learning, and give credit to the whole contribution.",
+        "zh": "重要工作可能接近交付或实际使用。完成交接、记录所学，并承认各方贡献。"
+      },
+      "personalGrowth": {
+        "en": "You may be able to hold formerly separate parts of your story together. Wholeness can include imperfection without erasing the value of the journey.",
+        "zh": "你可能已经能把曾经分离的故事部分放在一起。完整可以包含不完美，而不抹去旅程价值。"
+      },
+      "advice": {
+        "en": "Mark the ending with a concrete ritual, complete the remaining handoff, and allow time to appreciate the whole.",
+        "zh": "用具体仪式标记结束，完成剩余交接，并留出欣赏整体的时间。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Incomplete closure",
+          "zh": "收尾未全"
+        },
+        {
+          "en": "Loose ends",
+          "zh": "未尽细节"
+        },
+        {
+          "en": "Unacknowledged progress",
+          "zh": "进展未被承认"
+        }
+      ],
+      "general": {
+        "en": "A cycle may be nearly complete while one practical or emotional thread remains open. Identify that thread instead of treating the whole effort as unfinished.",
+        "zh": "一个阶段可能接近完成，却仍有一条实际或情绪线索未收好。找出那条线索，不必把全部努力都视为未完成。"
+      },
+      "love": {
+        "en": "An unresolved conversation may be preventing a sense of arrival. Discuss what is still needed without demanding a perfect relationship as the condition for peace.",
+        "zh": "未解决的谈话可能阻止安定感。讨论仍需要什么，不必把完美关系当作安心的前提。"
+      },
+      "career": {
+        "en": "Final documentation, acceptance, or handover may be missing. Define the remaining completion criteria and resist expanding the scope at the finish line.",
+        "zh": "最后的文档、验收或交接可能缺失。定义剩余完成标准，避免临近终点时扩大范围。"
+      },
+      "personalGrowth": {
+        "en": "You may be discounting growth because it does not look total. Recognize what has changed and choose one remaining task that truly belongs to this cycle.",
+        "zh": "你可能因为成长并不彻底而低估它。承认已经发生的变化，并选择一项真正属于本阶段的剩余任务。"
+      },
+      "advice": {
+        "en": "Write a short definition of done, finish one loose end, and acknowledge the progress already made.",
+        "zh": "简要写下完成的定义，处理一个未尽细节，并承认已经取得的进展。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What would let me honestly call this chapter complete?",
+        "zh": "什么能让我诚实地说，这一章已经完成？"
+      },
+      {
+        "en": "Which parts of this journey deserve recognition before I begin again?",
+        "zh": "在再次开始前，这段旅程的哪些部分值得被看见？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot, Part II (first published 1910; 1922 reprint)",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card artwork; visually checked against contact-major.jpg; exact scan rights unverified",
+        "url": "/assets/tarot/major/major-21.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "completion",
+      "integration",
+      "belonging"
+    ]
+  }
+]

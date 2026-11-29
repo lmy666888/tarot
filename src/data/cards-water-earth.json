@@ -1,0 +1,4062 @@
+[
+  {
+    "id": "cups-01",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 1,
+    "name": {
+      "en": "Ace of Cups",
+      "zh": "圣杯一"
+    },
+    "imagePath": "/assets/variants/cups-01/standard.webp",
+    "element": "Water",
+    "story": {
+      "en": "A hand emerging from a cloud presents a cup above a pool of water lilies. Water spills outward while a dove descends toward the vessel. The scene has no human recipient yet: its invitation remains open. As a modern reflective story, it asks how a new feeling might become care rather than merely intensity.",
+      "zh": "云中伸出一只手，将圣杯托在睡莲池上方。水向外流淌，一只鸽子正向杯中俯冲。画面还没有接过杯子的人，邀请仍然敞开。作为现代反思故事，它询问：一份新生的感受，怎样才能化作关怀，而不只是强烈的情绪？"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A cup pours water into a lily-covered pool.",
+          "zh": "圣杯将水倾入长着睡莲的池塘。"
+        },
+        "traditional": {
+          "en": "Waite connects this vessel with nourishment, heartfelt joy and abundance.",
+          "zh": "韦特将这只杯与滋养、由衷的喜悦及丰盛联系起来。"
+        },
+        "reflection": {
+          "en": "Notice which feelings replenish you and which only demand a response.",
+          "zh": "留意哪些感受滋养你，哪些感受只要求你立刻回应。"
+        }
+      },
+      {
+        "image": {
+          "en": "A dove carries a cross-marked wafer toward the cup.",
+          "zh": "鸽子衔着带十字的薄饼飞向杯中。"
+        },
+        "traditional": {
+          "en": "Waite describes a Christian sacramental image; this is a particular religious vocabulary, not a universal requirement.",
+          "zh": "韦特描述的是基督教圣礼意象；这属于特定宗教语汇，并非普遍要求。"
+        },
+        "reflection": {
+          "en": "Ask what receiving kindness means within your own beliefs.",
+          "zh": "依照自己的信念，思考接纳善意对你意味着什么。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Openness",
+          "zh": "敞开"
+        },
+        {
+          "en": "Nourishment",
+          "zh": "滋养"
+        },
+        {
+          "en": "New feeling",
+          "zh": "新感受"
+        }
+      ],
+      "general": {
+        "en": "A tender beginning needs space and a receptive response.",
+        "zh": "一份柔软的新开始需要空间，也需要愿意接纳的回应。"
+      },
+      "love": {
+        "en": "Express affection as an invitation and leave room for the other person’s choice.",
+        "zh": "把好感表达为邀请，同时尊重对方的选择。"
+      },
+      "career": {
+        "en": "A creative idea may become useful when you give it an initial form.",
+        "zh": "给创意一个初步形式，它才可能发挥作用。"
+      },
+      "personalGrowth": {
+        "en": "Practice naming emotions before deciding what they mean.",
+        "zh": "先练习说出情绪，再判断它们意味着什么。"
+      },
+      "advice": {
+        "en": "Offer one sincere gesture without demanding an outcome.",
+        "zh": "做一件真诚的小事，不要求特定结果。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Overflow",
+          "zh": "满溢"
+        },
+        {
+          "en": "Withholding",
+          "zh": "压抑"
+        },
+        {
+          "en": "Emotional change",
+          "zh": "情绪变化"
+        }
+      ],
+      "general": {
+        "en": "Feelings may be difficult to contain or difficult to access.",
+        "zh": "情绪可能难以承受，也可能暂时难以触及。"
+      },
+      "love": {
+        "en": "Check whether silence protects a boundary or conceals an unmet need.",
+        "zh": "辨认沉默是在保护边界，还是掩盖尚未被满足的需要。"
+      },
+      "career": {
+        "en": "An inspiring project may need rest or clearer emotional investment.",
+        "zh": "令人振奋的项目也可能需要休息，或更明确的投入理由。"
+      },
+      "personalGrowth": {
+        "en": "Make room for disappointment without treating sensitivity as failure.",
+        "zh": "允许失望存在，不把敏感视为失败。"
+      },
+      "advice": {
+        "en": "Reduce pressure and find a safe way to express one feeling.",
+        "zh": "降低压力，用安全的方式表达一种感受。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What am I ready to receive?",
+        "zh": "我准备好接纳什么？"
+      },
+      {
+        "en": "How can I offer care without overextending myself?",
+        "zh": "我怎样关心别人，又不透支自己？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/cups-01/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "emotion",
+      "beginnings",
+      "care"
+    ]
+  },
+  {
+    "id": "cups-02",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 2,
+    "name": {
+      "en": "Two of Cups",
+      "zh": "圣杯二"
+    },
+    "imagePath": "/assets/variants/cups-02/standard.webp",
+    "element": "Water",
+    "story": {
+      "en": "Two people face each other and lift separate cups toward a shared exchange. Above them a winged lion and intertwined staff make the meeting feel ceremonial. Neither cup disappears into the other. Read as a modern story, their connection begins with recognition and continues through reciprocal choices, rather than a promise that attraction alone can sustain a bond.",
+      "zh": "两人相对而立，各自举起杯子，准备进行共同的交换。上方的翼狮与缠绕权杖使这次会面带上仪式感。两只杯子并没有融为一体。作为现代故事，联结始于相互看见，并靠彼此的持续选择维系，而非仅凭吸引力就能长久的承诺。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Two figures offer cups to one another.",
+          "zh": "两个人相互举杯。"
+        },
+        "traditional": {
+          "en": "Waite lists affinity, friendship, sympathy and union among the traditional meanings.",
+          "zh": "韦特列出的传统含义包括亲和、友谊、同理与联合。"
+        },
+        "reflection": {
+          "en": "Look for reciprocity in actions as well as words.",
+          "zh": "除了语言，也在行动中寻找相互回应。"
+        }
+      },
+      {
+        "image": {
+          "en": "A winged lion’s head appears above an intertwined staff.",
+          "zh": "缠绕的杖上方出现带翼的狮头。"
+        },
+        "traditional": {
+          "en": "Waite identifies the staff as the caduceus of Hermes but declines to give its further esoteric meaning.",
+          "zh": "韦特把这根杖识别为赫尔墨斯双蛇杖，但没有进一步解释其秘传含义。"
+        },
+        "reflection": {
+          "en": "An impressive symbol cannot replace an explicit agreement between people.",
+          "zh": "再动人的象征，也不能代替人与人之间清楚的约定。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Reciprocity",
+          "zh": "相互回应"
+        },
+        {
+          "en": "Partnership",
+          "zh": "伙伴关系"
+        },
+        {
+          "en": "Agreement",
+          "zh": "共识"
+        }
+      ],
+      "general": {
+        "en": "A useful alliance grows when both sides can participate freely.",
+        "zh": "双方都能自由参与时，合作关系才更有生命力。"
+      },
+      "love": {
+        "en": "Discuss what mutual care looks like rather than assuming identical expectations.",
+        "zh": "讨论双方怎样理解关怀，不默认彼此的期待完全一致。"
+      },
+      "career": {
+        "en": "A one-to-one collaboration benefits from shared goals and clear roles.",
+        "zh": "一对一合作需要共同目标和清晰分工。"
+      },
+      "personalGrowth": {
+        "en": "Receiving support can be as important as offering it.",
+        "zh": "接纳支持和提供支持同样重要。"
+      },
+      "advice": {
+        "en": "Ask for a clear response and listen to it.",
+        "zh": "提出清楚的邀请，也认真聆听回答。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Imbalance",
+          "zh": "失衡"
+        },
+        {
+          "en": "Misunderstanding",
+          "zh": "误解"
+        },
+        {
+          "en": "Repair",
+          "zh": "修复"
+        }
+      ],
+      "general": {
+        "en": "An exchange may be uneven or its terms unclear.",
+        "zh": "一段交换可能不够平衡，或双方尚未说清条件。"
+      },
+      "love": {
+        "en": "Name a disagreement directly; this card cannot establish another person’s hidden feelings.",
+        "zh": "直接说出分歧；这张牌不能确认另一个人的隐秘心意。"
+      },
+      "career": {
+        "en": "Revisit responsibilities before resentment becomes the working arrangement.",
+        "zh": "在怨气变成日常合作模式之前，重新商定责任。"
+      },
+      "personalGrowth": {
+        "en": "Notice when you abandon your own preferences to preserve agreement.",
+        "zh": "留意自己何时为了维持一致而放弃真实偏好。"
+      },
+      "advice": {
+        "en": "Clarify one expectation and allow an honest difference.",
+        "zh": "厘清一项期待，也允许真实的差异。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Where is the exchange mutual?",
+        "zh": "这段交换在哪些地方是相互的？"
+      },
+      {
+        "en": "What agreement needs to be spoken aloud?",
+        "zh": "哪项约定需要明确说出口？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/cups-02/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "relationships",
+      "reciprocity",
+      "collaboration"
+    ]
+  },
+  {
+    "id": "cups-03",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 3,
+    "name": {
+      "en": "Three of Cups",
+      "zh": "圣杯三"
+    },
+    "imagePath": "/assets/variants/cups-03/standard.webp",
+    "element": "Water",
+    "story": {
+      "en": "Three figures raise their cups in a circle, surrounded by fruit and growing plants. Their celebration occupies a shared patch of ground rather than an isolated throne. The picture can become a modern story about joy that gains strength through company: a milestone is acknowledged, contributions are remembered, and belonging is made through participation.",
+      "zh": "三个人围成一圈举杯，周围可见果实与植物。她们在共同的土地上庆祝，没有谁独坐王座。这幅图可以成为关于共同喜悦的现代故事：一个阶段得到纪念，每个人的付出被记住，而归属感来自一起参与。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Three raised cups form a shared toast.",
+          "zh": "三只高举的杯子形成共同的祝酒。"
+        },
+        "traditional": {
+          "en": "Waite associates the scene with a happy conclusion, merriment and solace.",
+          "zh": "韦特把这个场景与圆满收尾、欢庆及安慰联系起来。"
+        },
+        "reflection": {
+          "en": "Consider who deserves to be included in your celebration.",
+          "zh": "想想谁也应该被邀请分享你的庆祝。"
+        }
+      },
+      {
+        "image": {
+          "en": "Fruit and vegetation surround the figures.",
+          "zh": "果实和植物围绕着人物。"
+        },
+        "traditional": {
+          "en": "The garden supports Waite’s reading of plenty and fulfilment.",
+          "zh": "花园意象支持韦特关于丰盛与完成的解读。"
+        },
+        "reflection": {
+          "en": "Recognize the care and cooperation behind an apparent abundance.",
+          "zh": "看见表面丰盛背后的照料与合作。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Community",
+          "zh": "社群"
+        },
+        {
+          "en": "Celebration",
+          "zh": "庆祝"
+        },
+        {
+          "en": "Shared joy",
+          "zh": "共享喜悦"
+        }
+      ],
+      "general": {
+        "en": "A milestone becomes richer when acknowledged with others.",
+        "zh": "与他人共同纪念，能让一个里程碑更有意义。"
+      },
+      "love": {
+        "en": "Supportive friendships can nourish a partnership without defining it.",
+        "zh": "支持性的友谊可以滋养伴侣关系，而不替它作决定。"
+      },
+      "career": {
+        "en": "Recognize team contributions after completing a demanding phase.",
+        "zh": "完成艰难阶段后，认可团队中每个人的贡献。"
+      },
+      "personalGrowth": {
+        "en": "Let yourself enjoy companionship without needing to perform.",
+        "zh": "允许自己自在相处，不必总是表现得很好。"
+      },
+      "advice": {
+        "en": "Arrange a modest gathering that includes quieter contributors.",
+        "zh": "安排一次适度的聚会，也照顾较安静的参与者。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Excess",
+          "zh": "过度"
+        },
+        {
+          "en": "Exclusion",
+          "zh": "排斥"
+        },
+        {
+          "en": "Social fatigue",
+          "zh": "社交疲惫"
+        }
+      ],
+      "general": {
+        "en": "A celebration may be masking exhaustion or leaving someone outside.",
+        "zh": "庆祝可能掩盖疲惫，也可能让某个人被排除在外。"
+      },
+      "love": {
+        "en": "Discuss social boundaries instead of treating gossip as relationship evidence.",
+        "zh": "讨论社交边界，不把传闻当作关系事实。"
+      },
+      "career": {
+        "en": "Check whether networking has displaced the work people gathered to do.",
+        "zh": "检查社交应酬是否挤占了原本要完成的工作。"
+      },
+      "personalGrowth": {
+        "en": "You may need fewer invitations and more nourishing contact.",
+        "zh": "你可能需要更少邀约，以及更有滋养的联系。"
+      },
+      "advice": {
+        "en": "Choose the company and pace that let you stay present.",
+        "zh": "选择能让自己真正投入的伙伴与节奏。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Who helps me feel included?",
+        "zh": "谁让我感到被接纳？"
+      },
+      {
+        "en": "What would a sustainable celebration look like?",
+        "zh": "怎样庆祝才不会让人透支？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/cups-03/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "community",
+      "friendship",
+      "celebration"
+    ]
+  },
+  {
+    "id": "cups-04",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 4,
+    "name": {
+      "en": "Four of Cups",
+      "zh": "圣杯四"
+    },
+    "imagePath": "/assets/variants/cups-04/standard.webp",
+    "element": "Water",
+    "story": {
+      "en": "A seated figure folds their arms beneath a tree. Three cups stand nearby while a fourth arrives from a cloud, unnoticed or unwelcome. Nothing in the image tells us whether the offer is suitable. As a modern reflective scene, the pause asks for discernment: boredom, recovery and a meaningful refusal can look surprisingly similar from outside.",
+      "zh": "一个人抱臂坐在树下，面前三只杯子整齐摆放，云中又递来第四只杯子，却似乎没有被看见或接纳。画面没有说明这份邀请是否合适。作为现代反思场景，这段停顿提醒我们细辨：无聊、恢复精力和有意义的拒绝，从外表看可能十分相似。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "The seated figure folds their arms beneath a tree.",
+          "zh": "坐在树下的人双臂交叉。"
+        },
+        "traditional": {
+          "en": "Waite reads the posture through weariness, dissatisfaction and satiety.",
+          "zh": "韦特把这种姿态解读为疲倦、不满与厌足。"
+        },
+        "reflection": {
+          "en": "Check whether withdrawal restores you or keeps you stuck.",
+          "zh": "辨认退开一会儿是在恢复精力，还是让自己停滞。"
+        }
+      },
+      {
+        "image": {
+          "en": "A hand offers a fourth cup beside three on the ground.",
+          "zh": "地上已有三杯，一只手又递来第四杯。"
+        },
+        "traditional": {
+          "en": "Waite describes a fresh offer that brings no apparent consolation.",
+          "zh": "韦特描述了一份新的馈赠，但它似乎未带来安慰。"
+        },
+        "reflection": {
+          "en": "Evaluate the actual offer before accepting or dismissing it.",
+          "zh": "在接受或拒绝之前，先看清邀请本身。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Pause",
+          "zh": "停顿"
+        },
+        {
+          "en": "Discontent",
+          "zh": "不满足"
+        },
+        {
+          "en": "Discernment",
+          "zh": "辨别"
+        }
+      ],
+      "general": {
+        "en": "A quiet interval can reveal what ordinary rewards no longer satisfy.",
+        "zh": "一段安静期可以显露：惯常的回报已无法满足什么需要。"
+      },
+      "love": {
+        "en": "Explain your need for space so it is not mistaken for indifference.",
+        "zh": "说明自己需要空间，避免被误解为冷漠。"
+      },
+      "career": {
+        "en": "Question whether a stalled project lacks meaning, rest or useful feedback.",
+        "zh": "分辨项目停滞是缺乏意义、休息，还是有效反馈。"
+      },
+      "personalGrowth": {
+        "en": "Observe dissatisfaction without rushing to fill it.",
+        "zh": "观察不满足，不急着把空缺填满。"
+      },
+      "advice": {
+        "en": "Make one deliberate choice after a short pause.",
+        "zh": "稍作停顿后，认真做一个选择。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Reengagement",
+          "zh": "重新投入"
+        },
+        {
+          "en": "New interest",
+          "zh": "新兴趣"
+        },
+        {
+          "en": "Restlessness",
+          "zh": "躁动"
+        }
+      ],
+      "general": {
+        "en": "Interest may be returning, though novelty alone may not meet the underlying need.",
+        "zh": "兴趣可能重新出现，但新鲜感未必能满足深层需要。"
+      },
+      "love": {
+        "en": "A small conversation can reopen contact without deciding the whole relationship.",
+        "zh": "一次简短谈话可以恢复联系，不必立刻决定关系的全部走向。"
+      },
+      "career": {
+        "en": "Try a revised task or learning opportunity before abandoning the field.",
+        "zh": "放弃整个领域之前，先尝试调整任务或学习方式。"
+      },
+      "personalGrowth": {
+        "en": "Differentiate genuine curiosity from the urge to escape discomfort.",
+        "zh": "区分真正的好奇和想逃开不适的冲动。"
+      },
+      "advice": {
+        "en": "Test a new option in a limited, reversible way.",
+        "zh": "用范围有限、可以调整的方式试试新选择。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What am I no longer nourished by?",
+        "zh": "什么已无法继续滋养我？"
+      },
+      {
+        "en": "Is this pause a choice or a habit?",
+        "zh": "这次停顿是主动选择，还是惯性？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/cups-04/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "pause",
+      "attention",
+      "discernment"
+    ]
+  },
+  {
+    "id": "cups-05",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 5,
+    "name": {
+      "en": "Five of Cups",
+      "zh": "圣杯五"
+    },
+    "imagePath": "/assets/variants/cups-05/standard.webp",
+    "element": "Water",
+    "story": {
+      "en": "A cloaked figure looks toward three fallen cups while two remain standing behind them. A river separates the foreground from a building reached by a bridge. The loss is visible, but the whole landscape has not disappeared. A modern reading holds both facts together: grief deserves attention, and remaining support need not be denied to honor what ended.",
+      "zh": "披着斗篷的人看着三只倒下的杯子，身后仍有两只杯子站立。河水把近处与远方的建筑分开，一座桥连接两岸。失去清晰可见，但整个世界并未消失。现代反思同时容纳两件事：悲伤值得被看见，承认仍有支持并不会抹去已经结束的事。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Three cups lie fallen; two stand behind the figure.",
+          "zh": "三只杯子倒下，两只杯子仍立在人物身后。"
+        },
+        "traditional": {
+          "en": "Waite explicitly frames this as loss with something remaining.",
+          "zh": "韦特明确把它描述为有所失去、也有所保留。"
+        },
+        "reflection": {
+          "en": "Allow sorrow while identifying one resource that remains available.",
+          "zh": "允许悲伤，同时辨认一种仍可使用的资源。"
+        }
+      },
+      {
+        "image": {
+          "en": "A bridge crosses the river toward a building.",
+          "zh": "一座桥跨过河流，通向建筑。"
+        },
+        "traditional": {
+          "en": "Waite includes the bridge and small holding in his description of the scene.",
+          "zh": "韦特在场景描述中提到桥及远处的小型居所。"
+        },
+        "reflection": {
+          "en": "Support may require a reachable action rather than a change of feeling first.",
+          "zh": "寻求支持也许先需要一个做得到的行动，而非先让心情好起来。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Grief",
+          "zh": "悲伤"
+        },
+        {
+          "en": "Disappointment",
+          "zh": "失望"
+        },
+        {
+          "en": "Remaining support",
+          "zh": "仍有支持"
+        }
+      ],
+      "general": {
+        "en": "Acknowledge a real disappointment without reducing the entire situation to it.",
+        "zh": "承认真实的失望，也不让它概括全部处境。"
+      },
+      "love": {
+        "en": "Mourn an unmet expectation before asking whether repair is mutually wanted.",
+        "zh": "先哀悼未实现的期待，再讨论双方是否都愿意修复。"
+      },
+      "career": {
+        "en": "Review what a setback cost and which skills or allies survived it.",
+        "zh": "盘点挫折的代价，也看见留下的技能与伙伴。"
+      },
+      "personalGrowth": {
+        "en": "Let regret inform you without becoming your identity.",
+        "zh": "让后悔提供信息，而不让它定义你。"
+      },
+      "advice": {
+        "en": "Name the loss and contact one reliable source of support.",
+        "zh": "说出失去的是什么，并联系一个可靠的支持来源。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Reorientation",
+          "zh": "重新定向"
+        },
+        {
+          "en": "Reconnection",
+          "zh": "恢复联系"
+        },
+        {
+          "en": "Unfinished grief",
+          "zh": "未尽的悲伤"
+        }
+      ],
+      "general": {
+        "en": "Attention may gradually return to what remains, with grief still present.",
+        "zh": "目光可能逐渐转向仍然存在的事物，而悲伤依旧可以在场。"
+      },
+      "love": {
+        "en": "A conversation may support closure or repair; neither outcome is guaranteed.",
+        "zh": "谈话可能帮助告别或修复，但并不保证任何结果。"
+      },
+      "career": {
+        "en": "Apply lessons from a disappointment to a realistic next attempt.",
+        "zh": "把失望中的经验用在现实可行的下一次尝试里。"
+      },
+      "personalGrowth": {
+        "en": "Notice if forced optimism is interrupting an honest mourning process.",
+        "zh": "留意勉强乐观是否打断了真实的哀伤过程。"
+      },
+      "advice": {
+        "en": "Take a small step toward support without imposing a recovery deadline.",
+        "zh": "向支持迈出一小步，不给恢复规定期限。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What exactly am I grieving?",
+        "zh": "我具体在为失去什么而悲伤？"
+      },
+      {
+        "en": "Which support can I turn toward today?",
+        "zh": "今天我可以转向哪一种支持？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/cups-05/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "grief",
+      "support",
+      "recovery"
+    ]
+  },
+  {
+    "id": "cups-06",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 6,
+    "name": {
+      "en": "Six of Cups",
+      "zh": "圣杯六"
+    },
+    "imagePath": "/assets/variants/cups-06/standard.webp",
+    "element": "Water",
+    "story": {
+      "en": "In an enclosed garden, one child offers another a cup filled with flowers. More flower-bearing cups stand around them, with buildings and an adult figure farther away. The exchange carries an atmosphere of remembered kindness. A modern story asks how the past can lend warmth to the present without requiring the present to repeat an idealized childhood.",
+      "zh": "围起的庭院里，一个孩子向另一个孩子递出插着花的杯子。周围还有更多花杯，远处可见建筑与成人。这个交换带着被记住的善意。现代故事由此询问：过去怎样为现在带来温暖，同时又不要求现在重复一个被理想化的童年？"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A child offers a cup filled with flowers.",
+          "zh": "一个孩子递出插满鲜花的杯子。"
+        },
+        "traditional": {
+          "en": "Waite links the children and garden with memories and pleasures associated with the past.",
+          "zh": "韦特把孩子与花园联系到回忆，以及来自过去的快乐。"
+        },
+        "reflection": {
+          "en": "Recall a helpful gesture you can adapt to today.",
+          "zh": "回忆一种善意，把它调整为今天适用的方式。"
+        }
+      },
+      {
+        "image": {
+          "en": "Flower-filled cups stand within a garden of buildings.",
+          "zh": "花杯摆在有建筑围绕的庭院中。"
+        },
+        "traditional": {
+          "en": "Waite also records an alternative reading of new relationships in unfamiliar surroundings.",
+          "zh": "韦特也记录了另一种读法：在陌生环境中建立新关系。"
+        },
+        "reflection": {
+          "en": "Familiarity and safety are related, but they are not identical.",
+          "zh": "熟悉与安全彼此相关，却不完全相同。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Memory",
+          "zh": "回忆"
+        },
+        {
+          "en": "Kindness",
+          "zh": "善意"
+        },
+        {
+          "en": "Continuity",
+          "zh": "延续"
+        }
+      ],
+      "general": {
+        "en": "An old experience may help you understand a present response.",
+        "zh": "一段旧经历可能帮助你理解当下的反应。"
+      },
+      "love": {
+        "en": "Offer uncomplicated kindness while meeting the person as they are today.",
+        "zh": "给予简单的善意，也看见对方今天的真实样子。"
+      },
+      "career": {
+        "en": "A previous mentor or practiced skill may offer useful perspective.",
+        "zh": "过去的导师或熟练技能可能提供有用的视角。"
+      },
+      "personalGrowth": {
+        "en": "Recover a playful interest without needing to relive every part of the past.",
+        "zh": "重新拾起有趣的爱好，不必重演过去的一切。"
+      },
+      "advice": {
+        "en": "Carry forward one good tradition and revise what no longer fits.",
+        "zh": "延续一个好的传统，调整已经不合适的部分。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Idealization",
+          "zh": "理想化"
+        },
+        {
+          "en": "Renewal",
+          "zh": "更新"
+        },
+        {
+          "en": "Old patterns",
+          "zh": "旧模式"
+        }
+      ],
+      "general": {
+        "en": "Memory may be filtering out difficulty or keeping a familiar pattern in place.",
+        "zh": "回忆可能滤掉困难，也可能维持一个熟悉的模式。"
+      },
+      "love": {
+        "en": "Reconnection requires present consent; shared history creates no obligation.",
+        "zh": "重新联系需要当下的同意，共同过去并不构成义务。"
+      },
+      "career": {
+        "en": "An old method may need updating to meet current conditions.",
+        "zh": "旧方法可能需要更新，才能适应现状。"
+      },
+      "personalGrowth": {
+        "en": "You can appreciate your roots while developing a different life.",
+        "zh": "你可以珍惜来处，同时发展不同的人生。"
+      },
+      "advice": {
+        "en": "Compare the remembered story with current evidence.",
+        "zh": "把记忆中的故事与现在的事实相互对照。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What from my past still nourishes me?",
+        "zh": "过去有哪些东西仍然滋养我？"
+      },
+      {
+        "en": "What deserves to change despite being familiar?",
+        "zh": "什么虽然熟悉，却值得改变？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/cups-06/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "memory",
+      "kindness",
+      "renewal"
+    ]
+  },
+  {
+    "id": "cups-07",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 7,
+    "name": {
+      "en": "Seven of Cups",
+      "zh": "圣杯七"
+    },
+    "imagePath": "/assets/variants/cups-07/standard.webp",
+    "element": "Water",
+    "story": {
+      "en": "A silhouetted observer confronts seven cups floating among clouds. They contain very different attractions and threats, including jewels, a wreath, a castle and a serpent. None sits on firm ground. As a modern reflective story, the image gives imagination its due while asking the observer to distinguish an exciting possibility from a choice supported by evidence.",
+      "zh": "一个背光的人面对云间浮着的七只杯子。杯中各有不同的诱惑或威胁，包括珠宝、花冠、城堡和蛇。它们都没有落在坚实地面上。作为现代反思故事，这幅图尊重想象力，也要求人分清令人兴奋的可能性与已有事实支持的选择。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Seven cups float in clouds before an observer.",
+          "zh": "七只杯子浮在观察者面前的云中。"
+        },
+        "traditional": {
+          "en": "Waite describes fantastic visions with no necessary permanence or substance.",
+          "zh": "韦特把它们描述为奇幻景象，不一定稳定或有实质。"
+        },
+        "reflection": {
+          "en": "Separate what you imagine from what you can currently verify.",
+          "zh": "把想象与目前可以核实的事分开。"
+        }
+      },
+      {
+        "image": {
+          "en": "Jewels, a wreath and a serpent appear among the cup contents.",
+          "zh": "杯中可见珠宝、花冠和蛇等物。"
+        },
+        "traditional": {
+          "en": "Waite treats the collection as images of contemplation rather than fixed predictions for each object.",
+          "zh": "韦特把整组画面视为观想中的图像，而非逐物对应的固定预言。"
+        },
+        "reflection": {
+          "en": "Name the reward and the hidden cost of each appealing option.",
+          "zh": "说出每个诱人选择的回报，也说出可能隐藏的代价。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Possibility",
+          "zh": "可能性"
+        },
+        {
+          "en": "Imagination",
+          "zh": "想象"
+        },
+        {
+          "en": "Discernment",
+          "zh": "分辨"
+        }
+      ],
+      "general": {
+        "en": "Several possibilities compete for attention before their feasibility is clear.",
+        "zh": "多种可能性争夺注意力，但可行性尚不清楚。"
+      },
+      "love": {
+        "en": "Check whether you know the person or mainly the future you imagine together.",
+        "zh": "检查自己了解的是这个人，还是想象中共同的未来。"
+      },
+      "career": {
+        "en": "Compare proposed projects using evidence, costs and achievable scope.",
+        "zh": "依据事实、成本与可完成范围比较提案。"
+      },
+      "personalGrowth": {
+        "en": "Imagination is useful when it is allowed to generate ideas without claiming certainty.",
+        "zh": "想象可以生成点子，但不需要宣称确定答案。"
+      },
+      "advice": {
+        "en": "Choose one option to investigate rather than committing to every vision.",
+        "zh": "先选一个方向调查，不同时承诺所有愿景。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Prioritization",
+          "zh": "确定优先级"
+        },
+        {
+          "en": "Resolve",
+          "zh": "决心"
+        },
+        {
+          "en": "Narrow focus",
+          "zh": "视野变窄"
+        }
+      ],
+      "general": {
+        "en": "A choice may be emerging, though premature certainty can hide unexamined alternatives.",
+        "zh": "选择可能逐渐清晰，但过早确信也会遮住未经检验的替代方案。"
+      },
+      "love": {
+        "en": "Replace assumptions with one direct question about intentions.",
+        "zh": "用一个直接询问意向的问题取代猜测。"
+      },
+      "career": {
+        "en": "Turn a favored idea into a small test with explicit success criteria.",
+        "zh": "把偏好的点子变成小测试，并明确成功标准。"
+      },
+      "personalGrowth": {
+        "en": "Decisiveness works best alongside willingness to revise.",
+        "zh": "愿意修正时，果断才能发挥更好的作用。"
+      },
+      "advice": {
+        "en": "Record why you chose this option and what would change your mind.",
+        "zh": "记下选择理由，以及什么事实会让你调整判断。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Which possibility has real evidence behind it?",
+        "zh": "哪种可能性有实际证据支持？"
+      },
+      {
+        "en": "What is the smallest useful test?",
+        "zh": "最小但有用的测试是什么？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/cups-07/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "choices",
+      "imagination",
+      "evidence"
+    ]
+  },
+  {
+    "id": "cups-08",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 8,
+    "name": {
+      "en": "Eight of Cups",
+      "zh": "圣杯八"
+    },
+    "imagePath": "/assets/variants/cups-08/standard.webp",
+    "element": "Water",
+    "story": {
+      "en": "A traveler turns away from eight arranged cups and crosses a rough, watery landscape beneath the moon. The cups have not all been broken; departure is the event. In a modern reflective story, something once worth collecting may no longer be enough. The traveler must decide what is missing and whether walking away actually addresses it.",
+      "zh": "月色下，一位旅人背对八只排好的杯子，走向崎岖且有水流的地形。杯子并没有全部破碎，离开本身才是事件。现代反思认为：曾经值得积累的事物，今天可能已不够充实。旅人需要分清缺少的是什么，以及离开是否真的能回应这个问题。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A red-cloaked traveler walks away from eight cups.",
+          "zh": "披红斗篷的旅人离开八只杯子。"
+        },
+        "traditional": {
+          "en": "Waite emphasizes departure from a previous concern and the decline of its importance.",
+          "zh": "韦特强调离开以往关注之事，以及其重要性的减退。"
+        },
+        "reflection": {
+          "en": "Distinguish a completed chapter from a difficult moment worth working through.",
+          "zh": "分辨一个阶段已经结束，还是正在经历值得面对的困难时刻。"
+        }
+      },
+      {
+        "image": {
+          "en": "A staff supports the traveler in a rocky landscape under the moon.",
+          "zh": "月下岩地中，旅人用手杖支撑前行。"
+        },
+        "traditional": {
+          "en": "The landscape belongs to the pictured journey; Waite also records contradictory meanings for this card.",
+          "zh": "地景属于画面中的旅程；韦特也记录了这张牌相互矛盾的含义。"
+        },
+        "reflection": {
+          "en": "A meaningful transition benefits from preparation, even when certainty is unavailable.",
+          "zh": "即使无法确定未来，有意义的转变也需要准备。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Departure",
+          "zh": "离开"
+        },
+        {
+          "en": "Search for meaning",
+          "zh": "寻找意义"
+        },
+        {
+          "en": "Reassessment",
+          "zh": "重新评估"
+        }
+      ],
+      "general": {
+        "en": "What once fulfilled you may need to be left or understood differently.",
+        "zh": "曾经满足你的事物，现在也许需要放下，或换一种理解。"
+      },
+      "love": {
+        "en": "Assess whether emotional needs can be discussed before deciding to stay or leave.",
+        "zh": "在决定留下或离开前，先评估情感需要能否被坦诚讨论。"
+      },
+      "career": {
+        "en": "Review whether the role still serves your values and practical needs.",
+        "zh": "重新衡量岗位是否仍符合价值观与实际需要。"
+      },
+      "personalGrowth": {
+        "en": "Changing direction does not erase the value of earlier effort.",
+        "zh": "改变方向不会抹去先前努力的价值。"
+      },
+      "advice": {
+        "en": "Plan the next step and acknowledge the cost of transition.",
+        "zh": "规划下一步，也承认转变有代价。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Hesitation",
+          "zh": "迟疑"
+        },
+        {
+          "en": "Return",
+          "zh": "回返"
+        },
+        {
+          "en": "Avoidance",
+          "zh": "回避"
+        }
+      ],
+      "general": {
+        "en": "You may be reconsidering a departure or postponing a necessary decision.",
+        "zh": "你可能正在重新考虑离开，也可能推迟必要的决定。"
+      },
+      "love": {
+        "en": "A return needs clear reasons and changed behavior, not nostalgia alone.",
+        "zh": "回返需要明确理由与行为改变，而不只是怀念。"
+      },
+      "career": {
+        "en": "Compare realistic alternatives before staying solely because of sunk effort.",
+        "zh": "不要只因已经投入很多而留下，先比较现实选项。"
+      },
+      "personalGrowth": {
+        "en": "Ask whether searching has become a way to avoid commitment.",
+        "zh": "问问自己，持续寻找是否已变成逃避投入的方式。"
+      },
+      "advice": {
+        "en": "Set a review date and identify the information you still need.",
+        "zh": "设定复盘日期，列出仍需获取的信息。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What am I actually seeking?",
+        "zh": "我真正寻找的是什么？"
+      },
+      {
+        "en": "What would make staying or leaving a deliberate choice?",
+        "zh": "什么能让留下或离开成为经过思考的选择？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/cups-08/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "transition",
+      "meaning",
+      "departure"
+    ]
+  },
+  {
+    "id": "cups-09",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 9,
+    "name": {
+      "en": "Nine of Cups",
+      "zh": "圣杯九"
+    },
+    "imagePath": "/assets/variants/cups-09/standard.webp",
+    "element": "Water",
+    "story": {
+      "en": "A seated figure folds their arms before a curved display of nine cups. Their posture and orderly arrangement suggest satisfaction made visible. The scene shows a moment of enjoyment, without revealing how it was earned or whom it includes. A modern story asks whether a fulfilled wish also leaves room for generosity, vulnerability and the next ordinary day.",
+      "zh": "一个人抱臂坐在九只杯子排成的弧形陈列前。姿态与整齐的布置使满足感清晰可见。画面展示享受的片刻，却没有交代它如何得来、包含了谁。现代故事由此询问：愿望得到满足后，是否仍给慷慨、脆弱与下一个平凡日子留有空间？"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Nine cups stand in an arc behind a seated figure.",
+          "zh": "九只杯子在坐者身后排成弧形。"
+        },
+        "traditional": {
+          "en": "Waite associates the scene with contentment, satisfaction and material well-being.",
+          "zh": "韦特将这个场景与满足、称心及物质舒适联系起来。"
+        },
+        "reflection": {
+          "en": "Enjoy what is present without treating possession as permanent security.",
+          "zh": "享受眼前所有，不把拥有视为永久保障。"
+        }
+      },
+      {
+        "image": {
+          "en": "The figure sits with folded arms and a composed expression.",
+          "zh": "人物抱臂而坐，神情安稳。"
+        },
+        "traditional": {
+          "en": "Waite describes someone who has enjoyed a feast; the image foregrounds its material side.",
+          "zh": "韦特描述的是已尽享宴席的人；画面着重呈现物质层面。"
+        },
+        "reflection": {
+          "en": "Notice whether self-sufficiency welcomes connection or keeps it at a distance.",
+          "zh": "留意自足是在欢迎联结，还是把联结挡在外面。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Satisfaction",
+          "zh": "满足"
+        },
+        {
+          "en": "Enjoyment",
+          "zh": "享受"
+        },
+        {
+          "en": "Appreciation",
+          "zh": "珍惜"
+        }
+      ],
+      "general": {
+        "en": "Recognize a real pleasure or achievement without demanding that it solve everything.",
+        "zh": "承认真实的快乐或成就，不要求它解决所有问题。"
+      },
+      "love": {
+        "en": "Share enjoyment while staying curious about a partner’s separate needs.",
+        "zh": "分享快乐，同时关心伴侣各自的需要。"
+      },
+      "career": {
+        "en": "A completed goal deserves recognition and a realistic assessment of its benefits.",
+        "zh": "完成目标值得肯定，也值得实际评估其收益。"
+      },
+      "personalGrowth": {
+        "en": "Practice enoughness instead of automatically moving the target.",
+        "zh": "练习感受足够，不自动提高满足的门槛。"
+      },
+      "advice": {
+        "en": "Savor one success and thank someone who contributed.",
+        "zh": "认真享受一个成果，并感谢一位参与者。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Hollow reward",
+          "zh": "空洞的回报"
+        },
+        {
+          "en": "Overindulgence",
+          "zh": "过度享受"
+        },
+        {
+          "en": "Revised wish",
+          "zh": "重估愿望"
+        }
+      ],
+      "general": {
+        "en": "An achieved wish may feel different from the satisfaction you expected.",
+        "zh": "实现的愿望可能与你预想的满足感不同。"
+      },
+      "love": {
+        "en": "Comfort can coexist with emotional distance; ask what remains unsaid.",
+        "zh": "舒适与情感疏远可以同时存在，问问还有什么没有说出口。"
+      },
+      "career": {
+        "en": "A visible reward may not compensate for an unsustainable workload.",
+        "zh": "显眼的奖励未必能补偿难以持续的工作量。"
+      },
+      "personalGrowth": {
+        "en": "Distinguish nourishing pleasure from repeated attempts to numb dissatisfaction.",
+        "zh": "区分滋养性的快乐与反复用享乐麻痹不满。"
+      },
+      "advice": {
+        "en": "Redefine success using your lived needs rather than appearances.",
+        "zh": "依据真实生活需要重新定义成功，而非只看表象。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What does enough feel like to me?",
+        "zh": "对我而言，足够是什么感觉？"
+      },
+      {
+        "en": "Which wish deserves revision now that I understand it better?",
+        "zh": "更了解自己之后，哪一个愿望值得修改？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/cups-09/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "contentment",
+      "pleasure",
+      "values"
+    ]
+  },
+  {
+    "id": "cups-10",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 10,
+    "name": {
+      "en": "Ten of Cups",
+      "zh": "圣杯十"
+    },
+    "imagePath": "/assets/variants/cups-10/standard.webp",
+    "element": "Water",
+    "story": {
+      "en": "Ten cups span a rainbow above two adults and two dancing children. A house, trees and water place their happiness within a lived landscape. The adults notice the sky while the children enjoy the ground. As a modern story, the scene invites a broad idea of belonging: shared well-being is built through daily care, not a single perfect family arrangement.",
+      "zh": "十只杯子沿彩虹展开，下面有两位成人和两个跳舞的孩子。房屋、树木与水流把快乐放在日常生活的地景中。成人仰望天空，孩子享受脚下的游戏。现代故事邀请更宽广的归属观：共同福祉来自日常照料，并不取决于唯一完美的家庭形式。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Ten cups form an arch in a rainbow.",
+          "zh": "十只杯子在彩虹中排成拱形。"
+        },
+        "traditional": {
+          "en": "Waite connects the scene with heartfelt contentment and the fulfilment of love and friendship.",
+          "zh": "韦特把这个场景与内心满足、爱与友谊的充实联系起来。"
+        },
+        "reflection": {
+          "en": "Define belonging through your actual relationships rather than an ideal picture.",
+          "zh": "用真实关系定义归属，而不是套用理想画面。"
+        }
+      },
+      {
+        "image": {
+          "en": "Two children dance near the adults, with a house beyond.",
+          "zh": "孩子在成人身旁跳舞，远处有房屋。"
+        },
+        "traditional": {
+          "en": "Waite notes the children’s happiness and the domestic setting.",
+          "zh": "韦特提到孩子的快乐，以及居家背景。"
+        },
+        "reflection": {
+          "en": "Shared happiness needs room for different ages, roles and ways of participating.",
+          "zh": "共同快乐需要容纳不同年龄、角色与参与方式。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Belonging",
+          "zh": "归属"
+        },
+        {
+          "en": "Shared well-being",
+          "zh": "共同福祉"
+        },
+        {
+          "en": "Harmony",
+          "zh": "和谐"
+        }
+      ],
+      "general": {
+        "en": "Consider the relationships and routines that make a place feel like home.",
+        "zh": "思考哪些关系与日常习惯让一个地方像家。"
+      },
+      "love": {
+        "en": "Discuss the kind of shared life you both value, including chosen family.",
+        "zh": "讨论双方珍视的共同生活，也把自选家人纳入视野。"
+      },
+      "career": {
+        "en": "A supportive culture requires practices that include people beyond the most visible contributors.",
+        "zh": "支持性的文化需要实际做法，让较不显眼的贡献者也被纳入。"
+      },
+      "personalGrowth": {
+        "en": "Let interdependence expand your idea of personal fulfilment.",
+        "zh": "让相互依靠拓宽你对个人满足的理解。"
+      },
+      "advice": {
+        "en": "Strengthen one everyday ritual of care.",
+        "zh": "巩固一个日常关怀的小仪式。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Idealized harmony",
+          "zh": "理想化的和谐"
+        },
+        {
+          "en": "Domestic tension",
+          "zh": "家庭紧张"
+        },
+        {
+          "en": "Different values",
+          "zh": "价值差异"
+        }
+      ],
+      "general": {
+        "en": "An appealing picture of togetherness may hide unresolved differences.",
+        "zh": "美好的团聚画面可能遮住尚未解决的差异。"
+      },
+      "love": {
+        "en": "Name a concrete need without using a perfect-family standard to judge each other.",
+        "zh": "说出具体需要，不用完美家庭的标准评判彼此。"
+      },
+      "career": {
+        "en": "Examine whether a team’s public warmth matches people’s daily experience.",
+        "zh": "检查团队对外的温暖形象是否符合成员日常经历。"
+      },
+      "personalGrowth": {
+        "en": "You may need to separate your values from inherited expectations of happiness.",
+        "zh": "你可能需要区分自己的价值观与继承而来的幸福期待。"
+      },
+      "advice": {
+        "en": "Address one recurring tension with a specific, mutual agreement.",
+        "zh": "就一个反复发生的矛盾达成具体的双方约定。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Where do I experience belonging in practice?",
+        "zh": "我在实际生活中的哪里感到归属？"
+      },
+      {
+        "en": "Whose needs are missing from my picture of harmony?",
+        "zh": "我想象的和谐里忽略了谁的需要？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/cups-10/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "belonging",
+      "family",
+      "community"
+    ]
+  },
+  {
+    "id": "cups-11",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 11,
+    "name": {
+      "en": "Page of Cups",
+      "zh": "圣杯侍从"
+    },
+    "imagePath": "/assets/variants/cups-11/standard.webp",
+    "element": "Water",
+    "story": {
+      "en": "A young court figure stands beside water and studies a fish rising from a cup. Their attention turns toward an improbable visitor rather than away from it. In a modern reflective story, imagination has arrived in a small, surprising form. Curiosity can welcome the message while practical judgment decides what to do with it.",
+      "zh": "一位年轻宫廷人物站在水边，注视从杯中探出的鱼。他没有躲开这个不寻常的来客，反而专心观看。作为现代反思故事，想象力以小巧而意外的形式出现。好奇心可以欢迎这份讯息，而现实判断负责决定如何回应它。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A fish rises from the cup toward the Page.",
+          "zh": "鱼从杯中探头，朝向侍从。"
+        },
+        "traditional": {
+          "en": "Waite calls this an image of the mind taking form and connects the card with messages and reflection.",
+          "zh": "韦特将其称为心中图像成形，并把此牌联系到讯息与反思。"
+        },
+        "reflection": {
+          "en": "Record a surprising idea without assuming it is a prediction.",
+          "zh": "记下突如其来的想法，不把它自动当成预言。"
+        }
+      },
+      {
+        "image": {
+          "en": "Water stretches behind the standing figure.",
+          "zh": "站立人物身后延伸着水面。"
+        },
+        "traditional": {
+          "en": "Waite explicitly relates water to the Cups court cards.",
+          "zh": "韦特明确指出水与圣杯宫廷牌的联系。"
+        },
+        "reflection": {
+          "en": "Stay curious about emotions before classifying them as useful or inconvenient.",
+          "zh": "先对情绪保持好奇，不急着判断它是否有用或麻烦。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Curiosity",
+          "zh": "好奇"
+        },
+        {
+          "en": "Sensitivity",
+          "zh": "敏感"
+        },
+        {
+          "en": "Creative message",
+          "zh": "创意讯息"
+        }
+      ],
+      "general": {
+        "en": "An unexpected feeling or idea deserves a gentle first hearing.",
+        "zh": "意外出现的感受或想法值得先被温柔倾听。"
+      },
+      "love": {
+        "en": "A modest, honest expression may open conversation without proving compatibility.",
+        "zh": "适度真诚的表达可以开启谈话，却不能证明彼此一定合适。"
+      },
+      "career": {
+        "en": "Explore an early concept through sketches, notes or a low-pressure trial.",
+        "zh": "用草图、笔记或低压力试做探索初步概念。"
+      },
+      "personalGrowth": {
+        "en": "Allow yourself to be a beginner in emotional expression.",
+        "zh": "允许自己在情绪表达上做个初学者。"
+      },
+      "advice": {
+        "en": "Write the idea down and ask one grounded question about it.",
+        "zh": "把想法写下来，再提出一个贴近现实的问题。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Emotional immaturity",
+          "zh": "情绪尚未成熟"
+        },
+        {
+          "en": "Distraction",
+          "zh": "分心"
+        },
+        {
+          "en": "Unclear message",
+          "zh": "讯息不清"
+        }
+      ],
+      "general": {
+        "en": "A strong impression may need time before it becomes a reliable understanding.",
+        "zh": "强烈印象可能需要时间，才能变成可靠的理解。"
+      },
+      "love": {
+        "en": "Check a confusing message directly rather than filling gaps with fantasy.",
+        "zh": "直接确认含糊的讯息，不用幻想填补空白。"
+      },
+      "career": {
+        "en": "Creative exploration may be scattering attention away from commitments.",
+        "zh": "创意探索可能正在分散对既有承诺的注意。"
+      },
+      "personalGrowth": {
+        "en": "Sensitivity benefits from boundaries and ways to tolerate disappointment.",
+        "zh": "敏感需要边界，也需要承受失望的方法。"
+      },
+      "advice": {
+        "en": "Pause before reacting and clarify what was actually said.",
+        "zh": "回应前停一停，确认对方实际说了什么。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What surprising feeling wants my attention?",
+        "zh": "哪种意外的感受希望得到我的关注？"
+      },
+      {
+        "en": "How can I explore it without mistaking it for certainty?",
+        "zh": "我怎样探索它，又不把它误当成确定答案？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/cups-11/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "curiosity",
+      "creativity",
+      "sensitivity"
+    ]
+  },
+  {
+    "id": "cups-12",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 12,
+    "name": {
+      "en": "Knight of Cups",
+      "zh": "圣杯骑士"
+    },
+    "imagePath": "/assets/variants/cups-12/standard.webp",
+    "element": "Water",
+    "story": {
+      "en": "An armored rider carries a cup on an outstretched hand while a pale horse proceeds calmly near a stream. Winged details decorate the rider’s helmet and footwear. This is an approach rather than a charge. A modern story follows an appealing proposal toward its next test: whether graceful words will be matched by patient, considerate action.",
+      "zh": "穿甲的骑士平举圣杯，浅色马在溪流旁缓缓前行。头盔与鞋部可见翅翼装饰。这是靠近，而非冲锋。现代故事把动人的提议带到下一步考验：优雅的话语，能否由耐心且体贴的行动来兑现？"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "The rider offers a cup while the horse moves calmly.",
+          "zh": "骑士举杯，马的动作平缓。"
+        },
+        "traditional": {
+          "en": "Waite links this non-warlike approach with invitations, propositions and arrival.",
+          "zh": "韦特把这种非战斗式靠近与邀请、提议及到来联系起来。"
+        },
+        "reflection": {
+          "en": "Evaluate an offer through follow-through as well as charm.",
+          "zh": "除了魅力，也根据后续行动评估一份邀请。"
+        }
+      },
+      {
+        "image": {
+          "en": "Winged details appear on the helmet beside a watery landscape.",
+          "zh": "水边骑士的头盔带着翅翼装饰。"
+        },
+        "traditional": {
+          "en": "Waite associates the winged helmet with graces of imagination.",
+          "zh": "韦特把带翼头盔联系到想象力的优雅特质。"
+        },
+        "reflection": {
+          "en": "Let a vision guide you without exempting it from reality checks.",
+          "zh": "让愿景引导你，也让它接受现实检验。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Invitation",
+          "zh": "邀请"
+        },
+        {
+          "en": "Idealism",
+          "zh": "理想"
+        },
+        {
+          "en": "Considerate approach",
+          "zh": "体贴靠近"
+        }
+      ],
+      "general": {
+        "en": "A proposal can be explored without deciding its final outcome immediately.",
+        "zh": "可以先探索一份提议，不必马上决定最终结果。"
+      },
+      "love": {
+        "en": "Make affection specific and respect the pace of the person receiving it.",
+        "zh": "把好感表达得具体，也尊重接收者的节奏。"
+      },
+      "career": {
+        "en": "Present a creative proposal with a practical first step.",
+        "zh": "提出创意方案时，也给出务实的第一步。"
+      },
+      "personalGrowth": {
+        "en": "Translate aspiration into behavior that expresses your values.",
+        "zh": "把向往转化为能体现价值观的行为。"
+      },
+      "advice": {
+        "en": "Follow an appealing promise with one achievable action.",
+        "zh": "在动人的承诺后，落实一项做得到的行动。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Overpromising",
+          "zh": "承诺过多"
+        },
+        {
+          "en": "Mood-led action",
+          "zh": "情绪驱动"
+        },
+        {
+          "en": "Unreliable charm",
+          "zh": "魅力不等于可靠"
+        }
+      ],
+      "general": {
+        "en": "An attractive offer may exceed the willingness or capacity behind it.",
+        "zh": "诱人的提议可能超出了实际意愿或能力。"
+      },
+      "love": {
+        "en": "Ask for clarity about intentions and observe consistency over time.",
+        "zh": "询问清楚意向，并持续观察言行是否一致。"
+      },
+      "career": {
+        "en": "Check timelines and resources before selling an inspiring vision.",
+        "zh": "宣传愿景之前，先核对时间与资源。"
+      },
+      "personalGrowth": {
+        "en": "Notice whether romanticizing a goal protects it from useful feedback.",
+        "zh": "留意美化目标是否让它逃开了有用的反馈。"
+      },
+      "advice": {
+        "en": "Reduce the promise to something concrete that can be kept.",
+        "zh": "把承诺缩小到具体且能够兑现的范围。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What action would make this intention credible?",
+        "zh": "什么行动能使这份意图更可信？"
+      },
+      {
+        "en": "Am I responding to the person, or to the appeal of the invitation?",
+        "zh": "我回应的是这个人，还是邀请本身的吸引力？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/cups-12/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "invitation",
+      "ideals",
+      "follow-through"
+    ]
+  },
+  {
+    "id": "cups-13",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 13,
+    "name": {
+      "en": "Queen of Cups",
+      "zh": "圣杯王后"
+    },
+    "imagePath": "/assets/variants/cups-13/standard.webp",
+    "element": "Water",
+    "story": {
+      "en": "A crowned figure sits at the water’s edge, studying an elaborate covered cup. Her attention is inward but her body remains grounded on the shore. The scene does not reveal the cup’s contents. A modern reflective story treats deep listening as an active practice: feeling with another person while preserving enough separation to respond wisely.",
+      "zh": "一位戴冠人物坐在水边，凝视装饰繁复且有盖的杯子。她的注意力向内，身体却仍安稳地留在岸上。画面没有揭露杯中内容。现代反思把深度倾听视为主动练习：与他人的感受相遇，同时保留足够界限，以便作出明智回应。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "The Queen studies an ornate covered cup.",
+          "zh": "王后凝视华丽的有盖圣杯。"
+        },
+        "traditional": {
+          "en": "Waite emphasizes loving intelligence and a figure who both sees and acts.",
+          "zh": "韦特强调充满关怀的智慧，以及既能看见也会行动的人物。"
+        },
+        "reflection": {
+          "en": "Treat intuition as a prompt for listening, not proof of another person’s thoughts.",
+          "zh": "把直觉当作倾听的起点，不当作了解他人心思的证明。"
+        }
+      },
+      {
+        "image": {
+          "en": "The throne stands on shore close to water.",
+          "zh": "王座靠近水面，但立在岸上。"
+        },
+        "traditional": {
+          "en": "Water belongs to the Cups court imagery described by Waite.",
+          "zh": "水是韦特所描述的圣杯宫廷牌意象。"
+        },
+        "reflection": {
+          "en": "Empathy can remain close without losing a boundary.",
+          "zh": "同理心可以靠近他人，同时保有界限。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Empathy",
+          "zh": "同理"
+        },
+        {
+          "en": "Receptivity",
+          "zh": "接纳"
+        },
+        {
+          "en": "Loving intelligence",
+          "zh": "关怀的智慧"
+        }
+      ],
+      "general": {
+        "en": "Listen closely enough to understand before offering a response.",
+        "zh": "先认真理解，再作回应。"
+      },
+      "love": {
+        "en": "Offer emotional presence while asking rather than assuming what is needed.",
+        "zh": "陪伴对方的感受，也主动询问需要，不自行认定。"
+      },
+      "career": {
+        "en": "Attentive leadership can uncover needs that a task list misses.",
+        "zh": "用心的带领能看见任务清单遗漏的需要。"
+      },
+      "personalGrowth": {
+        "en": "Develop a language for your own subtle emotional signals.",
+        "zh": "为自己细微的情绪讯号发展表达方式。"
+      },
+      "advice": {
+        "en": "Pair compassion with a clear, manageable boundary.",
+        "zh": "在关怀的同时，设立清楚且做得到的边界。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Overabsorption",
+          "zh": "过度吸收情绪"
+        },
+        {
+          "en": "Blurred boundaries",
+          "zh": "边界模糊"
+        },
+        {
+          "en": "Self-neglect",
+          "zh": "忽视自己"
+        }
+      ],
+      "general": {
+        "en": "Other people’s feelings may be crowding out your own needs.",
+        "zh": "他人的情绪可能正在挤压你自己的需要。"
+      },
+      "love": {
+        "en": "Avoid making care conditional on being needed or indispensable.",
+        "zh": "不要让关怀以自己必须被需要、不可替代为前提。"
+      },
+      "career": {
+        "en": "Invisible emotional labor may need explicit limits and shared responsibility.",
+        "zh": "隐形的情绪劳动可能需要明确限制并共同分担。"
+      },
+      "personalGrowth": {
+        "en": "A feeling can be valid without accurately describing every external fact.",
+        "zh": "感受可以真实存在，却不一定准确描述所有外部事实。"
+      },
+      "advice": {
+        "en": "Check your needs before agreeing to hold more for someone else.",
+        "zh": "答应承接更多情绪之前，先检查自己的需要。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Which feeling is mine to care for?",
+        "zh": "哪一种感受需要由我照顾？"
+      },
+      {
+        "en": "Where would a boundary make compassion more sustainable?",
+        "zh": "在哪个地方设立边界，能让关怀更长久？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/cups-13/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "empathy",
+      "boundaries",
+      "intuition"
+    ]
+  },
+  {
+    "id": "cups-14",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 14,
+    "name": {
+      "en": "King of Cups",
+      "zh": "圣杯国王"
+    },
+    "imagePath": "/assets/variants/cups-14/standard.webp",
+    "element": "Water",
+    "story": {
+      "en": "A crowned figure holds a cup and a short scepter on a throne surrounded by moving water. A ship and a sea creature occupy opposite sides of the background. The sea is not made still by authority. As a modern story, the King practices emotional steadiness by responding thoughtfully amid movement, rather than trying to eliminate every strong feeling.",
+      "zh": "戴冠的人一手持杯，一手持短权杖，坐在流动海水中的王座上。背景两侧分别可见船只与海中生物。权威并没有让海面静止。作为现代故事，国王练习在波动中审慎回应，而不是试图消除每一种强烈感受。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "The King holds both a cup and a short scepter.",
+          "zh": "国王同时持有圣杯与短权杖。"
+        },
+        "traditional": {
+          "en": "Waite connects him with responsibility, equity and creative intelligence.",
+          "zh": "韦特把他与责任、公平及创造性智慧联系起来。"
+        },
+        "reflection": {
+          "en": "Combine emotional understanding with accountable decisions.",
+          "zh": "把情绪理解与负责任的决定结合起来。"
+        }
+      },
+      {
+        "image": {
+          "en": "A throne stands amid water, with a ship nearby.",
+          "zh": "王座立在水中，旁边有船只。"
+        },
+        "traditional": {
+          "en": "Waite describes the maritime setting and explicitly connects Cups with water.",
+          "zh": "韦特描述海上背景，并明确联系圣杯与水。"
+        },
+        "reflection": {
+          "en": "Steadiness can mean responding well to change rather than controlling it.",
+          "zh": "稳定可以意味着好好回应变化，而非控制变化。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Composure",
+          "zh": "沉着"
+        },
+        {
+          "en": "Compassionate judgment",
+          "zh": "体恤的判断"
+        },
+        {
+          "en": "Responsibility",
+          "zh": "责任"
+        }
+      ],
+      "general": {
+        "en": "A measured response can hold emotion and practical consequence together.",
+        "zh": "审慎回应可以同时容纳情绪与实际后果。"
+      },
+      "love": {
+        "en": "Discuss difficult feelings without using calmness to dismiss them.",
+        "zh": "讨论困难的情绪，不用冷静的姿态否定它们。"
+      },
+      "career": {
+        "en": "Lead through fair decisions and the ability to hear disagreement.",
+        "zh": "通过公平决策与倾听异议来带领团队。"
+      },
+      "personalGrowth": {
+        "en": "Emotional maturity includes admitting uncertainty and seeking support.",
+        "zh": "情绪成熟也包括承认不确定，并寻求支持。"
+      },
+      "advice": {
+        "en": "Pause, name the stakes and choose a proportionate response.",
+        "zh": "暂停一下，说清利害，再选择适度的回应。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Suppression",
+          "zh": "压制"
+        },
+        {
+          "en": "Manipulation",
+          "zh": "操控"
+        },
+        {
+          "en": "Emotional imbalance",
+          "zh": "情绪失衡"
+        }
+      ],
+      "general": {
+        "en": "A controlled exterior may conceal unprocessed feelings or unfair influence.",
+        "zh": "克制的外表可能掩盖未处理的情绪或不公平的影响。"
+      },
+      "love": {
+        "en": "Assess repeated behavior rather than accepting calm words as evidence of safety.",
+        "zh": "根据反复出现的行为判断，不把平静的话语直接等同于安全。"
+      },
+      "career": {
+        "en": "Authority needs transparent reasons, especially when decisions affect others emotionally.",
+        "zh": "权威需要公开理由，尤其当决定影响他人的情绪时。"
+      },
+      "personalGrowth": {
+        "en": "Notice when being the steady one prevents you from asking for help.",
+        "zh": "留意总当稳定的人，是否使你难以求助。"
+      },
+      "advice": {
+        "en": "Restore accountability and find a trusted place to process your own feelings.",
+        "zh": "恢复责任界限，也为自己的感受找到可信赖的表达空间。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "How do I act when feelings are strong?",
+        "zh": "情绪强烈时，我会怎样行动？"
+      },
+      {
+        "en": "Where does composure need more honesty?",
+        "zh": "我的沉着在哪些地方需要更多诚实？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/cups-14/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "maturity",
+      "leadership",
+      "emotional-regulation"
+    ]
+  },
+  {
+    "id": "pentacles-01",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 1,
+    "name": {
+      "en": "Ace of Pentacles",
+      "zh": "星币一"
+    },
+    "imagePath": "/assets/variants/pentacles-01/standard.webp",
+    "element": "Earth",
+    "story": {
+      "en": "A hand emerging from a cloud holds a pentacle above a lush garden. A path leads through a flowering arch toward distant hills. The offered object is visible, but nobody has yet taken it. As a modern reflective story, the image presents a practical opening that becomes valuable through care, attention and the willingness to begin.",
+      "zh": "一只手从云中伸出，把星币托在茂盛花园上方。小径穿过开花的拱门，通向远处山丘。馈赠已经出现，却还没有人接过。作为现代反思故事，这幅图呈现一个实际机会，它的价值需要通过照料、关注，以及愿意开始的行动慢慢实现。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A hand holds a single pentacle above the garden.",
+          "zh": "一只手把单枚星币托在花园上方。"
+        },
+        "traditional": {
+          "en": "Waite connects the Ace with contentment and comfortable material conditions, while noting that wealth is not automatically beneficial.",
+          "zh": "韦特把王牌与满足和舒适的物质条件联系起来，也指出财富未必自动带来好处。"
+        },
+        "reflection": {
+          "en": "Ask what concrete resource is available and what responsible use requires.",
+          "zh": "问问现有的具体资源是什么，以及负责地使用它需要什么。"
+        }
+      },
+      {
+        "image": {
+          "en": "A path passes through a flowering arch toward hills.",
+          "zh": "小径穿过花拱，通向山丘。"
+        },
+        "traditional": {
+          "en": "The garden and arch are observed visual details; Waite does not assign them a separate fixed meaning here.",
+          "zh": "花园与拱门属于可见画面细节；韦特在此没有为它们单独规定固定含义。"
+        },
+        "reflection": {
+          "en": "A promising entrance still leads to a path that must be walked.",
+          "zh": "有希望的入口，后面仍是一条需要亲自走的路。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Practical opportunity",
+          "zh": "实际机会"
+        },
+        {
+          "en": "Resources",
+          "zh": "资源"
+        },
+        {
+          "en": "Grounded beginning",
+          "zh": "踏实开始"
+        }
+      ],
+      "general": {
+        "en": "A usable opening may be available, but its value depends on what you build.",
+        "zh": "可能有一个可用的机会，其价值取决于后续建设。"
+      },
+      "love": {
+        "en": "Express care through dependable time and small practical commitments.",
+        "zh": "用可靠的时间安排与小承诺表达关心。"
+      },
+      "career": {
+        "en": "Assess the actual terms of a role, project or training opportunity.",
+        "zh": "评估岗位、项目或学习机会的实际条件。"
+      },
+      "personalGrowth": {
+        "en": "Choose a bodily or everyday habit that supports the life you want.",
+        "zh": "选择一个支持理想生活的身体或日常习惯。"
+      },
+      "advice": {
+        "en": "Take one affordable, concrete first step.",
+        "zh": "迈出负担得起、具体可行的第一步。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Missed opening",
+          "zh": "错过开端"
+        },
+        {
+          "en": "Unclear terms",
+          "zh": "条件不明"
+        },
+        {
+          "en": "Misused resources",
+          "zh": "资源误用"
+        }
+      ],
+      "general": {
+        "en": "An appealing opportunity may need closer inspection or better preparation.",
+        "zh": "诱人的机会可能需要更仔细的检查或准备。"
+      },
+      "love": {
+        "en": "Practical insecurity may need discussion rather than an expensive gesture.",
+        "zh": "实际的不安需要讨论，不一定需要昂贵的表示。"
+      },
+      "career": {
+        "en": "Check costs, timing and responsibilities before committing resources.",
+        "zh": "投入资源前，核对成本、时间与责任。"
+      },
+      "personalGrowth": {
+        "en": "Material goals may have drifted away from the needs they were meant to serve.",
+        "zh": "物质目标可能已经偏离原本要满足的需要。"
+      },
+      "advice": {
+        "en": "Clarify the terms and reduce the initial commitment if needed.",
+        "zh": "厘清条件，必要时缩小最初投入。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What resource can I put to good use now?",
+        "zh": "现在我能好好使用哪一种资源？"
+      },
+      {
+        "en": "What makes this opening worthwhile beyond its appearance?",
+        "zh": "除了外表，这个机会为什么值得？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/pentacles-01/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "resources",
+      "beginnings",
+      "practicality"
+    ]
+  },
+  {
+    "id": "pentacles-02",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 2,
+    "name": {
+      "en": "Two of Pentacles",
+      "zh": "星币二"
+    },
+    "imagePath": "/assets/variants/pentacles-02/standard.webp",
+    "element": "Earth",
+    "story": {
+      "en": "A figure balances two pentacles connected by a looping band, while ships ride large waves behind them. The foreground performance appears lively, yet the background is continually changing. In a modern reflective story, balance is an adjustment rather than a fixed pose: priorities must move with conditions, and some demands may need to be set down.",
+      "zh": "人物手持两枚由环带连接的星币，身后船只在大浪中起伏。近处的动作活泼，远处的环境却不断变化。现代反思认为，平衡是一种持续调整，而非固定姿态：优先顺序需要随条件改变，有些要求也许必须暂时放下。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Two pentacles are joined by a looping band.",
+          "zh": "两枚星币由环形带子连接。"
+        },
+        "traditional": {
+          "en": "Waite describes an endless cord and gives both gaiety and agitation among the card’s meanings.",
+          "zh": "韦特描述一条无尽环带，并同时列出轻快与烦扰等含义。"
+        },
+        "reflection": {
+          "en": "Notice whether flexibility is helping or disguising overload.",
+          "zh": "留意灵活调整是在帮助你，还是掩盖超负荷。"
+        }
+      },
+      {
+        "image": {
+          "en": "Ships rise and fall on waves behind the figure.",
+          "zh": "人物身后的船随波浪起伏。"
+        },
+        "traditional": {
+          "en": "These ships are visible background details; they are not a guarantee of trade or profit.",
+          "zh": "这些船是可见的背景细节，并不保证贸易或收益。"
+        },
+        "reflection": {
+          "en": "Leave room in your schedule for conditions outside your control.",
+          "zh": "在安排中为不可控的变化留出余地。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Adaptability",
+          "zh": "适应"
+        },
+        {
+          "en": "Priorities",
+          "zh": "优先顺序"
+        },
+        {
+          "en": "Coordination",
+          "zh": "协调"
+        }
+      ],
+      "general": {
+        "en": "Several demands may be manageable if their timing is made explicit.",
+        "zh": "若明确时间安排，多项要求可能仍可协调。"
+      },
+      "love": {
+        "en": "Coordinate routines so attention is shared rather than squeezed into leftovers.",
+        "zh": "协调日常安排，让相处获得应有时间，而非只靠剩余空隙。"
+      },
+      "career": {
+        "en": "Review capacity before accepting another overlapping task.",
+        "zh": "接受另一个重叠任务前，先检查承载能力。"
+      },
+      "personalGrowth": {
+        "en": "Balance can involve choosing less rather than becoming faster.",
+        "zh": "平衡可以来自减少事项，而不只是提高速度。"
+      },
+      "advice": {
+        "en": "List commitments and decide which one can move.",
+        "zh": "列出承诺，决定哪一项可以调整。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Overload",
+          "zh": "超负荷"
+        },
+        {
+          "en": "Dropped commitments",
+          "zh": "承诺落空"
+        },
+        {
+          "en": "Forced cheer",
+          "zh": "勉强轻松"
+        }
+      ],
+      "general": {
+        "en": "Keeping everything moving may be costing more than it appears.",
+        "zh": "让一切勉强运转，可能比表面看起来更耗费精力。"
+      },
+      "love": {
+        "en": "Tell someone when competing pressures are reducing your availability.",
+        "zh": "当多重压力影响你的陪伴能力时，坦诚说明。"
+      },
+      "career": {
+        "en": "Renegotiate deadlines before preventable errors accumulate.",
+        "zh": "在可避免的错误累积前，重新协商期限。"
+      },
+      "personalGrowth": {
+        "en": "Notice the pressure to appear effortless while struggling.",
+        "zh": "留意自己是否一边吃力，一边被迫显得轻松。"
+      },
+      "advice": {
+        "en": "Remove or defer one demand and communicate the change.",
+        "zh": "移除或推迟一项要求，并说明调整。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What am I trying to keep moving at once?",
+        "zh": "我正在同时维持哪些事情？"
+      },
+      {
+        "en": "Which priority needs a clearer place in my schedule?",
+        "zh": "哪项优先事项需要更明确的时间位置？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/pentacles-02/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "balance",
+      "capacity",
+      "adaptation"
+    ]
+  },
+  {
+    "id": "pentacles-03",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 3,
+    "name": {
+      "en": "Three of Pentacles",
+      "zh": "星币三"
+    },
+    "imagePath": "/assets/variants/pentacles-03/standard.webp",
+    "element": "Earth",
+    "story": {
+      "en": "A craftsperson stands on a bench inside a stone building while two others consult a drawing. Three pentacles appear in the architecture above them. Skill is present, but the work also needs interpretation, planning and exchange. A modern story sees collaboration as the meeting of different kinds of expertise, with enough shared language to make the structure sound.",
+      "zh": "工匠站在石造建筑内的凳子上，另两个人在旁参考图纸。上方建筑中出现三枚星币。技艺已经具备，但工作仍需要理解、规划和交流。现代故事把合作看作不同专长的相遇：彼此需要足够共同语言，才能让结构真正稳固。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A craftsperson works beneath three carved pentacles.",
+          "zh": "工匠在三枚雕刻星币下方工作。"
+        },
+        "traditional": {
+          "en": "Waite identifies skilled labor and a craft practiced in earnest.",
+          "zh": "韦特指出这里表现的是熟练劳动，以及认真从事的技艺。"
+        },
+        "reflection": {
+          "en": "Recognize expertise that is demonstrated through actual work.",
+          "zh": "通过实际成果识别专业能力。"
+        }
+      },
+      {
+        "image": {
+          "en": "Two figures consult a plan beside the worker.",
+          "zh": "两个身影在工匠旁参考图纸。"
+        },
+        "traditional": {
+          "en": "The plan is a visible detail; teamwork is a modern reflective emphasis rather than Waite’s sole stated meaning.",
+          "zh": "图纸属于可见细节；团队合作是现代反思重点，并非韦特唯一陈述的含义。"
+        },
+        "reflection": {
+          "en": "Clarify how different roles contribute to the same result.",
+          "zh": "明确不同角色怎样共同促成同一结果。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Craft",
+          "zh": "技艺"
+        },
+        {
+          "en": "Collaboration",
+          "zh": "合作"
+        },
+        {
+          "en": "Shared standards",
+          "zh": "共同标准"
+        }
+      ],
+      "general": {
+        "en": "A strong result may depend on bringing complementary skills together.",
+        "zh": "良好结果可能需要把互补技能结合起来。"
+      },
+      "love": {
+        "en": "Treat relationship maintenance as shared work with contributions you can name.",
+        "zh": "把维系关系视为共同工作，并明确各自贡献。"
+      },
+      "career": {
+        "en": "Agree on quality criteria and invite relevant expertise early.",
+        "zh": "事先约定质量标准，尽早邀请合适的专业意见。"
+      },
+      "personalGrowth": {
+        "en": "Let specific feedback improve a skill rather than threaten your worth.",
+        "zh": "让具体反馈帮助技能进步，而非威胁自我价值。"
+      },
+      "advice": {
+        "en": "Define roles and review one piece of work together.",
+        "zh": "明确分工，共同检查一项成果。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Poor coordination",
+          "zh": "协调不足"
+        },
+        {
+          "en": "Uneven quality",
+          "zh": "质量不均"
+        },
+        {
+          "en": "Unheard expertise",
+          "zh": "专业意见未被听见"
+        }
+      ],
+      "general": {
+        "en": "People may be working to different standards or without necessary consultation.",
+        "zh": "人们可能各按不同标准工作，或缺少必要协商。"
+      },
+      "love": {
+        "en": "Unspoken expectations can make sincere effort feel unrecognized.",
+        "zh": "没有说清的期待，可能让真诚努力得不到认可。"
+      },
+      "career": {
+        "en": "Check handoffs and missing expertise before blaming an individual.",
+        "zh": "责怪某个人之前，先检查交接与专业支持是否缺失。"
+      },
+      "personalGrowth": {
+        "en": "You may need instruction or practice rather than harsher self-judgment.",
+        "zh": "你可能需要指导或练习，而非更严厉的自我批判。"
+      },
+      "advice": {
+        "en": "Revisit the plan with everyone responsible for carrying it out.",
+        "zh": "与所有负责执行的人一起重看计划。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Whose expertise does this task need?",
+        "zh": "这项工作需要谁的专长？"
+      },
+      {
+        "en": "What does good work mean to everyone involved?",
+        "zh": "对所有参与者而言，什么算做好？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/pentacles-03/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "teamwork",
+      "craft",
+      "feedback"
+    ]
+  },
+  {
+    "id": "pentacles-04",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 4,
+    "name": {
+      "en": "Four of Pentacles",
+      "zh": "星币四"
+    },
+    "imagePath": "/assets/variants/pentacles-04/standard.webp",
+    "element": "Earth",
+    "story": {
+      "en": "A crowned figure presses a pentacle to their chest, keeps two underfoot and balances another above the head. A city rises behind the seat. The resources look secure, yet every limb is occupied with holding them. A modern reflective story asks where prudent protection ends and the effort to prevent all loss begins to limit life.",
+      "zh": "戴冠的人把一枚星币抱在胸前，两枚压在脚下，另一枚放在头顶。座位后方是城市。资源看起来受到保护，但四肢都忙于抓牢它们。现代故事询问：审慎保护在哪里结束，而试图杜绝所有损失的努力，又从哪里开始限制生活？"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A figure clasps one pentacle and pins two beneath their feet.",
+          "zh": "人物抱紧一枚星币，并把另外两枚压在脚下。"
+        },
+        "traditional": {
+          "en": "Waite emphasizes holding to possessions and the security they seem to offer.",
+          "zh": "韦特强调紧守所有之物，以及它们带来的保障感。"
+        },
+        "reflection": {
+          "en": "Ask which protection is useful and which has become restrictive.",
+          "zh": "问问哪些保护有用，哪些已经成为限制。"
+        }
+      },
+      {
+        "image": {
+          "en": "A pentacle rests above the crown with a city behind.",
+          "zh": "冠上放着一枚星币，背后是一座城市。"
+        },
+        "traditional": {
+          "en": "The arrangement is observed; Waite does not give each position an independent fixed correspondence.",
+          "zh": "这些位置属于画面观察；韦特没有为每个位置单独规定固定对应。"
+        },
+        "reflection": {
+          "en": "Possession can occupy attention that might otherwise connect you to life around you.",
+          "zh": "对拥有的执着，可能占去原本用于联系周围生活的注意力。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Security",
+          "zh": "保障"
+        },
+        {
+          "en": "Conservation",
+          "zh": "保存"
+        },
+        {
+          "en": "Boundaries",
+          "zh": "边界"
+        }
+      ],
+      "general": {
+        "en": "Protecting a resource may be sensible if the purpose remains clear.",
+        "zh": "只要目的清晰，保护资源可能是明智的。"
+      },
+      "love": {
+        "en": "Respect privacy while checking whether guardedness blocks mutual trust.",
+        "zh": "尊重隐私，同时检查过度防备是否妨碍互信。"
+      },
+      "career": {
+        "en": "Maintain reserves and clear limits without hoarding necessary information.",
+        "zh": "保留储备与清晰限度，也别把必要信息都扣住。"
+      },
+      "personalGrowth": {
+        "en": "Identify what enough security would actually look like.",
+        "zh": "具体辨认足够的安全感是什么样子。"
+      },
+      "advice": {
+        "en": "Set a deliberate limit instead of gripping everything equally.",
+        "zh": "主动设定限度，不必对一切都紧抓不放。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Loosening control",
+          "zh": "放松控制"
+        },
+        {
+          "en": "Scarcity fear",
+          "zh": "匮乏担忧"
+        },
+        {
+          "en": "Unplanned release",
+          "zh": "缺乏计划地放手"
+        }
+      ],
+      "general": {
+        "en": "You may be loosening a grip or reacting to insecurity by holding tighter.",
+        "zh": "你可能正在松手，也可能因不安而抓得更紧。"
+      },
+      "love": {
+        "en": "Share at a pace that respects boundaries rather than testing loyalty through access.",
+        "zh": "按尊重边界的节奏分享，不用开放程度检验忠诚。"
+      },
+      "career": {
+        "en": "Distinguish a planned reallocation from impulsive spending or withholding.",
+        "zh": "区分有计划的重新分配与冲动支出或扣留。"
+      },
+      "personalGrowth": {
+        "en": "Explore the fear beneath control without assuming it must dictate behavior.",
+        "zh": "探索控制欲背后的担忧，不让它自动决定行为。"
+      },
+      "advice": {
+        "en": "Release one unnecessary restriction while keeping useful safeguards.",
+        "zh": "放下一项不必要的限制，同时保留有用的保护。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What am I afraid would happen if I loosened my grip?",
+        "zh": "如果我稍微松手，我害怕发生什么？"
+      },
+      {
+        "en": "Which boundary protects life rather than shrinking it?",
+        "zh": "哪种边界保护生活，而非让生活变窄？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/pentacles-04/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "security",
+      "control",
+      "boundaries"
+    ]
+  },
+  {
+    "id": "pentacles-05",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 5,
+    "name": {
+      "en": "Five of Pentacles",
+      "zh": "星币五"
+    },
+    "imagePath": "/assets/variants/pentacles-05/standard.webp",
+    "element": "Earth",
+    "story": {
+      "en": "Two figures move through falling snow past a brightly lit stained-glass window containing five pentacles. One uses crutches; both appear exposed to the cold. The picture does not tell us whether the building is accessible. A modern reflective story acknowledges material hardship and exclusion while asking what specific support is reachable, suitable and respectful of the people needing it.",
+      "zh": "两个人在雪中走过镶有五枚星币的明亮彩窗，其中一人拄着双拐，两人都暴露在寒冷中。画面并未说明建筑是否可以进入。现代故事承认物质困难与被排除的处境，同时追问：哪些具体支持实际可及、适合需要，也尊重接受者？"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Two poorly sheltered figures walk through snow, one using crutches.",
+          "zh": "两位缺少遮蔽的人走在雪中，其中一人使用双拐。"
+        },
+        "traditional": {
+          "en": "Waite primarily connects the scene with material trouble; he also records incompatible alternative meanings.",
+          "zh": "韦特主要把此景联系到物质困难，也记录了无法统一的其他含义。"
+        },
+        "reflection": {
+          "en": "Name a practical need without turning hardship into a judgment of worth.",
+          "zh": "说出实际需要，不把困难变成对自身价值的评判。"
+        }
+      },
+      {
+        "image": {
+          "en": "Five pentacles appear in a lighted stained-glass window.",
+          "zh": "五枚星币出现在亮着光的彩绘玻璃窗中。"
+        },
+        "traditional": {
+          "en": "Waite notes the lighted window; an open doorway or guaranteed refuge is not shown.",
+          "zh": "韦特提到明亮窗户；画面并未展示敞开的门或保证庇护。"
+        },
+        "reflection": {
+          "en": "Check whether support is genuinely accessible rather than merely nearby.",
+          "zh": "检查支持是否真正可获得，而不只是看起来就在附近。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Hardship",
+          "zh": "困境"
+        },
+        {
+          "en": "Exclusion",
+          "zh": "被排除"
+        },
+        {
+          "en": "Practical support",
+          "zh": "实际支持"
+        }
+      ],
+      "general": {
+        "en": "A shortage or barrier deserves concrete attention and assistance.",
+        "zh": "资源短缺或现实障碍需要具体关注与协助。"
+      },
+      "love": {
+        "en": "Stress can isolate people; discuss one need that can be met together.",
+        "zh": "压力会让人孤立，试着讨论一个可以共同回应的需要。"
+      },
+      "career": {
+        "en": "Seek clear information about available workplace, community or training support.",
+        "zh": "了解工作场所、社群或培训中实际可用的支持。"
+      },
+      "personalGrowth": {
+        "en": "Difficulty is a condition you face, not evidence that you are less worthy.",
+        "zh": "困难是你面对的处境，不是价值较低的证据。"
+      },
+      "advice": {
+        "en": "Identify the most urgent need and one accessible source of help.",
+        "zh": "找出最紧迫的需要，以及一个可接触的求助来源。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Reconnection",
+          "zh": "重新联系"
+        },
+        {
+          "en": "Persistent shortage",
+          "zh": "持续短缺"
+        },
+        {
+          "en": "Accepting help",
+          "zh": "接受帮助"
+        }
+      ],
+      "general": {
+        "en": "A route toward support may be developing, though material difficulties may remain.",
+        "zh": "获取支持的路径可能正在形成，但物质困难仍可能存在。"
+      },
+      "love": {
+        "en": "Agree on practical steps instead of expecting affection alone to resolve strain.",
+        "zh": "商定实际步骤，不指望单凭爱意就能解决压力。"
+      },
+      "career": {
+        "en": "Review whether offered support addresses the actual barrier.",
+        "zh": "重新检查提供的支持是否回应了真实障碍。"
+      },
+      "personalGrowth": {
+        "en": "Letting someone help can coexist with dignity and agency.",
+        "zh": "接受他人帮助，也可以保有尊严与自主。"
+      },
+      "advice": {
+        "en": "Follow up on one request and reassess what remains unmet.",
+        "zh": "跟进一项求助，并重新评估尚未满足的需要。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What practical need is most urgent?",
+        "zh": "什么实际需要最紧迫？"
+      },
+      {
+        "en": "Is the support I can see actually accessible to me?",
+        "zh": "眼前看得见的支持，我真的能够获得吗？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/pentacles-05/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "hardship",
+      "access",
+      "support"
+    ]
+  },
+  {
+    "id": "pentacles-06",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 6,
+    "name": {
+      "en": "Six of Pentacles",
+      "zh": "星币六"
+    },
+    "imagePath": "/assets/variants/pentacles-06/standard.webp",
+    "element": "Earth",
+    "story": {
+      "en": "A standing figure holds scales and distributes coins to two kneeling people. Six pentacles hang above the exchange. Giving is visible, but the giver controls the measure and timing. A modern reflective story recognizes generosity while examining the terms of assistance: whether it preserves dignity, responds to real needs and allows the receiver a meaningful voice.",
+      "zh": "站立的人一手持秤，一手向两位跪坐的人分发钱币，六枚星币列在上方。给予清晰可见，但分量与时机由给予者掌握。现代故事承认慷慨，也审视帮助的条件：它是否保全尊严、回应实际需要，并让接受者拥有真实发言权？"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A standing giver distributes coins to kneeling recipients.",
+          "zh": "站立的给予者向跪坐的接受者分发钱币。"
+        },
+        "traditional": {
+          "en": "Waite lists gifts and gratification and describes assistance to people in need.",
+          "zh": "韦特列出馈赠、满足，并描述向有需要的人提供帮助。"
+        },
+        "reflection": {
+          "en": "Consider both the usefulness of help and the receiver’s agency.",
+          "zh": "既考虑帮助是否有用，也考虑接受者的自主权。"
+        }
+      },
+      {
+        "image": {
+          "en": "The giver holds a pair of scales.",
+          "zh": "给予者持有一架天平。"
+        },
+        "traditional": {
+          "en": "Waite describes weighing money; the image makes unequal roles visible.",
+          "zh": "韦特描述称量钱币；画面使角色的不对等清晰可见。"
+        },
+        "reflection": {
+          "en": "Fairness requires asking who sets the terms and who can question them.",
+          "zh": "公平需要追问谁在规定条件，以及谁能够提出质疑。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Generosity",
+          "zh": "慷慨"
+        },
+        {
+          "en": "Exchange",
+          "zh": "交换"
+        },
+        {
+          "en": "Fairness",
+          "zh": "公平"
+        }
+      ],
+      "general": {
+        "en": "Resources may be shared most usefully when needs and conditions are clear.",
+        "zh": "当需要与条件明确时，资源更可能被有效分享。"
+      },
+      "love": {
+        "en": "Discuss the balance of time, care and practical contribution without keeping a punitive score.",
+        "zh": "讨论时间、关怀与实际付出的平衡，不把它变成惩罚性的记账。"
+      },
+      "career": {
+        "en": "Clarify compensation, mentoring or shared support so expectations are understood.",
+        "zh": "厘清报酬、指导或共同支持，使彼此了解期待。"
+      },
+      "personalGrowth": {
+        "en": "Practice receiving help without assuming you owe unlimited access in return.",
+        "zh": "练习接受帮助，不默认必须无限开放自己作为回报。"
+      },
+      "advice": {
+        "en": "Ask what kind of assistance would actually be useful.",
+        "zh": "先询问哪一种帮助真正有用。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Conditional help",
+          "zh": "有条件的帮助"
+        },
+        {
+          "en": "Unequal exchange",
+          "zh": "交换不均"
+        },
+        {
+          "en": "Overgiving",
+          "zh": "过度给予"
+        }
+      ],
+      "general": {
+        "en": "An exchange may carry hidden obligations or be exceeding someone’s capacity.",
+        "zh": "一段交换可能附带隐形义务，或超出某人的能力。"
+      },
+      "love": {
+        "en": "Notice whether generosity is being used to demand affection or compliance.",
+        "zh": "留意慷慨是否被用来索取感情或服从。"
+      },
+      "career": {
+        "en": "Review unpaid labor and promises that lack clear terms.",
+        "zh": "检查无偿劳动，以及条件不清的承诺。"
+      },
+      "personalGrowth": {
+        "en": "Giving beyond your limits can create resentment instead of connection.",
+        "zh": "超过限度的付出，可能带来怨气而非联结。"
+      },
+      "advice": {
+        "en": "State the terms explicitly and renegotiate an unfair arrangement.",
+        "zh": "明确说出条件，重新协商不公平的安排。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Can everyone involved speak freely about this exchange?",
+        "zh": "参与交换的人都能自由表达意见吗？"
+      },
+      {
+        "en": "What am I giving that I cannot sustain?",
+        "zh": "我有哪些付出难以持续？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/pentacles-06/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "generosity",
+      "fairness",
+      "power"
+    ]
+  },
+  {
+    "id": "pentacles-07",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 7,
+    "name": {
+      "en": "Seven of Pentacles",
+      "zh": "星币七"
+    },
+    "imagePath": "/assets/variants/pentacles-07/standard.webp",
+    "element": "Earth",
+    "story": {
+      "en": "A worker leans on a tool and studies a plant bearing pentacles. The labor has produced something visible, but the figure is not harvesting it yet. The pause can hold pride, fatigue or doubt. A modern reflective story asks how to evaluate growth honestly: patience matters, but it need not become a reason to continue an ineffective approach indefinitely.",
+      "zh": "劳动者倚着工具，凝视结有星币的植物。付出已产生可见成果，却尚未开始收获。这段停顿可以包含欣慰、疲惫或怀疑。现代故事询问怎样诚实评估成长：耐心很重要，但不应成为无限延续无效方法的理由。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A worker rests on a tool while observing a pentacle-bearing plant.",
+          "zh": "劳动者倚着工具观察结有星币的植物。"
+        },
+        "traditional": {
+          "en": "Waite describes absorbed attention and gives contradictory readings concerning money and business.",
+          "zh": "韦特描述专注凝视，并列出关于金钱与事务的多种矛盾读法。"
+        },
+        "reflection": {
+          "en": "Use a pause to assess evidence rather than assuming effort must pay off.",
+          "zh": "用停顿检查证据，不默认努力必然得到回报。"
+        }
+      },
+      {
+        "image": {
+          "en": "Pentacles appear among the leaves, with one lower near the ground.",
+          "zh": "星币分布在叶丛间，其中一枚靠近地面。"
+        },
+        "traditional": {
+          "en": "The growing arrangement is observed; patient cultivation is a modern reflective reading.",
+          "zh": "生长式排列属于画面观察；耐心培育属于现代反思读法。"
+        },
+        "reflection": {
+          "en": "Compare what is developing with the resources still required.",
+          "zh": "比较正在形成的成果与仍需投入的资源。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Assessment",
+          "zh": "评估"
+        },
+        {
+          "en": "Patience",
+          "zh": "耐心"
+        },
+        {
+          "en": "Cultivation",
+          "zh": "培育"
+        }
+      ],
+      "general": {
+        "en": "Pause to judge progress against a realistic timescale.",
+        "zh": "停下来，按照现实时间尺度判断进展。"
+      },
+      "love": {
+        "en": "Discuss whether ongoing effort is meeting both people’s needs.",
+        "zh": "讨论持续投入是否回应了双方的需要。"
+      },
+      "career": {
+        "en": "Review milestones, remaining costs and evidence before expanding a project.",
+        "zh": "扩大项目前，检查里程碑、剩余成本与实际证据。"
+      },
+      "personalGrowth": {
+        "en": "Slow development can be meaningful without making every method effective.",
+        "zh": "缓慢发展可以有意义，但并非所有方法都有效。"
+      },
+      "advice": {
+        "en": "Set a review point and define what progress would look like.",
+        "zh": "设定复盘节点，并明确怎样才算进步。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Impatience",
+          "zh": "急躁"
+        },
+        {
+          "en": "Poor return",
+          "zh": "回报不佳"
+        },
+        {
+          "en": "Reassessment",
+          "zh": "再评估"
+        }
+      ],
+      "general": {
+        "en": "Frustration may signal either unrealistic timing or a method that needs changing.",
+        "zh": "挫败感可能来自不现实的时间期待，也可能说明方法需要改变。"
+      },
+      "love": {
+        "en": "Do not use past effort as the only argument for continuing a relationship.",
+        "zh": "不要把过去的投入当作继续关系的唯一理由。"
+      },
+      "career": {
+        "en": "Examine whether further resources would address a problem or merely postpone a decision.",
+        "zh": "检查追加资源是在解决问题，还是只是在推迟决定。"
+      },
+      "personalGrowth": {
+        "en": "Separate your worth from the pace of a particular outcome.",
+        "zh": "把自我价值与某项结果出现的速度分开。"
+      },
+      "advice": {
+        "en": "Change one variable or stop a low-value task after reviewing evidence.",
+        "zh": "检查证据后，调整一个变量，或停止低价值任务。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What evidence shows that this is developing?",
+        "zh": "哪些证据说明事情在发展？"
+      },
+      {
+        "en": "What would justify changing my approach?",
+        "zh": "什么情况足以让我改变方法？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/pentacles-07/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "patience",
+      "evaluation",
+      "effort"
+    ]
+  },
+  {
+    "id": "pentacles-08",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 8,
+    "name": {
+      "en": "Eight of Pentacles",
+      "zh": "星币八"
+    },
+    "imagePath": "/assets/variants/pentacles-08/standard.webp",
+    "element": "Earth",
+    "story": {
+      "en": "A seated craftsperson works carefully on a pentacle while completed pieces are displayed beside the bench. A settlement lies in the distance, leaving the immediate space focused on the task. A modern story follows improvement through repetition: skill grows when practice includes attention and feedback, while the person doing the work also needs rest and a wider life.",
+      "zh": "坐着的工匠专心雕琢星币，已完成的作品陈列在工作台旁。远处有聚落，近处空间则专注于手头任务。现代故事通过重复呈现进步：练习需要注意力和反馈，技能才会成长，而劳动者同样需要休息及更宽广的生活。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "A craftsperson uses tools on a pentacle at a bench.",
+          "zh": "工匠在工作台上用工具雕琢星币。"
+        },
+        "traditional": {
+          "en": "Waite connects this scene with employment, commissions and craftsmanship, possibly in preparation.",
+          "zh": "韦特把此景联系到工作、委托与手艺，也可能是准备阶段。"
+        },
+        "reflection": {
+          "en": "Practice one specific technique instead of merely accumulating hours.",
+          "zh": "练习一种具体技术，不只是累积时数。"
+        }
+      },
+      {
+        "image": {
+          "en": "Completed pentacles are displayed beside the worker.",
+          "zh": "完成的星币陈列在工匠旁。"
+        },
+        "traditional": {
+          "en": "Waite describes exhibited work; repeated refinement is a modern reflective emphasis.",
+          "zh": "韦特描述展示出来的作品；反复打磨是现代反思的重点。"
+        },
+        "reflection": {
+          "en": "Use earlier attempts as evidence of learning rather than objects of shame.",
+          "zh": "把早期尝试当作学习证据，而非羞耻来源。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Practice",
+          "zh": "练习"
+        },
+        {
+          "en": "Craftsmanship",
+          "zh": "手艺"
+        },
+        {
+          "en": "Diligence",
+          "zh": "勤勉"
+        }
+      ],
+      "general": {
+        "en": "Progress may come through attentive repetition of a manageable task.",
+        "zh": "进步可能来自对可完成任务的专注重复。"
+      },
+      "love": {
+        "en": "Show care through consistent habits rather than relying on occasional grand gestures.",
+        "zh": "通过持续习惯表达关心，不只依赖偶尔的盛大表示。"
+      },
+      "career": {
+        "en": "Develop a specific skill and seek feedback from someone qualified.",
+        "zh": "发展一项具体技能，并向有相应能力的人寻求反馈。"
+      },
+      "personalGrowth": {
+        "en": "Respect the beginner’s stage while maintaining thoughtful standards.",
+        "zh": "尊重初学阶段，同时保持认真标准。"
+      },
+      "advice": {
+        "en": "Choose one technique to improve during a bounded practice session.",
+        "zh": "在时长有限的练习中，选择一项技术改进。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Perfectionism",
+          "zh": "完美主义"
+        },
+        {
+          "en": "Mechanical work",
+          "zh": "机械劳动"
+        },
+        {
+          "en": "Misapplied skill",
+          "zh": "技能误用"
+        }
+      ],
+      "general": {
+        "en": "Work may be repetitive without learning, or standards may be preventing completion.",
+        "zh": "工作可能只有重复没有学习，也可能因标准过高而无法完成。"
+      },
+      "love": {
+        "en": "Notice when trying to fix everything replaces listening and presence.",
+        "zh": "留意试图修好一切是否取代了倾听与陪伴。"
+      },
+      "career": {
+        "en": "Check whether incentives reward quality or merely volume and appearances.",
+        "zh": "检查激励机制奖励的是质量，还是数量与表象。"
+      },
+      "personalGrowth": {
+        "en": "A break can help distinguish dedication from self-punishment.",
+        "zh": "休息可以帮助区分投入与自我惩罚。"
+      },
+      "advice": {
+        "en": "Adjust the practice method and define a reasonable stopping point.",
+        "zh": "调整练习方法，并规定合理的停止点。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What exactly am I learning through repetition?",
+        "zh": "我在重复中具体学会了什么？"
+      },
+      {
+        "en": "When does careful work become unhelpful perfectionism?",
+        "zh": "认真工作何时会变成无益的完美主义？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/pentacles-08/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "practice",
+      "skill",
+      "work"
+    ]
+  },
+  {
+    "id": "pentacles-09",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 9,
+    "name": {
+      "en": "Nine of Pentacles",
+      "zh": "星币九"
+    },
+    "imagePath": "/assets/variants/pentacles-09/standard.webp",
+    "element": "Earth",
+    "story": {
+      "en": "A richly dressed figure stands among grapevines with a hooded bird on one wrist. Pentacles are arranged through the cultivated garden, with a building in the distance. The setting suggests resources and deliberate care rather than untended abundance. A modern story asks how independence can support enjoyment, discernment and freely chosen company without requiring isolation.",
+      "zh": "穿着华丽的人站在葡萄藤间，一只戴罩的鸟停在腕上。星币分布在精心照料的花园里，远处还有建筑。这里的丰盛来自资源与维护，并非任其生长。现代故事询问：独立怎样支持享受、辨别与自由选择的陪伴，而不必走向孤立？"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Grapevines and pentacles surround a well-dressed figure.",
+          "zh": "葡萄藤与星币围绕衣着华丽的人物。"
+        },
+        "traditional": {
+          "en": "Waite connects the garden with material well-being and lists prudence, safety and accomplishment.",
+          "zh": "韦特将花园联系到物质舒适，并列出审慎、安全与成就。"
+        },
+        "reflection": {
+          "en": "Acknowledge the maintenance behind an independent life.",
+          "zh": "看见独立生活背后的维护工作。"
+        }
+      },
+      {
+        "image": {
+          "en": "A bird wearing a hood rests on the figure’s wrist.",
+          "zh": "一只戴着罩子的鸟停在人物腕上。"
+        },
+        "traditional": {
+          "en": "Waite notes the bird but does not give it a separate fixed symbolic meaning in this entry.",
+          "zh": "韦特提到鸟，但在该条目中没有为它规定单独的固定象征。"
+        },
+        "reflection": {
+          "en": "Consider where disciplined attention expands freedom and where it restricts it.",
+          "zh": "思考有纪律的注意力在哪里扩展自由，在哪里限制自由。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Independence",
+          "zh": "独立"
+        },
+        {
+          "en": "Discernment",
+          "zh": "辨别"
+        },
+        {
+          "en": "Earned comfort",
+          "zh": "用心建立的舒适"
+        }
+      ],
+      "general": {
+        "en": "Appreciate the stability and choices that careful cultivation has made possible.",
+        "zh": "珍惜细心经营所带来的稳定与选择。"
+      },
+      "love": {
+        "en": "Maintain personal space while choosing connection freely.",
+        "zh": "保留个人空间，也自由选择联结。"
+      },
+      "career": {
+        "en": "Recognize professional competence and protect the conditions that support quality.",
+        "zh": "认可专业能力，并保护支持质量的条件。"
+      },
+      "personalGrowth": {
+        "en": "Enjoy your own company without making self-sufficiency an absolute rule.",
+        "zh": "享受独处，但不把自足当成绝对规则。"
+      },
+      "advice": {
+        "en": "Use a resource to support a genuinely valued experience.",
+        "zh": "用一种资源支持你真正重视的体验。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Appearance pressure",
+          "zh": "形象压力"
+        },
+        {
+          "en": "Fragile independence",
+          "zh": "独立不稳"
+        },
+        {
+          "en": "Hidden cost",
+          "zh": "隐藏代价"
+        }
+      ],
+      "general": {
+        "en": "An image of ease may be concealing dependence, strain or upkeep you cannot sustain.",
+        "zh": "从容的形象可能掩盖依赖、压力或难以维持的成本。"
+      },
+      "love": {
+        "en": "Ask whether protecting independence has become a barrier to receiving care.",
+        "zh": "问问保护独立是否已经妨碍接纳关心。"
+      },
+      "career": {
+        "en": "Verify the actual conditions behind an impressive offer or status symbol.",
+        "zh": "核实诱人提议或地位象征背后的实际条件。"
+      },
+      "personalGrowth": {
+        "en": "Your worth does not depend on appearing completely self-made.",
+        "zh": "你的价值不取决于看起来是否完全靠自己。"
+      },
+      "advice": {
+        "en": "Review the cost of maintaining appearances and revise one expectation.",
+        "zh": "检查维持形象的代价，并调整一项期待。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What freedom have I cultivated?",
+        "zh": "我已经培育了哪些自由？"
+      },
+      {
+        "en": "Which part of my comfort needs honest maintenance?",
+        "zh": "我的舒适生活中，哪一部分需要被认真维护？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/pentacles-09/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "independence",
+      "comfort",
+      "discernment"
+    ]
+  },
+  {
+    "id": "pentacles-10",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 10,
+    "name": {
+      "en": "Ten of Pentacles",
+      "zh": "星币十"
+    },
+    "imagePath": "/assets/variants/pentacles-10/standard.webp",
+    "element": "Earth",
+    "story": {
+      "en": "An older figure sits near two dogs while adults and a child gather beneath an archway. Ten pentacles overlay the scene, connecting domestic life with a larger pattern of possessions and continuity. A modern story looks beyond a single person’s achievement to shared systems: what a household receives, what it preserves and what it chooses to pass on.",
+      "zh": "老人坐在两只狗旁，成人和孩子聚在拱门下。十枚星币覆盖画面，把家庭日常与财物、延续的更大图景联系起来。现代故事超越个人成就，转向共同系统：一个家庭接收到什么、保存什么，又选择把什么传给后来的人？"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "An older person, adults and a child share an architectural setting.",
+          "zh": "老人、成人与孩子出现在同一建筑场景里。"
+        },
+        "traditional": {
+          "en": "Waite links this card with family matters, ancestry, records and the family home.",
+          "zh": "韦特把此牌联系到家庭事务、祖系、档案与家宅。"
+        },
+        "reflection": {
+          "en": "Ask what traditions support present needs and which require revision.",
+          "zh": "问问哪些传统支持当下需要，哪些需要修改。"
+        }
+      },
+      {
+        "image": {
+          "en": "Two dogs stand near the seated older figure beneath the pentacles.",
+          "zh": "两只狗靠近坐着的老人，星币排列在上方。"
+        },
+        "traditional": {
+          "en": "Waite describes the dogs and household scene; they do not independently guarantee loyalty or wealth.",
+          "zh": "韦特描述了狗与家庭场景；这些细节本身并不保证忠诚或财富。"
+        },
+        "reflection": {
+          "en": "Notice everyday relationships within systems often described only through property.",
+          "zh": "在常被财产概括的制度中，看见日常关系。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Continuity",
+          "zh": "延续"
+        },
+        {
+          "en": "Shared resources",
+          "zh": "共享资源"
+        },
+        {
+          "en": "Legacy",
+          "zh": "传承"
+        }
+      ],
+      "general": {
+        "en": "Consider the structures that support people beyond a single moment or individual.",
+        "zh": "思考哪些结构能在某个人或某个时刻之外持续支持人。"
+      },
+      "love": {
+        "en": "Discuss shared responsibilities and long-term values in practical terms.",
+        "zh": "用实际语言讨论共同责任与长远价值。"
+      },
+      "career": {
+        "en": "Document knowledge so a team’s work can continue beyond particular members.",
+        "zh": "记录知识，使团队工作能超越特定成员而延续。"
+      },
+      "personalGrowth": {
+        "en": "Choose consciously what you inherit and what you pass forward.",
+        "zh": "有意识地选择继承什么、传递什么。"
+      },
+      "advice": {
+        "en": "Clarify one shared responsibility and record the agreement.",
+        "zh": "厘清一项共同责任，并记录约定。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Family pressure",
+          "zh": "家庭压力"
+        },
+        {
+          "en": "Unstable structures",
+          "zh": "结构不稳"
+        },
+        {
+          "en": "Contested legacy",
+          "zh": "传承争议"
+        }
+      ],
+      "general": {
+        "en": "An established arrangement may be uneven, insecure or out of step with present needs.",
+        "zh": "既有安排可能不均衡、不稳定，或已不符合当前需要。"
+      },
+      "love": {
+        "en": "Separate family expectations from the choices the people involved actually want.",
+        "zh": "区分家人的期待与当事人真正想要的选择。"
+      },
+      "career": {
+        "en": "Check dependence on undocumented knowledge or a single source of support.",
+        "zh": "检查是否过度依赖未记录的知识或单一支持来源。"
+      },
+      "personalGrowth": {
+        "en": "Question inherited definitions of success without dismissing all your roots.",
+        "zh": "质疑继承来的成功标准，同时不必否定所有来处。"
+      },
+      "advice": {
+        "en": "Bring a vague shared assumption into a specific conversation.",
+        "zh": "把一项模糊的共同假设带入具体讨论。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What do I want to pass on besides possessions?",
+        "zh": "除了财物，我还想传递什么？"
+      },
+      {
+        "en": "Who benefits from the structures I help maintain?",
+        "zh": "我参与维持的结构让谁受益？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/pentacles-10/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "legacy",
+      "family",
+      "systems"
+    ]
+  },
+  {
+    "id": "pentacles-11",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 11,
+    "name": {
+      "en": "Page of Pentacles",
+      "zh": "星币侍从"
+    },
+    "imagePath": "/assets/variants/pentacles-11/standard.webp",
+    "element": "Earth",
+    "story": {
+      "en": "A young figure stands in an open landscape and studies a pentacle held in raised hands. Fields, trees and distant hills surround the concentrated gaze. The object receives attention before any visible achievement follows. A modern story begins with apprenticeship: curiosity becomes durable when learning has a schedule, a concrete subject and room for mistakes.",
+      "zh": "年轻人站在开阔地景中，双手举起星币，专注凝视。田地、树木与远山围绕着他。在任何可见成就出现之前，注意力已经投注其中。现代故事从学徒阶段开始：当学习有时间安排、具体内容与犯错空间时，好奇心才更容易持续。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "The Page raises a pentacle and studies it closely.",
+          "zh": "侍从举起星币，仔细端详。"
+        },
+        "traditional": {
+          "en": "Waite associates this intent gaze with study, application, scholarship and reflection.",
+          "zh": "韦特把这种专注目光联系到学习、用功、学问与思考。"
+        },
+        "reflection": {
+          "en": "Choose a concrete subject your curiosity can investigate.",
+          "zh": "选择一个好奇心能够实际探索的具体题目。"
+        }
+      },
+      {
+        "image": {
+          "en": "Cultivated land and distant hills frame the figure.",
+          "zh": "耕地与远山围绕人物。"
+        },
+        "traditional": {
+          "en": "These are observed environmental details, not a prediction of land ownership.",
+          "zh": "这些是可见的环境细节，并不预言土地所有权。"
+        },
+        "reflection": {
+          "en": "Give a new interest workable conditions for growth.",
+          "zh": "为新兴趣提供可行的成长条件。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Study",
+          "zh": "学习"
+        },
+        {
+          "en": "Application",
+          "zh": "用功"
+        },
+        {
+          "en": "Practical curiosity",
+          "zh": "务实好奇"
+        }
+      ],
+      "general": {
+        "en": "A promising beginning may be a lesson, habit or manageable responsibility.",
+        "zh": "有希望的开始可能是一堂课、一个习惯或一项可承担的责任。"
+      },
+      "love": {
+        "en": "Learn what matters to someone through attentive, reliable interest.",
+        "zh": "用专注而可靠的关心，了解什么对对方重要。"
+      },
+      "career": {
+        "en": "Build foundational knowledge before trying to prove expertise.",
+        "zh": "先建立基础知识，不急着证明自己是专家。"
+      },
+      "personalGrowth": {
+        "en": "Treat steady curiosity as a practice rather than a personality trait.",
+        "zh": "把持续好奇当成练习，而非固定性格。"
+      },
+      "advice": {
+        "en": "Define one learning goal and the next practice session.",
+        "zh": "确定一个学习目标，以及下一次练习的时间。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Procrastination",
+          "zh": "拖延"
+        },
+        {
+          "en": "Scattered study",
+          "zh": "学习分散"
+        },
+        {
+          "en": "Unrealistic plan",
+          "zh": "计划不切实际"
+        }
+      ],
+      "general": {
+        "en": "Interest may be present without a workable structure to support it.",
+        "zh": "兴趣可能已经存在，但缺少支撑它的可行结构。"
+      },
+      "love": {
+        "en": "Small commitments matter more than explaining good intentions repeatedly.",
+        "zh": "小承诺的落实，比反复解释好意更重要。"
+      },
+      "career": {
+        "en": "Check missing prerequisites or distractions before calling yourself incapable.",
+        "zh": "认定自己无能之前，先检查基础缺口与干扰。"
+      },
+      "personalGrowth": {
+        "en": "Perfection can become an excuse to avoid being a beginner.",
+        "zh": "追求完美可能成为逃避初学状态的借口。"
+      },
+      "advice": {
+        "en": "Shrink the task and begin with one observable exercise.",
+        "zh": "缩小任务，从一个可观察的练习开始。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What skill deserves my patient attention?",
+        "zh": "哪项技能值得我耐心关注？"
+      },
+      {
+        "en": "What would make my learning plan easy to begin?",
+        "zh": "怎样才能让学习计划容易开始？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/pentacles-11/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "learning",
+      "practice",
+      "beginnings"
+    ]
+  },
+  {
+    "id": "pentacles-12",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 12,
+    "name": {
+      "en": "Knight of Pentacles",
+      "zh": "星币骑士"
+    },
+    "imagePath": "/assets/variants/pentacles-12/standard.webp",
+    "element": "Earth",
+    "story": {
+      "en": "An armored rider holds a pentacle while sitting on a dark horse that stands still beside cultivated land. Unlike a charging knight, this figure appears prepared to wait and work. A modern story values dependable service: repeated actions keep a promise alive, while periodic review prevents responsibility from hardening into motionless routine.",
+      "zh": "穿甲骑士坐在深色马上，手中托着星币，马停在耕地旁。与冲锋的骑士不同，这个人物似乎准备等待并工作。现代故事重视可靠的服务：重复行动让承诺持续兑现，而定期复盘可以避免责任凝固成停滞不前的惯例。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "The horse stands still while the rider holds a pentacle.",
+          "zh": "马静立着，骑士手中托着星币。"
+        },
+        "traditional": {
+          "en": "Waite emphasizes an enduring horse and meanings of utility, service and responsibility.",
+          "zh": "韦特强调耐久的马，以及实用、服务和责任等含义。"
+        },
+        "reflection": {
+          "en": "Consistency is valuable when it continues to serve a real purpose.",
+          "zh": "当持续性仍服务于真实目的时，它才有价值。"
+        }
+      },
+      {
+        "image": {
+          "en": "Furrowed ground stretches behind the rider.",
+          "zh": "骑士身后延伸着犁过的土地。"
+        },
+        "traditional": {
+          "en": "The cultivated ground is observed imagery; agricultural effort is a modern reflective association here.",
+          "zh": "耕地属于画面观察；此处把它联想到耕作投入，是现代反思。"
+        },
+        "reflection": {
+          "en": "Attend to maintenance that makes future progress possible.",
+          "zh": "关注让未来进展成为可能的维护工作。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Dependability",
+          "zh": "可靠"
+        },
+        {
+          "en": "Routine",
+          "zh": "惯例"
+        },
+        {
+          "en": "Responsibility",
+          "zh": "责任"
+        }
+      ],
+      "general": {
+        "en": "Steady work may be more useful now than a dramatic change of direction.",
+        "zh": "此刻持续工作可能比戏剧性转向更有用。"
+      },
+      "love": {
+        "en": "Follow through on ordinary promises and discuss what each can realistically provide.",
+        "zh": "兑现日常承诺，也讨论各自实际能提供什么。"
+      },
+      "career": {
+        "en": "Use a clear process to complete necessary work with consistent quality.",
+        "zh": "用清楚流程完成必要工作，保持稳定质量。"
+      },
+      "personalGrowth": {
+        "en": "Build habits that support values even when motivation varies.",
+        "zh": "建立能支持价值观的习惯，不只依靠变化的动力。"
+      },
+      "advice": {
+        "en": "Complete the next defined task and schedule a review.",
+        "zh": "完成下一项明确任务，并安排复盘。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Stagnation",
+          "zh": "停滞"
+        },
+        {
+          "en": "Rigidity",
+          "zh": "僵化"
+        },
+        {
+          "en": "Neglected duties",
+          "zh": "疏于职责"
+        }
+      ],
+      "general": {
+        "en": "A routine may have lost its purpose or become difficult to maintain.",
+        "zh": "惯例可能失去目的，也可能变得难以维持。"
+      },
+      "love": {
+        "en": "Reliability needs responsiveness; repeating the same gesture may miss changing needs.",
+        "zh": "可靠也需要回应变化；重复同样的举动可能错过新的需要。"
+      },
+      "career": {
+        "en": "Check whether a process preserves quality or merely resists improvement.",
+        "zh": "检查流程是在保护质量，还是只是在抗拒改进。"
+      },
+      "personalGrowth": {
+        "en": "Discouragement may call for a smaller task, rest or a different method.",
+        "zh": "气馁时可能需要更小的任务、休息或不同方法。"
+      },
+      "advice": {
+        "en": "Change one ineffective step while preserving useful structure.",
+        "zh": "保留有用结构，同时改变一个无效步骤。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Which routine supports what I value?",
+        "zh": "哪项惯例支持我珍视的事？"
+      },
+      {
+        "en": "Where has consistency become resistance to change?",
+        "zh": "在哪些地方，持续已经变成抗拒改变？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/pentacles-12/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "reliability",
+      "routine",
+      "service"
+    ]
+  },
+  {
+    "id": "pentacles-13",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 13,
+    "name": {
+      "en": "Queen of Pentacles",
+      "zh": "星币王后"
+    },
+    "imagePath": "/assets/variants/pentacles-13/standard.webp",
+    "element": "Earth",
+    "story": {
+      "en": "A crowned figure cradles a pentacle in a garden, surrounded by flowering growth and a carved throne. A small rabbit appears near the lower edge. Attention rests on something tangible and held with care. A modern reflective story imagines nurturing as practical stewardship: food, time, comfort and resources are arranged so that both giver and receiver can live well.",
+      "zh": "戴冠的人坐在花园王座上，双手托着星币，周围花木繁盛，边缘可见一只小兔。注意力落在具体且被细心持有的事物上。现代反思把滋养理解为务实照料：安排食物、时间、舒适与资源，让给予者和接受者都能够好好生活。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "The Queen holds a pentacle close while seated in a garden.",
+          "zh": "王后坐在花园里，把星币托在身前。"
+        },
+        "traditional": {
+          "en": "Waite emphasizes generosity, security and greatness of soul rather than reducing her to money alone.",
+          "zh": "韦特强调慷慨、安全与宽厚，并未把她简化为金钱。"
+        },
+        "reflection": {
+          "en": "Consider how practical care can include the person providing it.",
+          "zh": "思考实际照料怎样也把照料者本人包括进来。"
+        }
+      },
+      {
+        "image": {
+          "en": "Flowers and a small rabbit appear near the throne.",
+          "zh": "王座旁可见花朵与小兔。"
+        },
+        "traditional": {
+          "en": "These are observed details; Waite gives no separate fixed rabbit meaning in this entry.",
+          "zh": "这些属于画面观察；韦特在该条目中没有单独规定兔子的固定含义。"
+        },
+        "reflection": {
+          "en": "A supportive environment needs ongoing maintenance, not just a welcoming appearance.",
+          "zh": "支持性的环境需要持续维护，不只是看起来亲切。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Practical care",
+          "zh": "实际照料"
+        },
+        {
+          "en": "Generosity",
+          "zh": "慷慨"
+        },
+        {
+          "en": "Security",
+          "zh": "安全"
+        }
+      ],
+      "general": {
+        "en": "Well-being may improve through attentive use of ordinary resources.",
+        "zh": "细心使用日常资源，可能改善生活状态。"
+      },
+      "love": {
+        "en": "Offer tangible care while asking which forms are actually welcome.",
+        "zh": "给予具体照料，也询问对方真正欢迎哪些方式。"
+      },
+      "career": {
+        "en": "Create working conditions that support people as well as output.",
+        "zh": "创造既支持人、也支持成果的工作条件。"
+      },
+      "personalGrowth": {
+        "en": "Receiving comfort need not be earned through constant usefulness.",
+        "zh": "不必靠不断有用，才配获得舒适与关怀。"
+      },
+      "advice": {
+        "en": "Make one nurturing adjustment that you can sustain.",
+        "zh": "做一个自己能持续维持的滋养性调整。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Overfunctioning",
+          "zh": "承担过多"
+        },
+        {
+          "en": "Resource anxiety",
+          "zh": "资源焦虑"
+        },
+        {
+          "en": "Neglected comfort",
+          "zh": "忽略舒适"
+        }
+      ],
+      "general": {
+        "en": "Caring for everything may be leaving your own foundation depleted.",
+        "zh": "照顾所有事情，可能正在消耗你自己的基础。"
+      },
+      "love": {
+        "en": "Do not make yourself responsible for every practical and emotional need.",
+        "zh": "不要把所有实际与情绪需要都揽成自己的责任。"
+      },
+      "career": {
+        "en": "Uneven care work may need redistribution and explicit recognition.",
+        "zh": "不均衡的照料劳动需要重新分配，并得到明确认可。"
+      },
+      "personalGrowth": {
+        "en": "Check whether anxiety is turning useful preparation into constant vigilance.",
+        "zh": "检查焦虑是否把有用准备变成持续警戒。"
+      },
+      "advice": {
+        "en": "Protect a basic need and ask for a specific contribution from others.",
+        "zh": "保护一项基本需要，并向他人提出具体分担要求。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "How can my care include me?",
+        "zh": "我的照料怎样也包括自己？"
+      },
+      {
+        "en": "What practical support would make generosity sustainable?",
+        "zh": "哪种实际支持能让慷慨持续下去？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/pentacles-13/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "care",
+      "resources",
+      "sustainability"
+    ]
+  },
+  {
+    "id": "pentacles-14",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 14,
+    "name": {
+      "en": "King of Pentacles",
+      "zh": "星币国王"
+    },
+    "imagePath": "/assets/variants/pentacles-14/standard.webp",
+    "element": "Earth",
+    "story": {
+      "en": "A crowned figure sits on a throne decorated with bull heads, holding a pentacle and a scepter. Vines grow around rich clothing, and a substantial building appears behind. The image links authority with material conditions. A modern story asks what capable stewardship produces for others: durable systems, ethical choices and enough flexibility to keep success from becoming possession of people.",
+      "zh": "戴冠的人坐在牛头装饰的王座上，持着星币与权杖。葡萄藤围绕华丽衣饰，身后可见坚固建筑。画面把权威与物质条件联系起来。现代故事询问称职的管理为他人带来什么：持久制度、合乎伦理的选择，以及足够弹性，避免把成功变成对人的占有。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Bull heads decorate the throne; a pentacle rests in the King’s hand.",
+          "zh": "王座装饰着牛头，国王手中托着星币。"
+        },
+        "traditional": {
+          "en": "Waite specifically notes the bulls and associates the King with practical intelligence and business aptitude.",
+          "zh": "韦特特别指出牛头，并把国王联系到务实智慧与事务能力。"
+        },
+        "reflection": {
+          "en": "Judge competence by responsible outcomes, not the display of authority alone.",
+          "zh": "根据负责任的结果判断能力，不只看权威展示。"
+        }
+      },
+      {
+        "image": {
+          "en": "Vines surround the figure with a substantial building behind.",
+          "zh": "葡萄藤围绕人物，后方有坚固建筑。"
+        },
+        "traditional": {
+          "en": "These are observed signs of a cultivated setting; they do not guarantee future prosperity.",
+          "zh": "这些是经营环境的可见特征，并不保证未来富足。"
+        },
+        "reflection": {
+          "en": "Ask who maintains the conditions that make stability possible.",
+          "zh": "追问是谁维护了让稳定成为可能的条件。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Stewardship",
+          "zh": "管理照护"
+        },
+        {
+          "en": "Practical leadership",
+          "zh": "务实带领"
+        },
+        {
+          "en": "Stability",
+          "zh": "稳定"
+        }
+      ],
+      "general": {
+        "en": "Use experience and resources to create conditions others can rely on.",
+        "zh": "运用经验与资源，创造他人可以依靠的条件。"
+      },
+      "love": {
+        "en": "Show commitment through fair, dependable choices while respecting autonomy.",
+        "zh": "通过公平可靠的选择表达投入，同时尊重自主。"
+      },
+      "career": {
+        "en": "Build processes that distribute responsibility and sustain quality over time.",
+        "zh": "建立能分配责任、长期维持质量的流程。"
+      },
+      "personalGrowth": {
+        "en": "Let competence support generosity rather than a need to control.",
+        "zh": "让能力支持慷慨，而非满足控制的需要。"
+      },
+      "advice": {
+        "en": "Make one decision that improves long-term reliability for everyone involved.",
+        "zh": "做一个能提升所有参与者长期可靠性的决定。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Control through resources",
+          "zh": "以资源控制"
+        },
+        {
+          "en": "Status fixation",
+          "zh": "执着地位"
+        },
+        {
+          "en": "Poor stewardship",
+          "zh": "管理失当"
+        }
+      ],
+      "general": {
+        "en": "Resources or status may be used to protect authority at others’ expense.",
+        "zh": "资源或地位可能被用来维护权威，而让他人承担代价。"
+      },
+      "love": {
+        "en": "Practical provision does not purchase consent or excuse possessive behavior.",
+        "zh": "物质供给不能购买同意，也不能为占有行为辩护。"
+      },
+      "career": {
+        "en": "Review incentives, accountability and whose needs a successful system overlooks.",
+        "zh": "检查激励、问责，以及成功制度忽略了谁的需要。"
+      },
+      "personalGrowth": {
+        "en": "Notice when identity depends too heavily on being the provider or expert.",
+        "zh": "留意自我认同是否过度依赖供给者或专家角色。"
+      },
+      "advice": {
+        "en": "Invite independent feedback and correct one unfair use of power.",
+        "zh": "邀请独立反馈，并纠正一次不公平的权力使用。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Who benefits from the resources I control?",
+        "zh": "我掌握的资源让谁受益？"
+      },
+      {
+        "en": "What would responsible success look like beyond my own status?",
+        "zh": "除了个人地位，负责任的成功是什么样子？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite — The Pictorial Key to the Tarot, Part III (first published 1910; 1922 reprint transcription) / 韦特《塔罗图解钥匙》第三部（1910年初版；1922年重印本转录）",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against contact sheet / 用户提供牌图，已对照接触表核验",
+        "url": "/assets/variants/pentacles-14/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "stewardship",
+      "leadership",
+      "stability"
+    ]
+  }
+]

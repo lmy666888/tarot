@@ -1,0 +1,20 @@
+{
+  "requested": {
+    "width": 1920,
+    "height": 1080
+  },
+  "innerWidth": 1920,
+  "innerHeight": 1080,
+  "clientWidth": 1920,
+  "clientHeight": 1080,
+  "dpr": 1,
+  "visualViewport": {
+    "width": 1920,
+    "height": 1080,
+    "scale": 1
+  },
+  "screenshot": {
+    "pixelWidth": 1920,
+    "pixelHeight": 1080
+  }
+}

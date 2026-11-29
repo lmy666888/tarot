@@ -1,0 +1,89 @@
+{
+  "note": "Continuous actual browser capture. Cards and orientations inspected after fixed shuffle only to demonstrate both orientations; deck never modified.",
+  "steps": [
+    {
+      "name": "Home",
+      "time": "2026-11-29T04:07:36.841Z",
+      "url": "http://127.0.0.1:4317/"
+    },
+    {
+      "name": "Choose Reading and Enter Question",
+      "time": "2026-11-29T04:07:39.257Z",
+      "url": "http://127.0.0.1:4317/reading"
+    },
+    {
+      "name": "Shuffle",
+      "time": "2026-11-29T04:07:41.092Z",
+      "url": "http://127.0.0.1:4317/reading/session"
+    },
+    {
+      "name": "Select and Reveal 1",
+      "time": "2026-11-29T04:07:46.744Z",
+      "url": "http://127.0.0.1:4317/reading/session"
+    },
+    {
+      "name": "Select and Reveal 2",
+      "time": "2026-11-29T04:07:50.913Z",
+      "url": "http://127.0.0.1:4317/reading/session"
+    },
+    {
+      "name": "Select and Reveal 3",
+      "time": "2026-11-29T04:07:55.115Z",
+      "url": "http://127.0.0.1:4317/reading/session"
+    },
+    {
+      "name": "Interpretation",
+      "time": "2026-11-29T04:07:57.867Z",
+      "url": "http://127.0.0.1:4317/reading/result?id=d56819cb-7aef-45e8-872a-eed380c3ebdd"
+    },
+    {
+      "name": "Combined themes and guidance",
+      "time": "2026-11-29T04:07:58.855Z",
+      "url": "http://127.0.0.1:4317/reading/result?id=d56819cb-7aef-45e8-872a-eed380c3ebdd"
+    },
+    {
+      "name": "Save Reading",
+      "time": "2026-11-29T04:07:59.836Z",
+      "url": "http://127.0.0.1:4317/reading/result?id=d56819cb-7aef-45e8-872a-eed380c3ebdd"
+    },
+    {
+      "name": "History",
+      "time": "2026-11-29T04:08:00.898Z",
+      "url": "http://127.0.0.1:4317/history"
+    },
+    {
+      "name": "Encyclopedia",
+      "time": "2026-11-29T04:08:01.939Z",
+      "url": "http://127.0.0.1:4317/encyclopedia"
+    },
+    {
+      "name": "Card detail and favorite",
+      "time": "2026-11-29T04:08:03.749Z",
+      "url": "http://127.0.0.1:4317/encyclopedia/major-17"
+    }
+  ],
+  "sessionId": "d56819cb-7aef-45e8-872a-eed380c3ebdd",
+  "cards": [
+    {
+      "cardId": "pentacles-14",
+      "orientation": "upright",
+      "positionId": "past",
+      "drawnAt": "2026-11-29T04:07:44.131Z",
+      "deckIndex": 0
+    },
+    {
+      "cardId": "wands-09",
+      "orientation": "reversed",
+      "positionId": "present",
+      "drawnAt": "2026-11-29T04:07:48.303Z",
+      "deckIndex": 2
+    },
+    {
+      "cardId": "swords-06",
+      "orientation": "upright",
+      "positionId": "future",
+      "drawnAt": "2026-11-29T04:07:52.492Z",
+      "deckIndex": 1
+    }
+  ]
+}

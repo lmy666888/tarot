@@ -1,0 +1,16 @@
+export type Locale='en'|'zh';
+export type LocalizedText={en:string;zh:string};
+export type Suit='major'|'swords'|'wands'|'cups'|'pentacles';
+export type Orientation='upright'|'reversed';
+export type CardMeaning={keywords:LocalizedText[];general:LocalizedText;love:LocalizedText;career:LocalizedText;personalGrowth:LocalizedText;advice:LocalizedText};
+export type TarotCard={id:string;arcana:'major'|'minor';suit:Suit;rank:number;name:LocalizedText;romanNumeral?:string;imagePath:string;element:string;story:LocalizedText;symbolism:{image:LocalizedText;traditional:LocalizedText;reflection:LocalizedText}[];upright:CardMeaning;reversed:CardMeaning;reflectionQuestions:LocalizedText[];sources:{title:string;url:string;kind:string}[];themes:string[]};
+export type Category='general'|'love'|'career'|'growth';
+export type Spread={id:string;name:LocalizedText;description:LocalizedText;category:Category;positions:{id:string;name:LocalizedText;prompt:LocalizedText}[]};
+export type HiddenCard=Readonly<{cardId:string;orientation:Orientation}>;
+export type DrawnCard=Readonly<{cardId:string;orientation:Orientation;positionId:string;drawnAt:string;deckIndex:number}>;
+export type ReadingState='idle'|'selecting-spread'|'setting-intention'|'shuffling'|'selecting-cards'|'revealing'|'revealed'|'interpreting'|'completed'|'cancelled'|'error';
+export type InterpretationRequest={question:string;spreadId:string;cards:readonly DrawnCard[];locale:Locale};
+export type InterpretationResult={provider:'local-symbolic-v1';summary:string;topicNote:string;individual:{cardId:string;positionId:string;orientation:Orientation;text:string}[];sharedThemes:string[];contrasts:string;guidance:string;questions:string[]};
+export type ReadingSession={version:1;id:string;spreadId:string;question:string;locale:Locale;createdAt:string;localDate:string;deck:readonly HiddenCard[];cards:readonly DrawnCard[];selectedIndices:readonly number[];revealedCount:number;status:ReadingState;interpretations?:Record<Locale,InterpretationResult>;error?:string};
+export type Preferences={locale:Locale;animations:boolean;motion:'system'|'reduce'|'full';pauseBackground:boolean};
+export type ProductStore={version:1;preferences:Preferences;active:ReadingSession|null;daily:Record<string,ReadingSession>;history:ReadingSession[];favorites:string[]};

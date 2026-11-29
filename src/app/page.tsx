@@ -1,2 +1,2 @@
-import {redirect} from 'next/navigation';
-export default function Home(){redirect('/design-lab')}
+import Home from '../components/product/Home';
+export default function Page(){return <Home/>}

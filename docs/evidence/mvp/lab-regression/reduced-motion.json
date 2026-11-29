@@ -1,0 +1,14 @@
+{
+  "fps": null,
+  "frameTime": null,
+  "stars": 0,
+  "dust": 0,
+  "particles": 0,
+  "backend": "WebGL 1 · FBM fields",
+  "dpr": 2,
+  "renderDpr": 1.25,
+  "width": 390,
+  "height": 690,
+  "status": "Reduced motion",
+  "frames": 80
+}

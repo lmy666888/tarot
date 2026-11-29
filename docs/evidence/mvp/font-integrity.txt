@@ -1,0 +1,2 @@
+Verified all 107 locally bundled font binaries against registered SHA-256 values.
+3 official OFL families; complete license copies retained.

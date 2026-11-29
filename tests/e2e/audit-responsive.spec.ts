@@ -2,7 +2,7 @@ import {test,expect} from '@playwright/test';
 import {mkdir,writeFile} from 'node:fs/promises';
 import {metrics,viewports} from './helpers/viewport';
 for(const size of viewports) test(`exact viewport and complete audit ${size.width}x${size.height}`,async({browser})=>{
- const dir=`docs/evidence/recovery/${size.width}`;await mkdir(dir,{recursive:true});
+ const dir=`docs/evidence/mvp/audit-regression/${size.width}`;await mkdir(dir,{recursive:true});
  const context=await browser.newContext({viewport:size,deviceScaleFactor:1,isMobile:false,hasTouch:false});const page=await context.newPage();
  try{
   await page.setContent('<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0}</style><h1>Viewport infrastructure preflight</h1>');

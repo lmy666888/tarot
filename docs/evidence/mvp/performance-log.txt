@@ -1,0 +1,6 @@
+npm notice run tarot@0.0.0 measure:product
+npm notice run PLAYWRIGHT_BROWSERS_PATH=.local/browsers node scripts/measure-product.mjs
+{"headed":false,"viewport":{"width":1440,"height":900},"rafFps":28.7,"engine":{"fps":28.8,"frameTime":34.72,"stars":121,"dust":200,"particles":321,"backend":"WebGL 1 · FBM fields","dpr":1,"renderDpr":1,"width":1440,"height":900,"status":"Running","frames":259}}
+{"headed":false,"viewport":{"width":390,"height":844},"rafFps":60,"engine":{"fps":60,"frameTime":16.67,"stars":46,"dust":76,"particles":122,"backend":"WebGL 1 · FBM fields","dpr":1,"renderDpr":1,"width":390,"height":844,"status":"Running","frames":582}}
+{"headed":true,"viewport":{"width":1440,"height":900},"rafFps":120,"engine":{"fps":60,"frameTime":16.67,"stars":121,"dust":200,"particles":321,"backend":"WebGL 1 · FBM fields","dpr":1,"renderDpr":1,"width":1440,"height":900,"status":"Running","frames":576}}
+{"headed":true,"viewport":{"width":390,"height":844},"rafFps":120,"engine":{"fps":60,"frameTime":16.67,"stars":46,"dust":76,"particles":122,"backend":"WebGL 1 · FBM fields","dpr":1,"renderDpr":1,"width":390,"height":844,"status":"Running","frames":580}}

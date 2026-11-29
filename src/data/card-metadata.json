@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "major-00",
+    "name": {
+      "en": "The Fool",
+      "zh": "愚者"
+    },
+    "suit": "major",
+    "rank": 0,
+    "width": 736,
+    "height": 1224,
+    "originalFilename": "0.JPG",
+    "optimizedPath": "/assets/tarot/major/major-00.webp"
+  },
+  {
+    "id": "major-01",
+    "name": {
+      "en": "The Magician",
+      "zh": "魔术师"
+    },
+    "suit": "major",
+    "rank": 1,
+    "width": 1108,
+    "height": 1920,
+    "originalFilename": "1.JPG",
+    "optimizedPath": "/assets/tarot/major/major-01.webp"
+  },
+  {
+    "id": "major-02",
+    "name": {
+      "en": "The High Priestess",
+      "zh": "女祭司"
+    },
+    "suit": "major",
+    "rank": 2,
+    "width": 735,
+    "height": 1250,
+    "originalFilename": "2.JPG",
+    "optimizedPath": "/assets/tarot/major/major-02.webp"
+  },
+  {
+    "id": "major-03",
+    "name": {
+      "en": "The Empress",
+      "zh": "皇后"
+    },
+    "suit": "major",
+    "rank": 3,
+    "width": 695,
+    "height": 1202,
+    "originalFilename": "3.JPG",
+    "optimizedPath": "/assets/tarot/major/major-03.webp"
+  },
+  {
+    "id": "major-04",
+    "name": {
+      "en": "The Emperor",
+      "zh": "皇帝"
+    },
+    "suit": "major",
+    "rank": 4,
+    "width": 1110,
+    "height": 1869,
+    "originalFilename": "4.JPG",
+    "optimizedPath": "/assets/tarot/major/major-04.webp"
+  },
+  {
+    "id": "major-05",
+    "name": {
+      "en": "The Hierophant",
+      "zh": "教皇"
+    },
+    "suit": "major",
+    "rank": 5,
+    "width": 1200,
+    "height": 2053,
+    "originalFilename": "5.JPG",
+    "optimizedPath": "/assets/tarot/major/major-05.webp"
+  },
+  {
+    "id": "major-06",
+    "name": {
+      "en": "The Lovers",
+      "zh": "恋人"
+    },
+    "suit": "major",
+    "rank": 6,
+    "width": 1080,
+    "height": 1777,
+    "originalFilename": "6.JPG",
+    "optimizedPath": "/assets/tarot/major/major-06.webp"
+  },
+  {
+    "id": "major-07",
+    "name": {
+      "en": "The Chariot",
+      "zh": "战车"
+    },
+    "suit": "major",
+    "rank": 7,
+    "width": 1080,
+    "height": 1812,
+    "originalFilename": "7.JPG",
+    "optimizedPath": "/assets/tarot/major/major-07.webp"
+  },
+  {
+    "id": "major-08",
+    "name": {
+      "en": "Strength",
+      "zh": "力量"
+    },
+    "suit": "major",
+    "rank": 8,
+    "width": 1199,
+    "height": 2098,
+    "originalFilename": "8.JPG",
+    "optimizedPath": "/assets/tarot/major/major-08.webp"
+  },
+  {
+    "id": "major-09",
+    "name": {
+      "en": "The Hermit",
+      "zh": "隐士"
+    },
+    "suit": "major",
+    "rank": 9,
+    "width": 1200,
+    "height": 2133,
+    "originalFilename": "9.JPG",
+    "optimizedPath": "/assets/tarot/major/major-09.webp"
+  },
+  {
+    "id": "major-10",
+    "name": {
+      "en": "Wheel of Fortune",
+      "zh": "命运之轮"
+    },
+    "suit": "major",
+    "rank": 10,
+    "width": 1200,
+    "height": 2077,
+    "originalFilename": "10.JPG",
+    "optimizedPath": "/assets/tarot/major/major-10.webp"
+  },
+  {
+    "id": "major-11",
+    "name": {
+      "en": "Justice",
+      "zh": "正义"
+    },
+    "suit": "major",
+    "rank": 11,
+    "width": 960,
+    "height": 1654,
+    "originalFilename": "11.JPG",
+    "optimizedPath": "/assets/tarot/major/major-11.webp"
+  },
+  {
+    "id": "major-12",
+    "name": {
+      "en": "The Hanged Man",
+      "zh": "倒吊人"
+    },
+    "suit": "major",
+    "rank": 12,
+    "width": 368,
+    "height": 640,
+    "originalFilename": "12.JPG",
+    "optimizedPath": "/assets/tarot/major/major-12.webp"
+  },
+  {
+    "id": "major-13",
+    "name": {
+      "en": "Death",
+      "zh": "死神"
+    },
+    "suit": "major",
+    "rank": 13,
+    "width": 284,
+    "height": 499,
+    "originalFilename": "13.JPG",
+    "optimizedPath": "/assets/tarot/major/major-13.webp"
+  },
+  {
+    "id": "major-14",
+    "name": {
+      "en": "Temperance",
+      "zh": "节制"
+    },
+    "suit": "major",
+    "rank": 14,
+    "width": 640,
+    "height": 1081,
+    "originalFilename": "14.JPG",
+    "optimizedPath": "/assets/tarot/major/major-14.webp"
+  },
+  {
+    "id": "major-15",
+    "name": {
+      "en": "The Devil",
+      "zh": "恶魔"
+    },
+    "suit": "major",
+    "rank": 15,
+    "width": 546,
+    "height": 916,
+    "originalFilename": "15.JPG",
+    "optimizedPath": "/assets/tarot/major/major-15.webp"
+  },
+  {
+    "id": "major-16",
+    "name": {
+      "en": "The Tower",
+      "zh": "高塔"
+    },
+    "suit": "major",
+    "rank": 16,
+    "width": 236,
+    "height": 399,
+    "originalFilename": "16.JPG",
+    "optimizedPath": "/assets/tarot/major/major-16.webp"
+  },
+  {
+    "id": "major-17",
+    "name": {
+      "en": "The Star",
+      "zh": "星星"
+    },
+    "suit": "major",
+    "rank": 17,
+    "width": 622,
+    "height": 1074,
+    "originalFilename": "17.JPG",
+    "optimizedPath": "/assets/tarot/major/major-17.webp"
+  },
+  {
+    "id": "major-18",
+    "name": {
+      "en": "The Moon",
+      "zh": "月亮"
+    },
+    "suit": "major",
+    "rank": 18,
+    "width": 1086,
+    "height": 1810,
+    "originalFilename": "18.JPG",
+    "optimizedPath": "/assets/tarot/major/major-18.webp"
+  },
+  {
+    "id": "major-19",
+    "name": {
+      "en": "The Sun",
+      "zh": "太阳"
+    },
+    "suit": "major",
+    "rank": 19,
+    "width": 1080,
+    "height": 1750,
+    "originalFilename": "19.JPG",
+    "optimizedPath": "/assets/tarot/major/major-19.webp"
+  },
+  {
+    "id": "major-20",
+    "name": {
+      "en": "Judgement",
+      "zh": "审判"
+    },
+    "suit": "major",
+    "rank": 20,
+    "width": 235,
+    "height": 402,
+    "originalFilename": "20.JPG",
+    "optimizedPath": "/assets/tarot/major/major-20.webp"
+  },
+  {
+    "id": "major-21",
+    "name": {
+      "en": "The World",
+      "zh": "世界"
+    },
+    "suit": "major",
+    "rank": 21,
+    "width": 736,
+    "height": 1223,
+    "originalFilename": "21.JPG",
+    "optimizedPath": "/assets/tarot/major/major-21.webp"
+  },
+  {
+    "id": "swords-01",
+    "name": {
+      "en": "Ace of Swords",
+      "zh": "宝剑一"
+    },
+    "suit": "swords",
+    "rank": 1,
+    "width": 300,
+    "height": 526,
+    "originalFilename": "B1.WEBP",
+    "optimizedPath": "/assets/tarot/swords/swords-01.webp"
+  },
+  {
+    "id": "swords-02",
+    "name": {
+      "en": "Two of Swords",
+      "zh": "宝剑二"
+    },
+    "suit": "swords",
+    "rank": 2,
+    "width": 300,
+    "height": 521,
+    "originalFilename": "B2.WEBP",
+    "optimizedPath": "/assets/tarot/swords/swords-02.webp"
+  },
+  {
+    "id": "swords-03",
+    "name": {
+      "en": "Three of Swords",
+      "zh": "宝剑三"
+    },
+    "suit": "swords",
+    "rank": 3,
+    "width": 300,
+    "height": 533,
+    "originalFilename": "B3.WEBP",
+    "optimizedPath": "/assets/tarot/swords/swords-03.webp"
+  },
+  {
+    "id": "swords-04",
+    "name": {
+      "en": "Four of Swords",
+      "zh": "宝剑四"
+    },
+    "suit": "swords",
+    "rank": 4,
+    "width": 300,
+    "height": 534,
+    "originalFilename": "B4.WEBP",
+    "optimizedPath": "/assets/tarot/swords/swords-04.webp"
+  },
+  {
+    "id": "swords-05",
+    "name": {
+      "en": "Five of Swords",
+      "zh": "宝剑五"
+    },
+    "suit": "swords",
+    "rank": 5,
+    "width": 300,
+    "height": 527,
+    "originalFilename": "B5.JPG",
+    "optimizedPath": "/assets/tarot/swords/swords-05.webp"
+  },
+  {
+    "id": "swords-06",
+    "name": {
+      "en": "Six of Swords",
+      "zh": "宝剑六"
+    },
+    "suit": "swords",
+    "rank": 6,
+    "width": 300,
+    "height": 518,
+    "originalFilename": "B6.WEBP",
+    "optimizedPath": "/assets/tarot/swords/swords-06.webp"
+  },
+  {
+    "id": "swords-07",
+    "name": {
+      "en": "Seven of Swords",
+      "zh": "宝剑七"
+    },
+    "suit": "swords",
+    "rank": 7,
+    "width": 300,
+    "height": 521,
+    "originalFilename": "B7.WEBP",
+    "optimizedPath": "/assets/tarot/swords/swords-07.webp"
+  },
+  {
+    "id": "swords-08",
+    "name": {
+      "en": "Eight of Swords",
+      "zh": "宝剑八"
+    },
+    "suit": "swords",
+    "rank": 8,
+    "width": 300,
+    "height": 518,
+    "originalFilename": "B8.JPG",
+    "optimizedPath": "/assets/tarot/swords/swords-08.webp"
+  },
+  {
+    "id": "swords-09",
+    "name": {
+      "en": "Nine of Swords",
+      "zh": "宝剑九"
+    },
+    "suit": "swords",
+    "rank": 9,
+    "width": 300,
+    "height": 522,
+    "originalFilename": "B9.WEBP",
+    "optimizedPath": "/assets/tarot/swords/swords-09.webp"
+  },
+  {
+    "id": "swords-10",
+    "name": {
+      "en": "Ten of Swords",
+      "zh": "宝剑十"
+    },
+    "suit": "swords",
+    "rank": 10,
+    "width": 300,
+    "height": 518,
+    "originalFilename": "B10.WEBP",
+    "optimizedPath": "/assets/tarot/swords/swords-10.webp"
+  },
+  {
+    "id": "swords-11",
+    "name": {
+      "en": "Page of Swords",
+      "zh": "宝剑侍从"
+    },
+    "suit": "swords",
+    "rank": 11,
+    "width": 300,
+    "height": 525,
+    "originalFilename": "B11.WEBP",
+    "optimizedPath": "/assets/tarot/swords/swords-11.webp"
+  },
+  {
+    "id": "swords-12",
+    "name": {
+      "en": "Knight of Swords",
+      "zh": "宝剑骑士"
+    },
+    "suit": "swords",
+    "rank": 12,
+    "width": 300,
+    "height": 524,
+    "originalFilename": "B12.WEBP",
+    "optimizedPath": "/assets/tarot/swords/swords-12.webp"
+  },
+  {
+    "id": "swords-13",
+    "name": {
+      "en": "Queen of Swords",
+      "zh": "宝剑王后"
+    },
+    "suit": "swords",
+    "rank": 13,
+    "width": 300,
+    "height": 535,
+    "originalFilename": "B13.WEBP",
+    "optimizedPath": "/assets/tarot/swords/swords-13.webp"
+  },
+  {
+    "id": "swords-14",
+    "name": {
+      "en": "King of Swords",
+      "zh": "宝剑国王"
+    },
+    "suit": "swords",
+    "rank": 14,
+    "width": 300,
+    "height": 526,
+    "originalFilename": "B14.JPG",
+    "optimizedPath": "/assets/tarot/swords/swords-14.webp"
+  },
+  {
+    "id": "wands-01",
+    "name": {
+      "en": "Ace of Wands",
+      "zh": "权杖一"
+    },
+    "suit": "wands",
+    "rank": 1,
+    "width": 300,
+    "height": 523,
+    "originalFilename": "Q1.WEBP",
+    "optimizedPath": "/assets/tarot/wands/wands-01.webp"
+  },
+  {
+    "id": "wands-02",
+    "name": {
+      "en": "Two of Wands",
+      "zh": "权杖二"
+    },
+    "suit": "wands",
+    "rank": 2,
+    "width": 300,
+    "height": 521,
+    "originalFilename": "Q2.WEBP",
+    "optimizedPath": "/assets/tarot/wands/wands-02.webp"
+  },
+  {
+    "id": "wands-03",
+    "name": {
+      "en": "Three of Wands",
+      "zh": "权杖三"
+    },
+    "suit": "wands",
+    "rank": 3,
+    "width": 300,
+    "height": 530,
+    "originalFilename": "Q3.JPG",
+    "optimizedPath": "/assets/tarot/wands/wands-03.webp"
+  },
+  {
+    "id": "wands-04",
+    "name": {
+      "en": "Four of Wands",
+      "zh": "权杖四"
+    },
+    "suit": "wands",
+    "rank": 4,
+    "width": 300,
+    "height": 527,
+    "originalFilename": "Q4.WEBP",
+    "optimizedPath": "/assets/tarot/wands/wands-04.webp"
+  },
+  {
+    "id": "wands-05",
+    "name": {
+      "en": "Five of Wands",
+      "zh": "权杖五"
+    },
+    "suit": "wands",
+    "rank": 5,
+    "width": 300,
+    "height": 526,
+    "originalFilename": "Q5.WEBP",
+    "optimizedPath": "/assets/tarot/wands/wands-05.webp"
+  },
+  {
+    "id": "wands-06",
+    "name": {
+      "en": "Six of Wands",
+      "zh": "权杖六"
+    },
+    "suit": "wands",
+    "rank": 6,
+    "width": 300,
+    "height": 520,
+    "originalFilename": "Q6.JPG",
+    "optimizedPath": "/assets/tarot/wands/wands-06.webp"
+  },
+  {
+    "id": "wands-07",
+    "name": {
+      "en": "Seven of Wands",
+      "zh": "权杖七"
+    },
+    "suit": "wands",
+    "rank": 7,
+    "width": 300,
+    "height": 529,
+    "originalFilename": "Q7.WEBP",
+    "optimizedPath": "/assets/tarot/wands/wands-07.webp"
+  },
+  {
+    "id": "wands-08",
+    "name": {
+      "en": "Eight of Wands",
+      "zh": "权杖八"
+    },
+    "suit": "wands",
+    "rank": 8,
+    "width": 300,
+    "height": 530,
+    "originalFilename": "Q8.WEBP",
+    "optimizedPath": "/assets/tarot/wands/wands-08.webp"
+  },
+  {
+    "id": "wands-09",
+    "name": {
+      "en": "Nine of Wands",
+      "zh": "权杖九"
+    },
+    "suit": "wands",
+    "rank": 9,
+    "width": 300,
+    "height": 522,
+    "originalFilename": "Q9.WEBP",
+    "optimizedPath": "/assets/tarot/wands/wands-09.webp"
+  },
+  {
+    "id": "wands-10",
+    "name": {
+      "en": "Ten of Wands",
+      "zh": "权杖十"
+    },
+    "suit": "wands",
+    "rank": 10,
+    "width": 300,
+    "height": 517,
+    "originalFilename": "Q10.WEBP",
+    "optimizedPath": "/assets/tarot/wands/wands-10.webp"
+  },
+  {
+    "id": "wands-11",
+    "name": {
+      "en": "Page of Wands",
+      "zh": "权杖侍从"
+    },
+    "suit": "wands",
+    "rank": 11,
+    "width": 300,
+    "height": 527,
+    "originalFilename": "Q11.WEBP",
+    "optimizedPath": "/assets/tarot/wands/wands-11.webp"
+  },
+  {
+    "id": "wands-12",
+    "name": {
+      "en": "Knight of Wands",
+      "zh": "权杖骑士"
+    },
+    "suit": "wands",
+    "rank": 12,
+    "width": 300,
+    "height": 527,
+    "originalFilename": "Q12.JPG",
+    "optimizedPath": "/assets/tarot/wands/wands-12.webp"
+  },
+  {
+    "id": "wands-13",
+    "name": {
+      "en": "Queen of Wands",
+      "zh": "权杖王后"
+    },
+    "suit": "wands",
+    "rank": 13,
+    "width": 300,
+    "height": 523,
+    "originalFilename": "Q13.JPG",
+    "optimizedPath": "/assets/tarot/wands/wands-13.webp"
+  },
+  {
+    "id": "wands-14",
+    "name": {
+      "en": "King of Wands",
+      "zh": "权杖国王"
+    },
+    "suit": "wands",
+    "rank": 14,
+    "width": 300,
+    "height": 534,
+    "originalFilename": "Q14.JPG",
+    "optimizedPath": "/assets/tarot/wands/wands-14.webp"
+  },
+  {
+    "id": "cups-01",
+    "name": {
+      "en": "Ace of Cups",
+      "zh": "圣杯一"
+    },
+    "suit": "cups",
+    "rank": 1,
+    "width": 300,
+    "height": 537,
+    "originalFilename": "S1.JPG",
+    "optimizedPath": "/assets/tarot/cups/cups-01.webp"
+  },
+  {
+    "id": "cups-02",
+    "name": {
+      "en": "Two of Cups",
+      "zh": "圣杯二"
+    },
+    "suit": "cups",
+    "rank": 2,
+    "width": 300,
+    "height": 531,
+    "originalFilename": "S2.WEBP",
+    "optimizedPath": "/assets/tarot/cups/cups-02.webp"
+  },
+  {
+    "id": "cups-03",
+    "name": {
+      "en": "Three of Cups",
+      "zh": "圣杯三"
+    },
+    "suit": "cups",
+    "rank": 3,
+    "width": 300,
+    "height": 530,
+    "originalFilename": "S3.JPG",
+    "optimizedPath": "/assets/tarot/cups/cups-03.webp"
+  },
+  {
+    "id": "cups-04",
+    "name": {
+      "en": "Four of Cups",
+      "zh": "圣杯四"
+    },
+    "suit": "cups",
+    "rank": 4,
+    "width": 300,
+    "height": 526,
+    "originalFilename": "S4.WEBP",
+    "optimizedPath": "/assets/tarot/cups/cups-04.webp"
+  },
+  {
+    "id": "cups-05",
+    "name": {
+      "en": "Five of Cups",
+      "zh": "圣杯五"
+    },
+    "suit": "cups",
+    "rank": 5,
+    "width": 300,
+    "height": 537,
+    "originalFilename": "S5.WEBP",
+    "optimizedPath": "/assets/tarot/cups/cups-05.webp"
+  },
+  {
+    "id": "cups-06",
+    "name": {
+      "en": "Six of Cups",
+      "zh": "圣杯六"
+    },
+    "suit": "cups",
+    "rank": 6,
+    "width": 300,
+    "height": 532,
+    "originalFilename": "S6.JPG",
+    "optimizedPath": "/assets/tarot/cups/cups-06.webp"
+  },
+  {
+    "id": "cups-07",
+    "name": {
+      "en": "Seven of Cups",
+      "zh": "圣杯七"
+    },
+    "suit": "cups",
+    "rank": 7,
+    "width": 300,
+    "height": 524,
+    "originalFilename": "S7.JPG",
+    "optimizedPath": "/assets/tarot/cups/cups-07.webp"
+  },
+  {
+    "id": "cups-08",
+    "name": {
+      "en": "Eight of Cups",
+      "zh": "圣杯八"
+    },
+    "suit": "cups",
+    "rank": 8,
+    "width": 300,
+    "height": 526,
+    "originalFilename": "S8.WEBP",
+    "optimizedPath": "/assets/tarot/cups/cups-08.webp"
+  },
+  {
+    "id": "cups-09",
+    "name": {
+      "en": "Nine of Cups",
+      "zh": "圣杯九"
+    },
+    "suit": "cups",
+    "rank": 9,
+    "width": 300,
+    "height": 529,
+    "originalFilename": "S9.JPG",
+    "optimizedPath": "/assets/tarot/cups/cups-09.webp"
+  },
+  {
+    "id": "cups-10",
+    "name": {
+      "en": "Ten of Cups",
+      "zh": "圣杯十"
+    },
+    "suit": "cups",
+    "rank": 10,
+    "width": 300,
+    "height": 527,
+    "originalFilename": "S10.JPG",
+    "optimizedPath": "/assets/tarot/cups/cups-10.webp"
+  },
+  {
+    "id": "cups-11",
+    "name": {
+      "en": "Page of Cups",
+      "zh": "圣杯侍从"
+    },
+    "suit": "cups",
+    "rank": 11,
+    "width": 300,
+    "height": 535,
+    "originalFilename": "S11.JPG",
+    "optimizedPath": "/assets/tarot/cups/cups-11.webp"
+  },
+  {
+    "id": "cups-12",
+    "name": {
+      "en": "Knight of Cups",
+      "zh": "圣杯骑士"
+    },
+    "suit": "cups",
+    "rank": 12,
+    "width": 300,
+    "height": 517,
+    "originalFilename": "S12.JPG",
+    "optimizedPath": "/assets/tarot/cups/cups-12.webp"
+  },
+  {
+    "id": "cups-13",
+    "name": {
+      "en": "Queen of Cups",
+      "zh": "圣杯王后"
+    },
+    "suit": "cups",
+    "rank": 13,
+    "width": 300,
+    "height": 519,
+    "originalFilename": "S13.JPG",
+    "optimizedPath": "/assets/tarot/cups/cups-13.webp"
+  },
+  {
+    "id": "cups-14",
+    "name": {
+      "en": "King of Cups",
+      "zh": "圣杯国王"
+    },
+    "suit": "cups",
+    "rank": 14,
+    "width": 300,
+    "height": 530,
+    "originalFilename": "S14.JPG",
+    "optimizedPath": "/assets/tarot/cups/cups-14.webp"
+  },
+  {
+    "id": "pentacles-01",
+    "name": {
+      "en": "Ace of Pentacles",
+      "zh": "星币一"
+    },
+    "suit": "pentacles",
+    "rank": 1,
+    "width": 1086,
+    "height": 1810,
+    "originalFilename": "X1.JPG",
+    "optimizedPath": "/assets/tarot/pentacles/pentacles-01.webp"
+  },
+  {
+    "id": "pentacles-02",
+    "name": {
+      "en": "Two of Pentacles",
+      "zh": "星币二"
+    },
+    "suit": "pentacles",
+    "rank": 2,
+    "width": 1080,
+    "height": 1798,
+    "originalFilename": "X2.JPG",
+    "optimizedPath": "/assets/tarot/pentacles/pentacles-02.webp"
+  },
+  {
+    "id": "pentacles-03",
+    "name": {
+      "en": "Three of Pentacles",
+      "zh": "星币三"
+    },
+    "suit": "pentacles",
+    "rank": 3,
+    "width": 300,
+    "height": 523,
+    "originalFilename": "X3.JPG",
+    "optimizedPath": "/assets/tarot/pentacles/pentacles-03.webp"
+  },
+  {
+    "id": "pentacles-04",
+    "name": {
+      "en": "Four of Pentacles",
+      "zh": "星币四"
+    },
+    "suit": "pentacles",
+    "rank": 4,
+    "width": 300,
+    "height": 530,
+    "originalFilename": "X4.WEBP",
+    "optimizedPath": "/assets/tarot/pentacles/pentacles-04.webp"
+  },
+  {
+    "id": "pentacles-05",
+    "name": {
+      "en": "Five of Pentacles",
+      "zh": "星币五"
+    },
+    "suit": "pentacles",
+    "rank": 5,
+    "width": 300,
+    "height": 524,
+    "originalFilename": "X5.JPG",
+    "optimizedPath": "/assets/tarot/pentacles/pentacles-05.webp"
+  },
+  {
+    "id": "pentacles-06",
+    "name": {
+      "en": "Six of Pentacles",
+      "zh": "星币六"
+    },
+    "suit": "pentacles",
+    "rank": 6,
+    "width": 300,
+    "height": 521,
+    "originalFilename": "X6.JPG",
+    "optimizedPath": "/assets/tarot/pentacles/pentacles-06.webp"
+  },
+  {
+    "id": "pentacles-07",
+    "name": {
+      "en": "Seven of Pentacles",
+      "zh": "星币七"
+    },
+    "suit": "pentacles",
+    "rank": 7,
+    "width": 300,
+    "height": 528,
+    "originalFilename": "X7.WEBP",
+    "optimizedPath": "/assets/tarot/pentacles/pentacles-07.webp"
+  },
+  {
+    "id": "pentacles-08",
+    "name": {
+      "en": "Eight of Pentacles",
+      "zh": "星币八"
+    },
+    "suit": "pentacles",
+    "rank": 8,
+    "width": 300,
+    "height": 524,
+    "originalFilename": "X8.WEBP",
+    "optimizedPath": "/assets/tarot/pentacles/pentacles-08.webp"
+  },
+  {
+    "id": "pentacles-09",
+    "name": {
+      "en": "Nine of Pentacles",
+      "zh": "星币九"
+    },
+    "suit": "pentacles",
+    "rank": 9,
+    "width": 300,
+    "height": 523,
+    "originalFilename": "X9.JPG",
+    "optimizedPath": "/assets/tarot/pentacles/pentacles-09.webp"
+  },
+  {
+    "id": "pentacles-10",
+    "name": {
+      "en": "Ten of Pentacles",
+      "zh": "星币十"
+    },
+    "suit": "pentacles",
+    "rank": 10,
+    "width": 300,
+    "height": 516,
+    "originalFilename": "V10.JPG",
+    "optimizedPath": "/assets/tarot/pentacles/pentacles-10.webp"
+  },
+  {
+    "id": "pentacles-11",
+    "name": {
+      "en": "Page of Pentacles",
+      "zh": "星币侍从"
+    },
+    "suit": "pentacles",
+    "rank": 11,
+    "width": 300,
+    "height": 526,
+    "originalFilename": "X11.WEBP",
+    "optimizedPath": "/assets/tarot/pentacles/pentacles-11.webp"
+  },
+  {
+    "id": "pentacles-12",
+    "name": {
+      "en": "Knight of Pentacles",
+      "zh": "星币骑士"
+    },
+    "suit": "pentacles",
+    "rank": 12,
+    "width": 300,
+    "height": 527,
+    "originalFilename": "X12.WEBP",
+    "optimizedPath": "/assets/tarot/pentacles/pentacles-12.webp"
+  },
+  {
+    "id": "pentacles-13",
+    "name": {
+      "en": "Queen of Pentacles",
+      "zh": "星币王后"
+    },
+    "suit": "pentacles",
+    "rank": 13,
+    "width": 300,
+    "height": 527,
+    "originalFilename": "X13.JPG",
+    "optimizedPath": "/assets/tarot/pentacles/pentacles-13.webp"
+  },
+  {
+    "id": "pentacles-14",
+    "name": {
+      "en": "King of Pentacles",
+      "zh": "星币国王"
+    },
+    "suit": "pentacles",
+    "rank": 14,
+    "width": 300,
+    "height": 522,
+    "originalFilename": "X14.JPG",
+    "optimizedPath": "/assets/tarot/pentacles/pentacles-14.webp"
+  }
+]

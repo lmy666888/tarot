@@ -2,7 +2,7 @@
   "name": "tarot",
   "version": "0.0.0",
   "private": true,
-  "description": "Local M1.1 configurable atmosphere design laboratory",
+  "description": "Local bilingual Tarot MVP with 78 original cards and symbolic interpretation",
   "engines": {
     "node": ">=24 <25"
   },
@@ -21,7 +21,8 @@
     "typecheck": "tsc --noEmit",
     "test:config": "node --test tests/unit/*.test.ts",
     "lint": "eslint src tests playwright.config.ts next.config.ts",
-    "measure:lab": "PLAYWRIGHT_BROWSERS_PATH=.local/browsers node scripts/measure-and-record.mjs"
+    "measure:lab": "PLAYWRIGHT_BROWSERS_PATH=.local/browsers node scripts/measure-and-record.mjs",
+    "measure:product": "PLAYWRIGHT_BROWSERS_PATH=.local/browsers node scripts/measure-product.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

@@ -1,0 +1,23 @@
+{
+  "method": "Chromium touch/isMobile/DPR2 emulation, not physical phone",
+  "viewport": {
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "dpr": 2,
+    "touchPoints": 1
+  },
+  "diagnostics": {
+    "fps": 57.3,
+    "frameTime": 17.44,
+    "stars": 42,
+    "dust": 19,
+    "particles": 61,
+    "backend": "WebGL 1 · FBM fields",
+    "dpr": 2,
+    "renderDpr": 1.25,
+    "width": 390,
+    "height": 690,
+    "status": "Running",
+    "frames": 43
+  }
+}

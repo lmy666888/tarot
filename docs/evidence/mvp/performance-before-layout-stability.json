@@ -1,0 +1,2488 @@
+{
+  "recordedAt": "2026-11-29T04:01:39.611Z",
+  "environment": "Local macOS Chromium; viewport emulation is not physical-phone measurement",
+  "mode": "production",
+  "samples": [
+    {
+      "headed": false,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "rafFps": 28.5,
+      "medianFrameMs": 33.3,
+      "p95FrameMs": 50,
+      "engine": {
+        "fps": 28.2,
+        "frameTime": 35.5,
+        "stars": 121,
+        "dust": 200,
+        "particles": 321,
+        "backend": "WebGL 1 · FBM fields",
+        "dpr": 1,
+        "renderDpr": 1,
+        "width": 1440,
+        "height": 900,
+        "status": "Running",
+        "frames": 258
+      },
+      "vitals": {
+        "lcp": 232,
+        "cls": 0.14633844823013117,
+        "longTasks": 0,
+        "longTaskMs": 0
+      },
+      "resources": [
+        {
+          "name": "/assets/variants/card-back/standard.webp",
+          "transferSize": 226300,
+          "encodedBodySize": 226000
+        },
+        {
+          "name": "/_next/static/chunks/310vm2bl3xxpt.js",
+          "transferSize": 2270,
+          "encodedBodySize": 1970
+        },
+        {
+          "name": "/_next/static/chunks/096e3brd-lw8u.css",
+          "transferSize": 15117,
+          "encodedBodySize": 14817
+        },
+        {
+          "name": "/_next/static/chunks/2urr6-fm2smyv.js",
+          "transferSize": 8988,
+          "encodedBodySize": 8688
+        },
+        {
+          "name": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "transferSize": 4205,
+          "encodedBodySize": 3905
+        },
+        {
+          "name": "/_next/static/chunks/2-k1bp-mzg57u.js",
+          "transferSize": 45820,
+          "encodedBodySize": 45520
+        },
+        {
+          "name": "/_next/static/chunks/39_j1bdzreq0m.js",
+          "transferSize": 72052,
+          "encodedBodySize": 71752
+        },
+        {
+          "name": "/_next/static/chunks/2zv8fiv50jlou.js",
+          "transferSize": 3901,
+          "encodedBodySize": 3601
+        },
+        {
+          "name": "/_next/static/chunks/1tn5tcibmmy5n.js",
+          "transferSize": 1776,
+          "encodedBodySize": 1476
+        },
+        {
+          "name": "/_next/static/chunks/2uxow_k3t-j70.js",
+          "transferSize": 17769,
+          "encodedBodySize": 17469
+        },
+        {
+          "name": "/_next/static/chunks/04sr0rixq3u8h.js",
+          "transferSize": 2081,
+          "encodedBodySize": 1781
+        },
+        {
+          "name": "/_next/static/chunks/3dj8hk79ofqh9.js",
+          "transferSize": 2018,
+          "encodedBodySize": 1718
+        },
+        {
+          "name": "/_next/static/chunks/0zjf5hl2t0g3x.js",
+          "transferSize": 6760,
+          "encodedBodySize": 6460
+        },
+        {
+          "name": "/fonts/fonts.css",
+          "transferSize": 65182,
+          "encodedBodySize": 64882
+        },
+        {
+          "name": "/assets/backgrounds/background.webp",
+          "transferSize": 538268,
+          "encodedBodySize": 537968
+        },
+        {
+          "name": "/fonts/cormorantgaramond-3ed39130134b.woff2",
+          "transferSize": 38076,
+          "encodedBodySize": 37776
+        },
+        {
+          "name": "/fonts/unifrakturmaguntia-60bb223e3768.woff2",
+          "transferSize": 22672,
+          "encodedBodySize": 22372
+        },
+        {
+          "name": "/fonts/notoserifsc-9360d59353c2.woff2",
+          "transferSize": 105352,
+          "encodedBodySize": 105052
+        },
+        {
+          "name": "/fonts/notoserifsc-2ef993089b51.woff2",
+          "transferSize": 58464,
+          "encodedBodySize": 58164
+        },
+        {
+          "name": "/fonts/notoserifsc-382034ea4af8.woff2",
+          "transferSize": 7680,
+          "encodedBodySize": 7380
+        },
+        {
+          "name": "/",
+          "transferSize": 474,
+          "encodedBodySize": 174
+        },
+        {
+          "name": "/reading",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 496,
+          "encodedBodySize": 196
+        },
+        {
+          "name": "/history",
+          "transferSize": 492,
+          "encodedBodySize": 192
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 494,
+          "encodedBodySize": 194
+        },
+        {
+          "name": "/settings",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/",
+          "transferSize": 1443,
+          "encodedBodySize": 1143
+        },
+        {
+          "name": "/reading",
+          "transferSize": 1490,
+          "encodedBodySize": 1190
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 1519,
+          "encodedBodySize": 1219
+        },
+        {
+          "name": "/history",
+          "transferSize": 1492,
+          "encodedBodySize": 1192
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 1525,
+          "encodedBodySize": 1225
+        },
+        {
+          "name": "/_next/static/chunks/0_n2u6flim0lr.js",
+          "transferSize": 3690,
+          "encodedBodySize": 3390
+        },
+        {
+          "name": "/settings",
+          "transferSize": 1494,
+          "encodedBodySize": 1194
+        },
+        {
+          "name": "/_next/static/chunks/2vsuag62frbg6.js",
+          "transferSize": 5882,
+          "encodedBodySize": 5582
+        },
+        {
+          "name": "/_next/static/chunks/12g776imwjw5l.js",
+          "transferSize": 126631,
+          "encodedBodySize": 126331
+        },
+        {
+          "name": "/_next/static/chunks/3jmbxm_3y7_xj.js",
+          "transferSize": 5655,
+          "encodedBodySize": 5355
+        },
+        {
+          "name": "/_next/static/chunks/1xqx338h87coo.js",
+          "transferSize": 3521,
+          "encodedBodySize": 3221
+        },
+        {
+          "name": "/fonts/notoserifsc-f7f265e1de5b.woff2",
+          "transferSize": 78096,
+          "encodedBodySize": 77796
+        },
+        {
+          "name": "/assets/variants/major-02/thumbnail.webp",
+          "transferSize": 19650,
+          "encodedBodySize": 19350
+        },
+        {
+          "name": "/assets/variants/major-17/thumbnail.webp",
+          "transferSize": 19298,
+          "encodedBodySize": 18998
+        },
+        {
+          "name": "/assets/variants/major-09/thumbnail.webp",
+          "transferSize": 20322,
+          "encodedBodySize": 20022
+        }
+      ],
+      "originalFaceRequests": 3,
+      "heap": {
+        "used": 20500000,
+        "total": 23100000
+      }
+    },
+    {
+      "headed": false,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "rafFps": 60,
+      "medianFrameMs": 16.7,
+      "p95FrameMs": 16.8,
+      "engine": {
+        "fps": 60,
+        "frameTime": 16.67,
+        "stars": 46,
+        "dust": 76,
+        "particles": 122,
+        "backend": "WebGL 1 · FBM fields",
+        "dpr": 1,
+        "renderDpr": 1,
+        "width": 390,
+        "height": 844,
+        "status": "Running",
+        "frames": 582
+      },
+      "vitals": {
+        "lcp": 132,
+        "cls": 0,
+        "longTasks": 0,
+        "longTaskMs": 0
+      },
+      "resources": [
+        {
+          "name": "/assets/variants/card-back/standard.webp",
+          "transferSize": 226300,
+          "encodedBodySize": 226000
+        },
+        {
+          "name": "/_next/static/chunks/096e3brd-lw8u.css",
+          "transferSize": 15117,
+          "encodedBodySize": 14817
+        },
+        {
+          "name": "/_next/static/chunks/310vm2bl3xxpt.js",
+          "transferSize": 2270,
+          "encodedBodySize": 1970
+        },
+        {
+          "name": "/_next/static/chunks/2urr6-fm2smyv.js",
+          "transferSize": 8988,
+          "encodedBodySize": 8688
+        },
+        {
+          "name": "/_next/static/chunks/2zv8fiv50jlou.js",
+          "transferSize": 3901,
+          "encodedBodySize": 3601
+        },
+        {
+          "name": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "transferSize": 4205,
+          "encodedBodySize": 3905
+        },
+        {
+          "name": "/_next/static/chunks/2uxow_k3t-j70.js",
+          "transferSize": 17769,
+          "encodedBodySize": 17469
+        },
+        {
+          "name": "/_next/static/chunks/1tn5tcibmmy5n.js",
+          "transferSize": 1776,
+          "encodedBodySize": 1476
+        },
+        {
+          "name": "/_next/static/chunks/04sr0rixq3u8h.js",
+          "transferSize": 2081,
+          "encodedBodySize": 1781
+        },
+        {
+          "name": "/_next/static/chunks/2-k1bp-mzg57u.js",
+          "transferSize": 45820,
+          "encodedBodySize": 45520
+        },
+        {
+          "name": "/_next/static/chunks/39_j1bdzreq0m.js",
+          "transferSize": 72052,
+          "encodedBodySize": 71752
+        },
+        {
+          "name": "/_next/static/chunks/3dj8hk79ofqh9.js",
+          "transferSize": 2018,
+          "encodedBodySize": 1718
+        },
+        {
+          "name": "/_next/static/chunks/0zjf5hl2t0g3x.js",
+          "transferSize": 6760,
+          "encodedBodySize": 6460
+        },
+        {
+          "name": "/fonts/fonts.css",
+          "transferSize": 65182,
+          "encodedBodySize": 64882
+        },
+        {
+          "name": "/assets/backgrounds/background.webp",
+          "transferSize": 538268,
+          "encodedBodySize": 537968
+        },
+        {
+          "name": "/fonts/unifrakturmaguntia-60bb223e3768.woff2",
+          "transferSize": 22672,
+          "encodedBodySize": 22372
+        },
+        {
+          "name": "/fonts/cormorantgaramond-3ed39130134b.woff2",
+          "transferSize": 38076,
+          "encodedBodySize": 37776
+        },
+        {
+          "name": "/fonts/notoserifsc-9360d59353c2.woff2",
+          "transferSize": 105352,
+          "encodedBodySize": 105052
+        },
+        {
+          "name": "/fonts/notoserifsc-2ef993089b51.woff2",
+          "transferSize": 58464,
+          "encodedBodySize": 58164
+        },
+        {
+          "name": "/fonts/notoserifsc-382034ea4af8.woff2",
+          "transferSize": 7680,
+          "encodedBodySize": 7380
+        },
+        {
+          "name": "/",
+          "transferSize": 474,
+          "encodedBodySize": 174
+        },
+        {
+          "name": "/settings",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/fonts/notoserifsc-f7f265e1de5b.woff2",
+          "transferSize": 78096,
+          "encodedBodySize": 77796
+        },
+        {
+          "name": "/assets/variants/major-09/thumbnail.webp",
+          "transferSize": 20322,
+          "encodedBodySize": 20022
+        },
+        {
+          "name": "/assets/variants/major-02/thumbnail.webp",
+          "transferSize": 19650,
+          "encodedBodySize": 19350
+        },
+        {
+          "name": "/assets/variants/major-17/thumbnail.webp",
+          "transferSize": 19298,
+          "encodedBodySize": 18998
+        },
+        {
+          "name": "/reading",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/",
+          "transferSize": 1443,
+          "encodedBodySize": 1143
+        },
+        {
+          "name": "/settings",
+          "transferSize": 1494,
+          "encodedBodySize": 1194
+        },
+        {
+          "name": "/reading",
+          "transferSize": 1490,
+          "encodedBodySize": 1190
+        },
+        {
+          "name": "/_next/static/chunks/1xqx338h87coo.js",
+          "transferSize": 3521,
+          "encodedBodySize": 3221
+        },
+        {
+          "name": "/_next/static/chunks/0_n2u6flim0lr.js",
+          "transferSize": 3690,
+          "encodedBodySize": 3390
+        }
+      ],
+      "originalFaceRequests": 3,
+      "heap": {
+        "used": 10000000,
+        "total": 17100000
+      }
+    },
+    {
+      "headed": true,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "rafFps": 118.7,
+      "medianFrameMs": 8.3,
+      "p95FrameMs": 8.4,
+      "engine": {
+        "fps": 60,
+        "frameTime": 16.67,
+        "stars": 121,
+        "dust": 200,
+        "particles": 321,
+        "backend": "WebGL 1 · FBM fields",
+        "dpr": 1,
+        "renderDpr": 1,
+        "width": 1440,
+        "height": 900,
+        "status": "Running",
+        "frames": 539
+      },
+      "vitals": {
+        "lcp": 812,
+        "cls": 0.14635404376852823,
+        "longTasks": 0,
+        "longTaskMs": 0
+      },
+      "resources": [
+        {
+          "name": "/assets/variants/card-back/standard.webp",
+          "transferSize": 226300,
+          "encodedBodySize": 226000
+        },
+        {
+          "name": "/_next/static/chunks/096e3brd-lw8u.css",
+          "transferSize": 15117,
+          "encodedBodySize": 14817
+        },
+        {
+          "name": "/_next/static/chunks/310vm2bl3xxpt.js",
+          "transferSize": 2270,
+          "encodedBodySize": 1970
+        },
+        {
+          "name": "/_next/static/chunks/2urr6-fm2smyv.js",
+          "transferSize": 8988,
+          "encodedBodySize": 8688
+        },
+        {
+          "name": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "transferSize": 4205,
+          "encodedBodySize": 3905
+        },
+        {
+          "name": "/_next/static/chunks/2zv8fiv50jlou.js",
+          "transferSize": 3901,
+          "encodedBodySize": 3601
+        },
+        {
+          "name": "/_next/static/chunks/2-k1bp-mzg57u.js",
+          "transferSize": 45820,
+          "encodedBodySize": 45520
+        },
+        {
+          "name": "/_next/static/chunks/39_j1bdzreq0m.js",
+          "transferSize": 72052,
+          "encodedBodySize": 71752
+        },
+        {
+          "name": "/_next/static/chunks/1tn5tcibmmy5n.js",
+          "transferSize": 1776,
+          "encodedBodySize": 1476
+        },
+        {
+          "name": "/_next/static/chunks/2uxow_k3t-j70.js",
+          "transferSize": 17769,
+          "encodedBodySize": 17469
+        },
+        {
+          "name": "/_next/static/chunks/04sr0rixq3u8h.js",
+          "transferSize": 2081,
+          "encodedBodySize": 1781
+        },
+        {
+          "name": "/_next/static/chunks/3dj8hk79ofqh9.js",
+          "transferSize": 2018,
+          "encodedBodySize": 1718
+        },
+        {
+          "name": "/_next/static/chunks/0zjf5hl2t0g3x.js",
+          "transferSize": 6760,
+          "encodedBodySize": 6460
+        },
+        {
+          "name": "/fonts/fonts.css",
+          "transferSize": 65182,
+          "encodedBodySize": 64882
+        },
+        {
+          "name": "/assets/backgrounds/background.webp",
+          "transferSize": 538268,
+          "encodedBodySize": 537968
+        },
+        {
+          "name": "/fonts/unifrakturmaguntia-60bb223e3768.woff2",
+          "transferSize": 22672,
+          "encodedBodySize": 22372
+        },
+        {
+          "name": "/fonts/cormorantgaramond-3ed39130134b.woff2",
+          "transferSize": 38076,
+          "encodedBodySize": 37776
+        },
+        {
+          "name": "/fonts/notoserifsc-9360d59353c2.woff2",
+          "transferSize": 105352,
+          "encodedBodySize": 105052
+        },
+        {
+          "name": "/fonts/notoserifsc-2ef993089b51.woff2",
+          "transferSize": 58464,
+          "encodedBodySize": 58164
+        },
+        {
+          "name": "/fonts/notoserifsc-382034ea4af8.woff2",
+          "transferSize": 7680,
+          "encodedBodySize": 7380
+        },
+        {
+          "name": "/favicon.ico",
+          "transferSize": 309,
+          "encodedBodySize": 9
+        },
+        {
+          "name": "/",
+          "transferSize": 474,
+          "encodedBodySize": 174
+        },
+        {
+          "name": "/reading",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 496,
+          "encodedBodySize": 196
+        },
+        {
+          "name": "/history",
+          "transferSize": 492,
+          "encodedBodySize": 192
+        },
+        {
+          "name": "/fonts/notoserifsc-f7f265e1de5b.woff2",
+          "transferSize": 78096,
+          "encodedBodySize": 77796
+        },
+        {
+          "name": "/assets/variants/major-17/thumbnail.webp",
+          "transferSize": 19298,
+          "encodedBodySize": 18998
+        },
+        {
+          "name": "/assets/variants/major-09/thumbnail.webp",
+          "transferSize": 20322,
+          "encodedBodySize": 20022
+        },
+        {
+          "name": "/assets/variants/major-02/thumbnail.webp",
+          "transferSize": 19650,
+          "encodedBodySize": 19350
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 494,
+          "encodedBodySize": 194
+        },
+        {
+          "name": "/settings",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/reading",
+          "transferSize": 1490,
+          "encodedBodySize": 1190
+        },
+        {
+          "name": "/",
+          "transferSize": 1443,
+          "encodedBodySize": 1143
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 1519,
+          "encodedBodySize": 1219
+        },
+        {
+          "name": "/history",
+          "transferSize": 1492,
+          "encodedBodySize": 1192
+        },
+        {
+          "name": "/_next/static/chunks/0_n2u6flim0lr.js",
+          "transferSize": 3690,
+          "encodedBodySize": 3390
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 1525,
+          "encodedBodySize": 1225
+        },
+        {
+          "name": "/settings",
+          "transferSize": 1494,
+          "encodedBodySize": 1194
+        },
+        {
+          "name": "/_next/static/chunks/2vsuag62frbg6.js",
+          "transferSize": 5882,
+          "encodedBodySize": 5582
+        },
+        {
+          "name": "/_next/static/chunks/12g776imwjw5l.js",
+          "transferSize": 126631,
+          "encodedBodySize": 126331
+        },
+        {
+          "name": "/_next/static/chunks/3jmbxm_3y7_xj.js",
+          "transferSize": 5655,
+          "encodedBodySize": 5355
+        },
+        {
+          "name": "/_next/static/chunks/1xqx338h87coo.js",
+          "transferSize": 3521,
+          "encodedBodySize": 3221
+        }
+      ],
+      "originalFaceRequests": 3,
+      "heap": {
+        "used": 10486395,
+        "total": 16223051
+      }
+    },
+    {
+      "headed": true,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "rafFps": 120,
+      "medianFrameMs": 8.3,
+      "p95FrameMs": 8.4,
+      "engine": {
+        "fps": 60,
+        "frameTime": 16.67,
+        "stars": 46,
+        "dust": 76,
+        "particles": 122,
+        "backend": "WebGL 1 · FBM fields",
+        "dpr": 1,
+        "renderDpr": 1,
+        "width": 390,
+        "height": 844,
+        "status": "Running",
+        "frames": 556
+      },
+      "vitals": {
+        "lcp": 196,
+        "cls": 0.0069256966431355885,
+        "longTasks": 1,
+        "longTaskMs": 347
+      },
+      "resources": [
+        {
+          "name": "/assets/variants/card-back/standard.webp",
+          "transferSize": 226300,
+          "encodedBodySize": 226000
+        },
+        {
+          "name": "/_next/static/chunks/310vm2bl3xxpt.js",
+          "transferSize": 2270,
+          "encodedBodySize": 1970
+        },
+        {
+          "name": "/_next/static/chunks/096e3brd-lw8u.css",
+          "transferSize": 15117,
+          "encodedBodySize": 14817
+        },
+        {
+          "name": "/_next/static/chunks/2urr6-fm2smyv.js",
+          "transferSize": 8988,
+          "encodedBodySize": 8688
+        },
+        {
+          "name": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "transferSize": 4205,
+          "encodedBodySize": 3905
+        },
+        {
+          "name": "/_next/static/chunks/2zv8fiv50jlou.js",
+          "transferSize": 3901,
+          "encodedBodySize": 3601
+        },
+        {
+          "name": "/_next/static/chunks/1tn5tcibmmy5n.js",
+          "transferSize": 1776,
+          "encodedBodySize": 1476
+        },
+        {
+          "name": "/_next/static/chunks/2uxow_k3t-j70.js",
+          "transferSize": 17769,
+          "encodedBodySize": 17469
+        },
+        {
+          "name": "/_next/static/chunks/04sr0rixq3u8h.js",
+          "transferSize": 2081,
+          "encodedBodySize": 1781
+        },
+        {
+          "name": "/_next/static/chunks/3dj8hk79ofqh9.js",
+          "transferSize": 2018,
+          "encodedBodySize": 1718
+        },
+        {
+          "name": "/_next/static/chunks/0zjf5hl2t0g3x.js",
+          "transferSize": 6760,
+          "encodedBodySize": 6460
+        },
+        {
+          "name": "/_next/static/chunks/2-k1bp-mzg57u.js",
+          "transferSize": 45820,
+          "encodedBodySize": 45520
+        },
+        {
+          "name": "/_next/static/chunks/39_j1bdzreq0m.js",
+          "transferSize": 72052,
+          "encodedBodySize": 71752
+        },
+        {
+          "name": "/fonts/fonts.css",
+          "transferSize": 65182,
+          "encodedBodySize": 64882
+        },
+        {
+          "name": "/assets/backgrounds/background.webp",
+          "transferSize": 538268,
+          "encodedBodySize": 537968
+        },
+        {
+          "name": "/fonts/unifrakturmaguntia-60bb223e3768.woff2",
+          "transferSize": 22672,
+          "encodedBodySize": 22372
+        },
+        {
+          "name": "/fonts/cormorantgaramond-3ed39130134b.woff2",
+          "transferSize": 38076,
+          "encodedBodySize": 37776
+        },
+        {
+          "name": "/fonts/notoserifsc-9360d59353c2.woff2",
+          "transferSize": 105352,
+          "encodedBodySize": 105052
+        },
+        {
+          "name": "/fonts/notoserifsc-2ef993089b51.woff2",
+          "transferSize": 58464,
+          "encodedBodySize": 58164
+        },
+        {
+          "name": "/fonts/notoserifsc-f7f265e1de5b.woff2",
+          "transferSize": 78096,
+          "encodedBodySize": 77796
+        },
+        {
+          "name": "/fonts/notoserifsc-382034ea4af8.woff2",
+          "transferSize": 7680,
+          "encodedBodySize": 7380
+        },
+        {
+          "name": "/",
+          "transferSize": 474,
+          "encodedBodySize": 174
+        },
+        {
+          "name": "/settings",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/favicon.ico",
+          "transferSize": 309,
+          "encodedBodySize": 9
+        },
+        {
+          "name": "/reading",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/",
+          "transferSize": 1443,
+          "encodedBodySize": 1143
+        },
+        {
+          "name": "/settings",
+          "transferSize": 1494,
+          "encodedBodySize": 1194
+        },
+        {
+          "name": "/reading",
+          "transferSize": 1490,
+          "encodedBodySize": 1190
+        },
+        {
+          "name": "/_next/static/chunks/1xqx338h87coo.js",
+          "transferSize": 3521,
+          "encodedBodySize": 3221
+        },
+        {
+          "name": "/_next/static/chunks/0_n2u6flim0lr.js",
+          "transferSize": 3690,
+          "encodedBodySize": 3390
+        }
+      ],
+      "originalFaceRequests": 0,
+      "heap": {
+        "used": 7656723,
+        "total": 16398195
+      }
+    }
+  ],
+  "pages": [
+    {
+      "route": "/reading",
+      "cache": "Same browser context, normal HTTP cache",
+      "requestCount": 36,
+      "transferBytes": 14005,
+      "encodedBodyBytes": 331341,
+      "resources": [
+        {
+          "name": "/_next/static/chunks/096e3brd-lw8u.css",
+          "transferSize": 0,
+          "encodedBodySize": 14817
+        },
+        {
+          "name": "/_next/static/chunks/310vm2bl3xxpt.js",
+          "transferSize": 0,
+          "encodedBodySize": 1970
+        },
+        {
+          "name": "/_next/static/chunks/2urr6-fm2smyv.js",
+          "transferSize": 0,
+          "encodedBodySize": 8688
+        },
+        {
+          "name": "/_next/static/chunks/39_j1bdzreq0m.js",
+          "transferSize": 0,
+          "encodedBodySize": 71752
+        },
+        {
+          "name": "/_next/static/chunks/2-k1bp-mzg57u.js",
+          "transferSize": 0,
+          "encodedBodySize": 45520
+        },
+        {
+          "name": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "transferSize": 0,
+          "encodedBodySize": 3905
+        },
+        {
+          "name": "/_next/static/chunks/2zv8fiv50jlou.js",
+          "transferSize": 0,
+          "encodedBodySize": 3601
+        },
+        {
+          "name": "/_next/static/chunks/2uxow_k3t-j70.js",
+          "transferSize": 0,
+          "encodedBodySize": 17469
+        },
+        {
+          "name": "/_next/static/chunks/1tn5tcibmmy5n.js",
+          "transferSize": 0,
+          "encodedBodySize": 1476
+        },
+        {
+          "name": "/_next/static/chunks/04sr0rixq3u8h.js",
+          "transferSize": 0,
+          "encodedBodySize": 1781
+        },
+        {
+          "name": "/_next/static/chunks/3dj8hk79ofqh9.js",
+          "transferSize": 0,
+          "encodedBodySize": 1718
+        },
+        {
+          "name": "/_next/static/chunks/0_n2u6flim0lr.js",
+          "transferSize": 0,
+          "encodedBodySize": 3390
+        },
+        {
+          "name": "/fonts/fonts.css",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/assets/backgrounds/background.webp",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/unifrakturmaguntia-60bb223e3768.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/cormorantgaramond-3ed39130134b.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-9360d59353c2.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-2ef993089b51.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-382034ea4af8.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/",
+          "transferSize": 474,
+          "encodedBodySize": 174
+        },
+        {
+          "name": "/reading",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 496,
+          "encodedBodySize": 196
+        },
+        {
+          "name": "/history",
+          "transferSize": 492,
+          "encodedBodySize": 192
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 494,
+          "encodedBodySize": 194
+        },
+        {
+          "name": "/settings",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/",
+          "transferSize": 1443,
+          "encodedBodySize": 1143
+        },
+        {
+          "name": "/reading",
+          "transferSize": 1490,
+          "encodedBodySize": 1190
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 1519,
+          "encodedBodySize": 1219
+        },
+        {
+          "name": "/history",
+          "transferSize": 1492,
+          "encodedBodySize": 1192
+        },
+        {
+          "name": "/_next/static/chunks/0zjf5hl2t0g3x.js",
+          "transferSize": 0,
+          "encodedBodySize": 6460
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 1525,
+          "encodedBodySize": 1225
+        },
+        {
+          "name": "/settings",
+          "transferSize": 1494,
+          "encodedBodySize": 1194
+        },
+        {
+          "name": "/_next/static/chunks/2vsuag62frbg6.js",
+          "transferSize": 0,
+          "encodedBodySize": 5582
+        },
+        {
+          "name": "/_next/static/chunks/12g776imwjw5l.js",
+          "transferSize": 0,
+          "encodedBodySize": 126331
+        },
+        {
+          "name": "/_next/static/chunks/3jmbxm_3y7_xj.js",
+          "transferSize": 0,
+          "encodedBodySize": 5355
+        },
+        {
+          "name": "/_next/static/chunks/1xqx338h87coo.js",
+          "transferSize": 0,
+          "encodedBodySize": 3221
+        }
+      ]
+    },
+    {
+      "route": "/encyclopedia",
+      "cache": "Same browser context, normal HTTP cache",
+      "requestCount": 77,
+      "transferBytes": 668550,
+      "encodedBodyBytes": 973586,
+      "resources": [
+        {
+          "name": "/_next/static/chunks/096e3brd-lw8u.css",
+          "transferSize": 0,
+          "encodedBodySize": 14817
+        },
+        {
+          "name": "/_next/static/chunks/310vm2bl3xxpt.js",
+          "transferSize": 0,
+          "encodedBodySize": 1970
+        },
+        {
+          "name": "/_next/static/chunks/2urr6-fm2smyv.js",
+          "transferSize": 0,
+          "encodedBodySize": 8688
+        },
+        {
+          "name": "/_next/static/chunks/39_j1bdzreq0m.js",
+          "transferSize": 0,
+          "encodedBodySize": 71752
+        },
+        {
+          "name": "/_next/static/chunks/2-k1bp-mzg57u.js",
+          "transferSize": 0,
+          "encodedBodySize": 45520
+        },
+        {
+          "name": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "transferSize": 0,
+          "encodedBodySize": 3905
+        },
+        {
+          "name": "/_next/static/chunks/2zv8fiv50jlou.js",
+          "transferSize": 0,
+          "encodedBodySize": 3601
+        },
+        {
+          "name": "/fonts/fonts.css",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/_next/static/chunks/2uxow_k3t-j70.js",
+          "transferSize": 0,
+          "encodedBodySize": 17469
+        },
+        {
+          "name": "/_next/static/chunks/1tn5tcibmmy5n.js",
+          "transferSize": 0,
+          "encodedBodySize": 1476
+        },
+        {
+          "name": "/_next/static/chunks/04sr0rixq3u8h.js",
+          "transferSize": 0,
+          "encodedBodySize": 1781
+        },
+        {
+          "name": "/_next/static/chunks/3dj8hk79ofqh9.js",
+          "transferSize": 0,
+          "encodedBodySize": 1718
+        },
+        {
+          "name": "/_next/static/chunks/2vsuag62frbg6.js",
+          "transferSize": 0,
+          "encodedBodySize": 5582
+        },
+        {
+          "name": "/_next/static/chunks/12g776imwjw5l.js",
+          "transferSize": 0,
+          "encodedBodySize": 126331
+        },
+        {
+          "name": "/assets/variants/major-02/thumbnail.webp",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/assets/variants/major-09/thumbnail.webp",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/assets/variants/major-17/thumbnail.webp",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/assets/backgrounds/background.webp",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/unifrakturmaguntia-60bb223e3768.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-9360d59353c2.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/cormorantgaramond-3ed39130134b.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-2ef993089b51.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-382034ea4af8.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-209f032fae2b.woff2",
+          "transferSize": 76152,
+          "encodedBodySize": 75852
+        },
+        {
+          "name": "/fonts/notoserifsc-a4149415f1a8.woff2",
+          "transferSize": 76332,
+          "encodedBodySize": 76032
+        },
+        {
+          "name": "/assets/variants/major-01/thumbnail.webp",
+          "transferSize": 18614,
+          "encodedBodySize": 18314
+        },
+        {
+          "name": "/assets/variants/major-00/thumbnail.webp",
+          "transferSize": 16156,
+          "encodedBodySize": 15856
+        },
+        {
+          "name": "/assets/variants/major-03/thumbnail.webp",
+          "transferSize": 22698,
+          "encodedBodySize": 22398
+        },
+        {
+          "name": "/assets/variants/major-04/thumbnail.webp",
+          "transferSize": 20894,
+          "encodedBodySize": 20594
+        },
+        {
+          "name": "/assets/variants/major-05/thumbnail.webp",
+          "transferSize": 25066,
+          "encodedBodySize": 24766
+        },
+        {
+          "name": "/assets/variants/major-06/thumbnail.webp",
+          "transferSize": 19198,
+          "encodedBodySize": 18898
+        },
+        {
+          "name": "/assets/variants/major-07/thumbnail.webp",
+          "transferSize": 17868,
+          "encodedBodySize": 17568
+        },
+        {
+          "name": "/assets/variants/major-08/thumbnail.webp",
+          "transferSize": 18668,
+          "encodedBodySize": 18368
+        },
+        {
+          "name": "/assets/variants/major-10/thumbnail.webp",
+          "transferSize": 23996,
+          "encodedBodySize": 23696
+        },
+        {
+          "name": "/assets/variants/major-11/thumbnail.webp",
+          "transferSize": 20760,
+          "encodedBodySize": 20460
+        },
+        {
+          "name": "/assets/variants/major-12/thumbnail.webp",
+          "transferSize": 20450,
+          "encodedBodySize": 20150
+        },
+        {
+          "name": "/assets/variants/major-13/thumbnail.webp",
+          "transferSize": 21538,
+          "encodedBodySize": 21238
+        },
+        {
+          "name": "/assets/variants/major-14/thumbnail.webp",
+          "transferSize": 18924,
+          "encodedBodySize": 18624
+        },
+        {
+          "name": "/assets/variants/major-15/thumbnail.webp",
+          "transferSize": 19598,
+          "encodedBodySize": 19298
+        },
+        {
+          "name": "/assets/variants/major-16/thumbnail.webp",
+          "transferSize": 15486,
+          "encodedBodySize": 15186
+        },
+        {
+          "name": "/assets/variants/major-18/thumbnail.webp",
+          "transferSize": 19874,
+          "encodedBodySize": 19574
+        },
+        {
+          "name": "/assets/variants/major-19/thumbnail.webp",
+          "transferSize": 18010,
+          "encodedBodySize": 17710
+        },
+        {
+          "name": "/assets/variants/major-20/thumbnail.webp",
+          "transferSize": 22466,
+          "encodedBodySize": 22166
+        },
+        {
+          "name": "/assets/variants/major-21/thumbnail.webp",
+          "transferSize": 18900,
+          "encodedBodySize": 18600
+        },
+        {
+          "name": "/assets/variants/swords-01/thumbnail.webp",
+          "transferSize": 13810,
+          "encodedBodySize": 13510
+        },
+        {
+          "name": "/assets/variants/swords-02/thumbnail.webp",
+          "transferSize": 11982,
+          "encodedBodySize": 11682
+        },
+        {
+          "name": "/assets/variants/swords-03/thumbnail.webp",
+          "transferSize": 12040,
+          "encodedBodySize": 11740
+        },
+        {
+          "name": "/assets/variants/swords-04/thumbnail.webp",
+          "transferSize": 14378,
+          "encodedBodySize": 14078
+        },
+        {
+          "name": "/assets/variants/swords-05/thumbnail.webp",
+          "transferSize": 17802,
+          "encodedBodySize": 17502
+        },
+        {
+          "name": "/assets/variants/swords-06/thumbnail.webp",
+          "transferSize": 14674,
+          "encodedBodySize": 14374
+        },
+        {
+          "name": "/assets/variants/swords-07/thumbnail.webp",
+          "transferSize": 14170,
+          "encodedBodySize": 13870
+        },
+        {
+          "name": "/assets/variants/swords-08/thumbnail.webp",
+          "transferSize": 15842,
+          "encodedBodySize": 15542
+        },
+        {
+          "name": "/",
+          "transferSize": 474,
+          "encodedBodySize": 174
+        },
+        {
+          "name": "/reading",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 496,
+          "encodedBodySize": 196
+        },
+        {
+          "name": "/history",
+          "transferSize": 492,
+          "encodedBodySize": 192
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 494,
+          "encodedBodySize": 194
+        },
+        {
+          "name": "/settings",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/encyclopedia/major-00",
+          "transferSize": 517,
+          "encodedBodySize": 217
+        },
+        {
+          "name": "/encyclopedia/major-01",
+          "transferSize": 517,
+          "encodedBodySize": 217
+        },
+        {
+          "name": "/encyclopedia/major-02",
+          "transferSize": 517,
+          "encodedBodySize": 217
+        },
+        {
+          "name": "/encyclopedia/major-03",
+          "transferSize": 517,
+          "encodedBodySize": 217
+        },
+        {
+          "name": "/",
+          "transferSize": 1443,
+          "encodedBodySize": 1143
+        },
+        {
+          "name": "/reading",
+          "transferSize": 1490,
+          "encodedBodySize": 1190
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 1519,
+          "encodedBodySize": 1219
+        },
+        {
+          "name": "/history",
+          "transferSize": 1492,
+          "encodedBodySize": 1192
+        },
+        {
+          "name": "/_next/static/chunks/0zjf5hl2t0g3x.js",
+          "transferSize": 0,
+          "encodedBodySize": 6460
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 1525,
+          "encodedBodySize": 1225
+        },
+        {
+          "name": "/_next/static/chunks/0_n2u6flim0lr.js",
+          "transferSize": 0,
+          "encodedBodySize": 3390
+        },
+        {
+          "name": "/settings",
+          "transferSize": 1494,
+          "encodedBodySize": 1194
+        },
+        {
+          "name": "/encyclopedia/major-00",
+          "transferSize": 1048,
+          "encodedBodySize": 748
+        },
+        {
+          "name": "/_next/static/chunks/3jmbxm_3y7_xj.js",
+          "transferSize": 0,
+          "encodedBodySize": 5355
+        },
+        {
+          "name": "/encyclopedia/major-01",
+          "transferSize": 1047,
+          "encodedBodySize": 747
+        },
+        {
+          "name": "/encyclopedia/major-02",
+          "transferSize": 1044,
+          "encodedBodySize": 744
+        },
+        {
+          "name": "/_next/static/chunks/1xqx338h87coo.js",
+          "transferSize": 0,
+          "encodedBodySize": 3221
+        },
+        {
+          "name": "/encyclopedia/major-03",
+          "transferSize": 1045,
+          "encodedBodySize": 745
+        },
+        {
+          "name": "/encyclopedia/major-04",
+          "transferSize": 1047,
+          "encodedBodySize": 747
+        }
+      ]
+    },
+    {
+      "route": "/encyclopedia/major-17",
+      "cache": "Same browser context, normal HTTP cache",
+      "requestCount": 40,
+      "transferBytes": 2514585,
+      "encodedBodyBytes": 2830721,
+      "resources": [
+        {
+          "name": "/assets/variants/major-17/detail.webp",
+          "transferSize": 124472,
+          "encodedBodySize": 124172
+        },
+        {
+          "name": "/_next/static/chunks/096e3brd-lw8u.css",
+          "transferSize": 0,
+          "encodedBodySize": 14817
+        },
+        {
+          "name": "/_next/static/chunks/310vm2bl3xxpt.js",
+          "transferSize": 0,
+          "encodedBodySize": 1970
+        },
+        {
+          "name": "/fonts/fonts.css",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/_next/static/chunks/2urr6-fm2smyv.js",
+          "transferSize": 0,
+          "encodedBodySize": 8688
+        },
+        {
+          "name": "/_next/static/chunks/39_j1bdzreq0m.js",
+          "transferSize": 0,
+          "encodedBodySize": 71752
+        },
+        {
+          "name": "/_next/static/chunks/2-k1bp-mzg57u.js",
+          "transferSize": 0,
+          "encodedBodySize": 45520
+        },
+        {
+          "name": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "transferSize": 0,
+          "encodedBodySize": 3905
+        },
+        {
+          "name": "/_next/static/chunks/2zv8fiv50jlou.js",
+          "transferSize": 0,
+          "encodedBodySize": 3601
+        },
+        {
+          "name": "/_next/static/chunks/2uxow_k3t-j70.js",
+          "transferSize": 0,
+          "encodedBodySize": 17469
+        },
+        {
+          "name": "/_next/static/chunks/1tn5tcibmmy5n.js",
+          "transferSize": 0,
+          "encodedBodySize": 1476
+        },
+        {
+          "name": "/_next/static/chunks/04sr0rixq3u8h.js",
+          "transferSize": 0,
+          "encodedBodySize": 1781
+        },
+        {
+          "name": "/_next/static/chunks/3dj8hk79ofqh9.js",
+          "transferSize": 0,
+          "encodedBodySize": 1718
+        },
+        {
+          "name": "/_next/static/chunks/0yz5dr3_ugpbx.js",
+          "transferSize": 6968,
+          "encodedBodySize": 6668
+        },
+        {
+          "name": "/assets/backgrounds/background.webp",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/unifrakturmaguntia-60bb223e3768.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/cormorantgaramond-3ed39130134b.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-9360d59353c2.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-2ef993089b51.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-382034ea4af8.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/assets/decorations/reading-decoration.webp",
+          "transferSize": 2302244,
+          "encodedBodySize": 2301944
+        },
+        {
+          "name": "/fonts/notoserifsc-52a369bcdaa1.woff2",
+          "transferSize": 66896,
+          "encodedBodySize": 66596
+        },
+        {
+          "name": "/",
+          "transferSize": 474,
+          "encodedBodySize": 174
+        },
+        {
+          "name": "/reading",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 496,
+          "encodedBodySize": 196
+        },
+        {
+          "name": "/history",
+          "transferSize": 492,
+          "encodedBodySize": 192
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 494,
+          "encodedBodySize": 194
+        },
+        {
+          "name": "/settings",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/",
+          "transferSize": 1443,
+          "encodedBodySize": 1143
+        },
+        {
+          "name": "/reading",
+          "transferSize": 1490,
+          "encodedBodySize": 1190
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 1519,
+          "encodedBodySize": 1219
+        },
+        {
+          "name": "/history",
+          "transferSize": 1492,
+          "encodedBodySize": 1192
+        },
+        {
+          "name": "/_next/static/chunks/0zjf5hl2t0g3x.js",
+          "transferSize": 0,
+          "encodedBodySize": 6460
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 1525,
+          "encodedBodySize": 1225
+        },
+        {
+          "name": "/_next/static/chunks/0_n2u6flim0lr.js",
+          "transferSize": 0,
+          "encodedBodySize": 3390
+        },
+        {
+          "name": "/settings",
+          "transferSize": 1494,
+          "encodedBodySize": 1194
+        },
+        {
+          "name": "/_next/static/chunks/2vsuag62frbg6.js",
+          "transferSize": 0,
+          "encodedBodySize": 5582
+        },
+        {
+          "name": "/_next/static/chunks/12g776imwjw5l.js",
+          "transferSize": 0,
+          "encodedBodySize": 126331
+        },
+        {
+          "name": "/_next/static/chunks/3jmbxm_3y7_xj.js",
+          "transferSize": 0,
+          "encodedBodySize": 5355
+        },
+        {
+          "name": "/_next/static/chunks/1xqx338h87coo.js",
+          "transferSize": 0,
+          "encodedBodySize": 3221
+        }
+      ]
+    },
+    {
+      "route": "/history",
+      "cache": "Same browser context, normal HTTP cache",
+      "requestCount": 36,
+      "transferBytes": 14005,
+      "encodedBodyBytes": 331341,
+      "resources": [
+        {
+          "name": "/_next/static/chunks/096e3brd-lw8u.css",
+          "transferSize": 0,
+          "encodedBodySize": 14817
+        },
+        {
+          "name": "/_next/static/chunks/310vm2bl3xxpt.js",
+          "transferSize": 0,
+          "encodedBodySize": 1970
+        },
+        {
+          "name": "/_next/static/chunks/2urr6-fm2smyv.js",
+          "transferSize": 0,
+          "encodedBodySize": 8688
+        },
+        {
+          "name": "/_next/static/chunks/39_j1bdzreq0m.js",
+          "transferSize": 0,
+          "encodedBodySize": 71752
+        },
+        {
+          "name": "/_next/static/chunks/2-k1bp-mzg57u.js",
+          "transferSize": 0,
+          "encodedBodySize": 45520
+        },
+        {
+          "name": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "transferSize": 0,
+          "encodedBodySize": 3905
+        },
+        {
+          "name": "/_next/static/chunks/2zv8fiv50jlou.js",
+          "transferSize": 0,
+          "encodedBodySize": 3601
+        },
+        {
+          "name": "/_next/static/chunks/2uxow_k3t-j70.js",
+          "transferSize": 0,
+          "encodedBodySize": 17469
+        },
+        {
+          "name": "/_next/static/chunks/1tn5tcibmmy5n.js",
+          "transferSize": 0,
+          "encodedBodySize": 1476
+        },
+        {
+          "name": "/fonts/fonts.css",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/_next/static/chunks/04sr0rixq3u8h.js",
+          "transferSize": 0,
+          "encodedBodySize": 1781
+        },
+        {
+          "name": "/_next/static/chunks/3dj8hk79ofqh9.js",
+          "transferSize": 0,
+          "encodedBodySize": 1718
+        },
+        {
+          "name": "/_next/static/chunks/3jmbxm_3y7_xj.js",
+          "transferSize": 0,
+          "encodedBodySize": 5355
+        },
+        {
+          "name": "/assets/backgrounds/background.webp",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/unifrakturmaguntia-60bb223e3768.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/cormorantgaramond-3ed39130134b.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-9360d59353c2.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-2ef993089b51.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-382034ea4af8.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/",
+          "transferSize": 474,
+          "encodedBodySize": 174
+        },
+        {
+          "name": "/reading",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 496,
+          "encodedBodySize": 196
+        },
+        {
+          "name": "/history",
+          "transferSize": 492,
+          "encodedBodySize": 192
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 494,
+          "encodedBodySize": 194
+        },
+        {
+          "name": "/settings",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/",
+          "transferSize": 1443,
+          "encodedBodySize": 1143
+        },
+        {
+          "name": "/reading",
+          "transferSize": 1490,
+          "encodedBodySize": 1190
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 1519,
+          "encodedBodySize": 1219
+        },
+        {
+          "name": "/_next/static/chunks/0_n2u6flim0lr.js",
+          "transferSize": 0,
+          "encodedBodySize": 3390
+        },
+        {
+          "name": "/history",
+          "transferSize": 1492,
+          "encodedBodySize": 1192
+        },
+        {
+          "name": "/_next/static/chunks/0zjf5hl2t0g3x.js",
+          "transferSize": 0,
+          "encodedBodySize": 6460
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 1525,
+          "encodedBodySize": 1225
+        },
+        {
+          "name": "/settings",
+          "transferSize": 1494,
+          "encodedBodySize": 1194
+        },
+        {
+          "name": "/_next/static/chunks/2vsuag62frbg6.js",
+          "transferSize": 0,
+          "encodedBodySize": 5582
+        },
+        {
+          "name": "/_next/static/chunks/12g776imwjw5l.js",
+          "transferSize": 0,
+          "encodedBodySize": 126331
+        },
+        {
+          "name": "/_next/static/chunks/1xqx338h87coo.js",
+          "transferSize": 0,
+          "encodedBodySize": 3221
+        }
+      ]
+    },
+    {
+      "route": "/favorites",
+      "cache": "Same browser context, normal HTTP cache",
+      "requestCount": 38,
+      "transferBytes": 14605,
+      "encodedBodyBytes": 331341,
+      "resources": [
+        {
+          "name": "/_next/static/chunks/096e3brd-lw8u.css",
+          "transferSize": 0,
+          "encodedBodySize": 14817
+        },
+        {
+          "name": "/_next/static/chunks/310vm2bl3xxpt.js",
+          "transferSize": 0,
+          "encodedBodySize": 1970
+        },
+        {
+          "name": "/_next/static/chunks/2urr6-fm2smyv.js",
+          "transferSize": 0,
+          "encodedBodySize": 8688
+        },
+        {
+          "name": "/_next/static/chunks/39_j1bdzreq0m.js",
+          "transferSize": 0,
+          "encodedBodySize": 71752
+        },
+        {
+          "name": "/_next/static/chunks/2-k1bp-mzg57u.js",
+          "transferSize": 0,
+          "encodedBodySize": 45520
+        },
+        {
+          "name": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "transferSize": 0,
+          "encodedBodySize": 3905
+        },
+        {
+          "name": "/_next/static/chunks/2zv8fiv50jlou.js",
+          "transferSize": 0,
+          "encodedBodySize": 3601
+        },
+        {
+          "name": "/_next/static/chunks/2uxow_k3t-j70.js",
+          "transferSize": 0,
+          "encodedBodySize": 17469
+        },
+        {
+          "name": "/_next/static/chunks/1tn5tcibmmy5n.js",
+          "transferSize": 0,
+          "encodedBodySize": 1476
+        },
+        {
+          "name": "/_next/static/chunks/04sr0rixq3u8h.js",
+          "transferSize": 0,
+          "encodedBodySize": 1781
+        },
+        {
+          "name": "/_next/static/chunks/3dj8hk79ofqh9.js",
+          "transferSize": 0,
+          "encodedBodySize": 1718
+        },
+        {
+          "name": "/_next/static/chunks/2vsuag62frbg6.js",
+          "transferSize": 0,
+          "encodedBodySize": 5582
+        },
+        {
+          "name": "/_next/static/chunks/12g776imwjw5l.js",
+          "transferSize": 0,
+          "encodedBodySize": 126331
+        },
+        {
+          "name": "/fonts/fonts.css",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/assets/backgrounds/background.webp",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/unifrakturmaguntia-60bb223e3768.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/cormorantgaramond-3ed39130134b.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-9360d59353c2.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-2ef993089b51.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-382034ea4af8.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-209f032fae2b.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-a4149415f1a8.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/",
+          "transferSize": 474,
+          "encodedBodySize": 174
+        },
+        {
+          "name": "/reading",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 496,
+          "encodedBodySize": 196
+        },
+        {
+          "name": "/history",
+          "transferSize": 492,
+          "encodedBodySize": 192
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 494,
+          "encodedBodySize": 194
+        },
+        {
+          "name": "/settings",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/",
+          "transferSize": 1443,
+          "encodedBodySize": 1143
+        },
+        {
+          "name": "/reading",
+          "transferSize": 1490,
+          "encodedBodySize": 1190
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 1519,
+          "encodedBodySize": 1219
+        },
+        {
+          "name": "/history",
+          "transferSize": 1492,
+          "encodedBodySize": 1192
+        },
+        {
+          "name": "/_next/static/chunks/0zjf5hl2t0g3x.js",
+          "transferSize": 0,
+          "encodedBodySize": 6460
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 1525,
+          "encodedBodySize": 1225
+        },
+        {
+          "name": "/_next/static/chunks/0_n2u6flim0lr.js",
+          "transferSize": 0,
+          "encodedBodySize": 3390
+        },
+        {
+          "name": "/settings",
+          "transferSize": 1494,
+          "encodedBodySize": 1194
+        },
+        {
+          "name": "/_next/static/chunks/3jmbxm_3y7_xj.js",
+          "transferSize": 0,
+          "encodedBodySize": 5355
+        },
+        {
+          "name": "/_next/static/chunks/1xqx338h87coo.js",
+          "transferSize": 0,
+          "encodedBodySize": 3221
+        }
+      ]
+    },
+    {
+      "route": "/settings",
+      "cache": "Same browser context, normal HTTP cache",
+      "requestCount": 38,
+      "transferBytes": 14605,
+      "encodedBodyBytes": 331341,
+      "resources": [
+        {
+          "name": "/_next/static/chunks/096e3brd-lw8u.css",
+          "transferSize": 0,
+          "encodedBodySize": 14817
+        },
+        {
+          "name": "/_next/static/chunks/310vm2bl3xxpt.js",
+          "transferSize": 0,
+          "encodedBodySize": 1970
+        },
+        {
+          "name": "/_next/static/chunks/2urr6-fm2smyv.js",
+          "transferSize": 0,
+          "encodedBodySize": 8688
+        },
+        {
+          "name": "/_next/static/chunks/39_j1bdzreq0m.js",
+          "transferSize": 0,
+          "encodedBodySize": 71752
+        },
+        {
+          "name": "/_next/static/chunks/2-k1bp-mzg57u.js",
+          "transferSize": 0,
+          "encodedBodySize": 45520
+        },
+        {
+          "name": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "transferSize": 0,
+          "encodedBodySize": 3905
+        },
+        {
+          "name": "/_next/static/chunks/2zv8fiv50jlou.js",
+          "transferSize": 0,
+          "encodedBodySize": 3601
+        },
+        {
+          "name": "/_next/static/chunks/2uxow_k3t-j70.js",
+          "transferSize": 0,
+          "encodedBodySize": 17469
+        },
+        {
+          "name": "/_next/static/chunks/1tn5tcibmmy5n.js",
+          "transferSize": 0,
+          "encodedBodySize": 1476
+        },
+        {
+          "name": "/_next/static/chunks/04sr0rixq3u8h.js",
+          "transferSize": 0,
+          "encodedBodySize": 1781
+        },
+        {
+          "name": "/_next/static/chunks/3dj8hk79ofqh9.js",
+          "transferSize": 0,
+          "encodedBodySize": 1718
+        },
+        {
+          "name": "/_next/static/chunks/1xqx338h87coo.js",
+          "transferSize": 0,
+          "encodedBodySize": 3221
+        },
+        {
+          "name": "/fonts/fonts.css",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/assets/backgrounds/background.webp",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/unifrakturmaguntia-60bb223e3768.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/cormorantgaramond-3ed39130134b.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-9360d59353c2.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-2ef993089b51.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-382034ea4af8.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/assets/decorations/reading-decoration.webp",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-52a369bcdaa1.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/",
+          "transferSize": 474,
+          "encodedBodySize": 174
+        },
+        {
+          "name": "/reading",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 496,
+          "encodedBodySize": 196
+        },
+        {
+          "name": "/history",
+          "transferSize": 492,
+          "encodedBodySize": 192
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 494,
+          "encodedBodySize": 194
+        },
+        {
+          "name": "/settings",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/",
+          "transferSize": 1443,
+          "encodedBodySize": 1143
+        },
+        {
+          "name": "/reading",
+          "transferSize": 1490,
+          "encodedBodySize": 1190
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 1519,
+          "encodedBodySize": 1219
+        },
+        {
+          "name": "/history",
+          "transferSize": 1492,
+          "encodedBodySize": 1192
+        },
+        {
+          "name": "/_next/static/chunks/0zjf5hl2t0g3x.js",
+          "transferSize": 0,
+          "encodedBodySize": 6460
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 1525,
+          "encodedBodySize": 1225
+        },
+        {
+          "name": "/_next/static/chunks/0_n2u6flim0lr.js",
+          "transferSize": 0,
+          "encodedBodySize": 3390
+        },
+        {
+          "name": "/settings",
+          "transferSize": 1494,
+          "encodedBodySize": 1194
+        },
+        {
+          "name": "/_next/static/chunks/2vsuag62frbg6.js",
+          "transferSize": 0,
+          "encodedBodySize": 5582
+        },
+        {
+          "name": "/_next/static/chunks/12g776imwjw5l.js",
+          "transferSize": 0,
+          "encodedBodySize": 126331
+        },
+        {
+          "name": "/_next/static/chunks/3jmbxm_3y7_xj.js",
+          "transferSize": 0,
+          "encodedBodySize": 5355
+        }
+      ]
+    },
+    {
+      "route": "/reading/result (actual completed single)",
+      "cache": "Same browser context, normal HTTP cache",
+      "requestCount": 42,
+      "transferBytes": 16719,
+      "encodedBodyBytes": 341001,
+      "resources": [
+        {
+          "name": "/_next/static/chunks/096e3brd-lw8u.css",
+          "transferSize": 0,
+          "encodedBodySize": 14817
+        },
+        {
+          "name": "/_next/static/chunks/310vm2bl3xxpt.js",
+          "transferSize": 0,
+          "encodedBodySize": 1970
+        },
+        {
+          "name": "/_next/static/chunks/2urr6-fm2smyv.js",
+          "transferSize": 0,
+          "encodedBodySize": 8688
+        },
+        {
+          "name": "/_next/static/chunks/39_j1bdzreq0m.js",
+          "transferSize": 0,
+          "encodedBodySize": 71752
+        },
+        {
+          "name": "/_next/static/chunks/2-k1bp-mzg57u.js",
+          "transferSize": 0,
+          "encodedBodySize": 45520
+        },
+        {
+          "name": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "transferSize": 0,
+          "encodedBodySize": 3905
+        },
+        {
+          "name": "/_next/static/chunks/2zv8fiv50jlou.js",
+          "transferSize": 0,
+          "encodedBodySize": 3601
+        },
+        {
+          "name": "/_next/static/chunks/2uxow_k3t-j70.js",
+          "transferSize": 0,
+          "encodedBodySize": 17469
+        },
+        {
+          "name": "/_next/static/chunks/1tn5tcibmmy5n.js",
+          "transferSize": 0,
+          "encodedBodySize": 1476
+        },
+        {
+          "name": "/_next/static/chunks/04sr0rixq3u8h.js",
+          "transferSize": 0,
+          "encodedBodySize": 1781
+        },
+        {
+          "name": "/_next/static/chunks/3dj8hk79ofqh9.js",
+          "transferSize": 0,
+          "encodedBodySize": 1718
+        },
+        {
+          "name": "/_next/static/chunks/3kmgtwidx5o2j.js",
+          "transferSize": 0,
+          "encodedBodySize": 8446
+        },
+        {
+          "name": "/_next/static/chunks/12g776imwjw5l.js",
+          "transferSize": 0,
+          "encodedBodySize": 126331
+        },
+        {
+          "name": "/fonts/fonts.css",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/assets/backgrounds/background.webp",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/unifrakturmaguntia-60bb223e3768.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-9360d59353c2.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/cormorantgaramond-3ed39130134b.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-2ef993089b51.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/fonts/notoserifsc-382034ea4af8.woff2",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/assets/variants/swords-03/standard.webp",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/assets/decorations/reading-decoration.webp",
+          "transferSize": 300,
+          "encodedBodySize": 0
+        },
+        {
+          "name": "/",
+          "transferSize": 474,
+          "encodedBodySize": 174
+        },
+        {
+          "name": "/reading",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 496,
+          "encodedBodySize": 196
+        },
+        {
+          "name": "/history",
+          "transferSize": 492,
+          "encodedBodySize": 192
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 494,
+          "encodedBodySize": 194
+        },
+        {
+          "name": "/settings",
+          "transferSize": 493,
+          "encodedBodySize": 193
+        },
+        {
+          "name": "/encyclopedia/swords-03",
+          "transferSize": 534,
+          "encodedBodySize": 234
+        },
+        {
+          "name": "/",
+          "transferSize": 1443,
+          "encodedBodySize": 1143
+        },
+        {
+          "name": "/reading",
+          "transferSize": 1490,
+          "encodedBodySize": 1190
+        },
+        {
+          "name": "/encyclopedia",
+          "transferSize": 1519,
+          "encodedBodySize": 1219
+        },
+        {
+          "name": "/history",
+          "transferSize": 1492,
+          "encodedBodySize": 1192
+        },
+        {
+          "name": "/_next/static/chunks/0zjf5hl2t0g3x.js",
+          "transferSize": 0,
+          "encodedBodySize": 6460
+        },
+        {
+          "name": "/favorites",
+          "transferSize": 1525,
+          "encodedBodySize": 1225
+        },
+        {
+          "name": "/_next/static/chunks/0_n2u6flim0lr.js",
+          "transferSize": 0,
+          "encodedBodySize": 3390
+        },
+        {
+          "name": "/settings",
+          "transferSize": 1494,
+          "encodedBodySize": 1194
+        },
+        {
+          "name": "/_next/static/chunks/3jmbxm_3y7_xj.js",
+          "transferSize": 0,
+          "encodedBodySize": 5355
+        },
+        {
+          "name": "/encyclopedia/swords-03",
+          "transferSize": 1063,
+          "encodedBodySize": 763
+        },
+        {
+          "name": "/_next/static/chunks/2vsuag62frbg6.js",
+          "transferSize": 0,
+          "encodedBodySize": 5582
+        },
+        {
+          "name": "/_next/static/chunks/1xqx338h87coo.js",
+          "transferSize": 0,
+          "encodedBodySize": 3221
+        },
+        {
+          "name": "/encyclopedia/swords-03",
+          "transferSize": 517,
+          "encodedBodySize": 217
+        }
+      ]
+    }
+  ],
+  "build": {
+    "directory": ".next/static",
+    "allRoutes": true,
+    "jsBytes": 1205516,
+    "jsGzipBytes": 386763,
+    "cssBytes": 63458,
+    "cssGzipBytes": 14817
+  }
+}

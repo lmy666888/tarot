@@ -1,0 +1,4062 @@
+[
+  {
+    "id": "swords-01",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 1,
+    "name": {
+      "en": "Ace of Swords",
+      "zh": "宝剑一"
+    },
+    "imagePath": "/assets/variants/swords-01/standard.webp",
+    "element": "Air",
+    "story": {
+      "en": "A hand emerges from a cloud and raises a sword through a crown. Mountains sit far below the blade, while branches hang from the crown. No human opponent appears. The scene concentrates attention on the force of a single idea: something can become clear before its consequences are understood.",
+      "zh": "一只手从云中伸出，举剑穿过王冠。群山远在剑下，枝叶垂挂在冠上，画面没有对手。场景把注意力集中在一个念头的力量上：我们可能先看清某件事，之后才明白这份清晰会带来什么后果。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Sword through a crown",
+          "zh": "剑尖穿过王冠"
+        },
+        "traditional": {
+          "en": "Waite associates this card with victory and overwhelming force.",
+          "zh": "韦特将此牌与胜利及强大的力量联系起来。"
+        },
+        "reflection": {
+          "en": "A convincing argument still needs an ethical purpose.",
+          "zh": "有说服力的论点仍需要合乎道德的目的。"
+        }
+      },
+      {
+        "image": {
+          "en": "Hand emerging from cloud",
+          "zh": "云中伸出的手"
+        },
+        "traditional": {
+          "en": "Waite explicitly describes the offered sword; the hand introduces the suit's power.",
+          "zh": "韦特明确描述了这把被举起的剑；这只手呈现了该花色的力量。"
+        },
+        "reflection": {
+          "en": "Treat insight as a tool to use carefully, rather than permission to dominate.",
+          "zh": "把洞见视为需要谨慎使用的工具，避免以此支配他人。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Clarity",
+          "zh": "清晰"
+        },
+        {
+          "en": "Discernment",
+          "zh": "辨别"
+        },
+        {
+          "en": "Decisiveness",
+          "zh": "果断"
+        }
+      ],
+      "general": {
+        "en": "A difficult issue may benefit from a precise definition and an honest conclusion.",
+        "zh": "棘手的问题可以通过准确界定与诚实结论变得清楚。"
+      },
+      "love": {
+        "en": "State your needs directly and distinguish what was said from what you assumed.",
+        "zh": "直接说出需求，分清对方说过的话和自己的推测。"
+      },
+      "career": {
+        "en": "A clear brief or well-supported proposal can cut through competing priorities.",
+        "zh": "清楚的任务说明或有依据的提案有助于厘清冲突的优先事项。"
+      },
+      "personalGrowth": {
+        "en": "Practice changing your mind when better evidence arrives.",
+        "zh": "练习在出现更好证据时修正观点。"
+      },
+      "advice": {
+        "en": "Write the central question in one sentence before choosing your next step.",
+        "zh": "采取下一步前，用一句话写出核心问题。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Confusion",
+          "zh": "混乱"
+        },
+        {
+          "en": "Harshness",
+          "zh": "尖刻"
+        },
+        {
+          "en": "Misjudgment",
+          "zh": "误判"
+        }
+      ],
+      "general": {
+        "en": "An apparently decisive answer may hide missing evidence or excessive certainty.",
+        "zh": "看似果断的答案可能掩盖证据不足或过度自信。"
+      },
+      "love": {
+        "en": "Sharp words can win the moment while weakening trust; revise the wording.",
+        "zh": "尖锐的话可能暂时占上风却损伤信任，试着调整表达。"
+      },
+      "career": {
+        "en": "Check whether a forceful recommendation actually addresses the client's problem.",
+        "zh": "检查强势的建议是否真正回应了客户的问题。"
+      },
+      "personalGrowth": {
+        "en": "Notice when being right becomes more important than understanding.",
+        "zh": "留意自己何时把正确看得比理解更重要。"
+      },
+      "advice": {
+        "en": "Verify the key fact and pause before sending the message.",
+        "zh": "核实关键事实，并在发送信息前停顿一下。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What fact would change my conclusion?",
+        "zh": "什么事实会改变我的结论？"
+      },
+      {
+        "en": "How can I speak clearly without cutting someone down?",
+        "zh": "如何清楚表达而不贬低他人？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/swords-01/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "clarity",
+      "truth",
+      "decisions"
+    ]
+  },
+  {
+    "id": "swords-02",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 2,
+    "name": {
+      "en": "Two of Swords",
+      "zh": "宝剑二"
+    },
+    "imagePath": "/assets/variants/swords-02/standard.webp",
+    "element": "Air",
+    "story": {
+      "en": "A blindfolded figure sits before the sea with two swords crossed over the chest. Rocks interrupt the water, and a thin moon hangs above. The balanced pose holds everything still. As a modern reflection, the image asks whether this quiet is a useful pause or a decision postponed too long.",
+      "zh": "蒙眼的人坐在海前，两把剑交叉于胸前。礁石散布水中，细月悬在上方。平衡的姿势使一切停住。从现代反思角度，这份安静提出疑问：它是有益的停顿，还是拖延过久的决定？"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Crossed balanced swords",
+          "zh": "交叉而平衡的双剑"
+        },
+        "traditional": {
+          "en": "Waite connects their balance with qualified concord and an armed equilibrium.",
+          "zh": "韦特将双剑的平衡与有条件的和谐、保持戒备的均衡相联系。"
+        },
+        "reflection": {
+          "en": "A truce can create room to think, provided it has a review point.",
+          "zh": "休战可以提供思考空间，但最好约定重新讨论的时间。"
+        }
+      },
+      {
+        "image": {
+          "en": "Blindfold",
+          "zh": "眼罩"
+        },
+        "traditional": {
+          "en": "Waite identifies the figure as blindfolded; he does not assign the modern avoidance meaning explicitly.",
+          "zh": "韦特指出人物蒙眼，但没有明确赋予现代的逃避含义。"
+        },
+        "reflection": {
+          "en": "Ask which information you need before you can choose responsibly.",
+          "zh": "思考负责任地选择前还需要哪些信息。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Stalemate",
+          "zh": "僵局"
+        },
+        {
+          "en": "Balance",
+          "zh": "平衡"
+        },
+        {
+          "en": "Deliberation",
+          "zh": "审慎考虑"
+        }
+      ],
+      "general": {
+        "en": "Two valid concerns may require a deliberate pause before a workable choice.",
+        "zh": "两个合理顾虑之间，可能需要审慎停顿才能找到可行选择。"
+      },
+      "love": {
+        "en": "A quiet agreement may conceal an undiscussed difference; make room for both voices.",
+        "zh": "表面的平静可能藏着未讨论的分歧，给双方表达空间。"
+      },
+      "career": {
+        "en": "Compare the actual tradeoffs between proposals instead of waiting for certainty.",
+        "zh": "比较方案的实际取舍，避免一直等待绝对确定。"
+      },
+      "personalGrowth": {
+        "en": "Learn to tolerate uncertainty without making indecision your permanent shelter.",
+        "zh": "学习容纳不确定，同时避免长期躲在犹豫之中。"
+      },
+      "advice": {
+        "en": "Set a decision date and list the information still missing.",
+        "zh": "设定决定日期，列出仍缺少的信息。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Avoidance",
+          "zh": "回避"
+        },
+        {
+          "en": "Overload",
+          "zh": "负荷过重"
+        },
+        {
+          "en": "Uneasy compromise",
+          "zh": "勉强妥协"
+        }
+      ],
+      "general": {
+        "en": "A stalled choice may now feel harder to contain; simplify its competing demands.",
+        "zh": "停滞的选择可能越来越难承受，先简化相互冲突的要求。"
+      },
+      "love": {
+        "en": "Agreeing outwardly while withholding your position can erode consent and trust.",
+        "zh": "表面同意却隐藏立场，会侵蚀真实意愿与信任。"
+      },
+      "career": {
+        "en": "Too many reviewers may obscure who owns the decision; clarify responsibility.",
+        "zh": "评审者太多可能模糊决策归属，需要明确责任人。"
+      },
+      "personalGrowth": {
+        "en": "Notice whether fear of disappointing others is preventing an honest preference.",
+        "zh": "留意自己是否因害怕让人失望而无法表达真实偏好。"
+      },
+      "advice": {
+        "en": "Choose one reversible step instead of resolving every uncertainty at once.",
+        "zh": "先选一个可调整的步骤，无须一次消除全部不确定。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What am I protecting by delaying this choice?",
+        "zh": "拖延这个选择时，我在保护什么？"
+      },
+      {
+        "en": "Which missing detail actually matters to the decision?",
+        "zh": "哪项缺失的信息真正影响决定？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/swords-02/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "decisions",
+      "balance",
+      "uncertainty"
+    ]
+  },
+  {
+    "id": "swords-03",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 3,
+    "name": {
+      "en": "Three of Swords",
+      "zh": "宝剑三"
+    },
+    "imagePath": "/assets/variants/swords-03/standard.webp",
+    "element": "Air",
+    "story": {
+      "en": "Three blades pierce a red heart beneath dark clouds and falling rain. There is no figure to explain whose pain this is, and no landscape to distract from it. The spare composition makes hurt visible. It offers a way to acknowledge a difficult truth without claiming that suffering defines the whole future.",
+      "zh": "三把剑刺穿红心，身后是阴云和落雨。画面没有人物说明这是谁的痛，也没有风景转移注意。简洁的构图让伤痛变得可见，使人能够承认艰难事实，同时记得痛苦并不定义整个未来。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Pierced heart",
+          "zh": "被刺穿的心"
+        },
+        "traditional": {
+          "en": "Waite connects the image with division, absence and rupture.",
+          "zh": "韦特将图像与分离、缺席及关系断裂相联系。"
+        },
+        "reflection": {
+          "en": "Naming the wound can be more useful than explaining it away.",
+          "zh": "说出伤口所在，可能比试图淡化它更有帮助。"
+        }
+      },
+      {
+        "image": {
+          "en": "Rain and clouds",
+          "zh": "雨与阴云"
+        },
+        "traditional": {
+          "en": "These are part of Waite's explicit visual description of the sorrowful scene.",
+          "zh": "雨和阴云是韦特对这一悲伤场景的明确描述。"
+        },
+        "reflection": {
+          "en": "Let an emotion be present without treating it as a permanent forecast.",
+          "zh": "允许情绪存在，而不把它当作永久的未来预告。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Heartache",
+          "zh": "心痛"
+        },
+        {
+          "en": "Separation",
+          "zh": "分离"
+        },
+        {
+          "en": "Honest grief",
+          "zh": "诚实面对悲伤"
+        }
+      ],
+      "general": {
+        "en": "A painful realization deserves attention rather than immediate positive reframing.",
+        "zh": "痛苦的领悟值得被认真看见，不必立即转成积极说法。"
+      },
+      "love": {
+        "en": "An honest conversation may reveal incompatible needs; listen before proposing repair.",
+        "zh": "坦诚交谈可能揭示不相容的需求，提出修复前先倾听。"
+      },
+      "career": {
+        "en": "Disappointing feedback or a rejected proposal can be examined without attacking your worth.",
+        "zh": "可以检视令人失望的反馈或被拒提案，无须否定自身价值。"
+      },
+      "personalGrowth": {
+        "en": "Differentiate the pain of an event from the story that you are unlovable or incapable.",
+        "zh": "分清事件带来的痛，与自己不值得被爱或没有能力的判断。"
+      },
+      "advice": {
+        "en": "Describe what hurt and identify one form of support you would welcome.",
+        "zh": "描述伤心之处，并找出一种你愿意接受的支持。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Lingering hurt",
+          "zh": "余痛"
+        },
+        {
+          "en": "Confusion",
+          "zh": "困惑"
+        },
+        {
+          "en": "Tentative repair",
+          "zh": "试探修复"
+        }
+      ],
+      "general": {
+        "en": "The event may have passed while its meaning remains unsettled; allow a slower reckoning.",
+        "zh": "事件可能已经过去，其意义却仍未理清，允许自己慢慢面对。"
+      },
+      "love": {
+        "en": "Forgiveness cannot replace accountability; specify what repair would require.",
+        "zh": "原谅不能代替责任，明确修复需要哪些行动。"
+      },
+      "career": {
+        "en": "Repeatedly replaying criticism may prevent useful revision; separate the actionable points.",
+        "zh": "反复回想批评可能妨碍修改，先提取可以行动的部分。"
+      },
+      "personalGrowth": {
+        "en": "You may be loosening an old painful interpretation without denying what happened.",
+        "zh": "你可以逐渐放下旧有的痛苦解释，同时承认事情发生过。"
+      },
+      "advice": {
+        "en": "Revisit the wound gently and choose whether conversation, distance or support is needed.",
+        "zh": "温和地重看伤处，判断自己需要交谈、距离还是支持。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What exactly was lost, and what remains intact?",
+        "zh": "具体失去了什么，又有哪些仍然完整？"
+      },
+      {
+        "en": "What would meaningful repair look like in action?",
+        "zh": "有意义的修复会体现在哪些行动中？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/swords-03/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "grief",
+      "truth",
+      "separation"
+    ]
+  },
+  {
+    "id": "swords-04",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 4,
+    "name": {
+      "en": "Four of Swords",
+      "zh": "宝剑四"
+    },
+    "imagePath": "/assets/variants/swords-04/standard.webp",
+    "element": "Air",
+    "story": {
+      "en": "A knight's carved figure lies with hands together inside a quiet sanctuary. Three swords hang above; a fourth lies horizontally below. A stained-glass window adds a scene of human encounter to the still room. The card's modern invitation is to step out of active struggle long enough to recover perspective.",
+      "zh": "骑士的雕像双手合拢，静卧于安静的圣所。三剑悬在上方，第四剑横置下方。彩色玻璃窗为静室添入人与人相遇的画面。这张牌在现代反思中邀请我们暂离争斗，让视角重新清楚。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Reclining effigy",
+          "zh": "平卧的雕像"
+        },
+        "traditional": {
+          "en": "Waite identifies a knight's tomb effigy and associates the card with retreat and solitude.",
+          "zh": "韦特将其认作骑士墓上的雕像，并把此牌与退隐和独处相连。"
+        },
+        "reflection": {
+          "en": "Rest can be intentional rather than a failure of commitment.",
+          "zh": "休息可以是有意识的选择，并不代表缺乏投入。"
+        }
+      },
+      {
+        "image": {
+          "en": "Three hanging swords and one horizontal sword",
+          "zh": "三把悬剑与一把横剑"
+        },
+        "traditional": {
+          "en": "The weapons remain present in the RWS scene even during repose.",
+          "zh": "在韦特史密斯牌的静卧场景中，武器依然存在。"
+        },
+        "reflection": {
+          "en": "Set responsibilities aside deliberately; you can return with a clearer plan.",
+          "zh": "有意识地放下职责，之后再带着更清楚的计划回来。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Rest",
+          "zh": "休息"
+        },
+        {
+          "en": "Retreat",
+          "zh": "暂退"
+        },
+        {
+          "en": "Reflection",
+          "zh": "反思"
+        }
+      ],
+      "general": {
+        "en": "A purposeful interval can help you regain perspective before another demanding phase.",
+        "zh": "有意识的间歇能帮助你在下个繁忙阶段前重获视角。"
+      },
+      "love": {
+        "en": "Request quiet time clearly so a partner does not have to interpret your silence.",
+        "zh": "清楚说明自己需要安静时间，避免让伴侣猜测沉默的意义。"
+      },
+      "career": {
+        "en": "Protect a block without meetings to review priorities and recover concentration.",
+        "zh": "留出不安排会议的时间，梳理优先事项并恢复专注。"
+      },
+      "personalGrowth": {
+        "en": "Explore who you are when you are not responding to everyone's demands.",
+        "zh": "探索当你不再回应所有人的要求时，自己是什么样的人。"
+      },
+      "advice": {
+        "en": "Schedule a bounded pause and decide when you will review the situation again.",
+        "zh": "安排有边界的休息，并约定重新检视情况的时间。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Restlessness",
+          "zh": "不安"
+        },
+        {
+          "en": "Premature return",
+          "zh": "过早回归"
+        },
+        {
+          "en": "Neglected rest",
+          "zh": "忽视休息"
+        }
+      ],
+      "general": {
+        "en": "You may be resuming activity before you have understood what exhausted you.",
+        "zh": "你可能还未理解疲惫的原因，就已重新忙碌。"
+      },
+      "love": {
+        "en": "Withdrawal without explanation can feel like disconnection; communicate your limits.",
+        "zh": "没有说明的退开可能让人感到疏离，表达自己的界限。"
+      },
+      "career": {
+        "en": "A pause filled with notifications may provide little relief; protect actual focus time.",
+        "zh": "充满通知的休息很难带来舒缓，需要保护真正的专注时间。"
+      },
+      "personalGrowth": {
+        "en": "Observe whether stillness brings discomfort because you equate worth with output.",
+        "zh": "留意安静是否因你把价值等同于产出而令人不舒服。"
+      },
+      "advice": {
+        "en": "Remove one avoidable demand before adding another task to your return plan.",
+        "zh": "重新投入前，先减少一项可以避免的要求。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What would real rest require me to stop doing?",
+        "zh": "真正的休息需要我停止做什么？"
+      },
+      {
+        "en": "How will I know I am ready to re-engage?",
+        "zh": "我如何判断自己已准备好重新投入？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/swords-04/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "rest",
+      "boundaries",
+      "reflection"
+    ]
+  },
+  {
+    "id": "swords-05",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 5,
+    "name": {
+      "en": "Five of Swords",
+      "zh": "宝剑五"
+    },
+    "imagePath": "/assets/variants/swords-05/standard.webp",
+    "element": "Air",
+    "story": {
+      "en": "One figure gathers swords while two others turn away toward the water. More blades lie on the ground, and torn clouds cut across the sky. Someone holds the field, but companionship has drained from it. The image invites a close look at the human cost of calling an argument a victory.",
+      "zh": "一人收拢宝剑，另外两人转身走向水边。地上还有剑，破碎的云横过天空。有人占住了场地，同伴却离散了。画面邀请我们仔细看看：当一场争执被称作胜利时，人际关系为它付出了什么代价。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Gathered and discarded swords",
+          "zh": "收拢与丢弃的剑"
+        },
+        "traditional": {
+          "en": "Waite describes a victor holding the field but assigns meanings of loss and dishonour.",
+          "zh": "韦特描述胜者占据场地，却赋予此牌损失与失去体面的含义。"
+        },
+        "reflection": {
+          "en": "Possessing the argument does not necessarily preserve what mattered.",
+          "zh": "占有论点上的优势，未必保住真正重要的事。"
+        }
+      },
+      {
+        "image": {
+          "en": "Two retreating figures",
+          "zh": "两位离去者"
+        },
+        "traditional": {
+          "en": "Their dejection is explicit in Waite's description.",
+          "zh": "韦特明确描述了离去者的沮丧。"
+        },
+        "reflection": {
+          "en": "Consider whose withdrawal is being mistaken for agreement.",
+          "zh": "思考是否把别人的退出误当成了认同。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Costly victory",
+          "zh": "代价高昂的胜利"
+        },
+        {
+          "en": "Conflict",
+          "zh": "冲突"
+        },
+        {
+          "en": "Alienation",
+          "zh": "疏离"
+        }
+      ],
+      "general": {
+        "en": "A competitive exchange may leave everyone with less trust, even if one person prevails.",
+        "zh": "竞争性的交锋即使分出胜负，也可能让所有人的信任减少。"
+      },
+      "love": {
+        "en": "Look at contempt or point-scoring in disagreements before pursuing another admission.",
+        "zh": "在要求对方再次认错前，先检视争执中的轻蔑或计分心态。"
+      },
+      "career": {
+        "en": "A negotiation that humiliates colleagues may undermine the next collaboration.",
+        "zh": "使同事难堪的谈判可能损害下一次合作。"
+      },
+      "personalGrowth": {
+        "en": "Notice how you respond when someone refuses to keep competing.",
+        "zh": "留意当别人拒绝继续竞争时，你会如何反应。"
+      },
+      "advice": {
+        "en": "Define what a fair outcome would preserve for every participant.",
+        "zh": "明确公平的结果应为每位参与者保留什么。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Unresolved resentment",
+          "zh": "未解怨怼"
+        },
+        {
+          "en": "Reckoning",
+          "zh": "清算代价"
+        },
+        {
+          "en": "Repair attempt",
+          "zh": "尝试修复"
+        }
+      ],
+      "general": {
+        "en": "A conflict's aftermath may demand accountability before cooperation can resume.",
+        "zh": "冲突后的局面可能需要先承担责任，才能恢复合作。"
+      },
+      "love": {
+        "en": "An apology is stronger when it names a specific hurt and changes the pattern.",
+        "zh": "道歉若能指出具体伤害并改变模式，会更有分量。"
+      },
+      "career": {
+        "en": "Reopening a dispute without a shared process can restart the same power struggle.",
+        "zh": "没有共同程序就重启争议，可能再次陷入相同的权力角力。"
+      },
+      "personalGrowth": {
+        "en": "Release the need to make the other person lose before you can feel secure.",
+        "zh": "练习放下必须让别人输，自己才能安心的需求。"
+      },
+      "advice": {
+        "en": "Choose a clear boundary or a concrete repair, rather than another round of blame.",
+        "zh": "选择明确界限或具体修复，避免又一轮相互指责。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What would I lose by winning this way?",
+        "zh": "如果以这种方式获胜，我会失去什么？"
+      },
+      {
+        "en": "What responsibility is mine even if the other person also caused harm?",
+        "zh": "即使对方也造成伤害，哪些责任仍属于我？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/swords-05/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "conflict",
+      "accountability",
+      "repair"
+    ]
+  },
+  {
+    "id": "swords-06",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 6,
+    "name": {
+      "en": "Six of Swords",
+      "zh": "宝剑六"
+    },
+    "imagePath": "/assets/variants/swords-06/standard.webp",
+    "element": "Air",
+    "story": {
+      "en": "A boat carries a cloaked adult and a child across water while a standing guide pushes it forward. Six swords travel upright with them. The farther bank remains ahead, and the passengers do not face the viewer. The movement suggests a passage in which burdens accompany people rather than vanishing at departure.",
+      "zh": "船夫撑船，载着披斗篷的大人与孩子渡水。六把剑竖在船中，一起同行。对岸还在前方，乘客背向观者。这样的移动呈现了一段过渡：出发并不让负担立即消失，人可能需要带着它们继续前进。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Boat and guide",
+          "zh": "渡船与船夫"
+        },
+        "traditional": {
+          "en": "Waite describes a ferryman taking passengers to the farther shore and associates it with a route or journey.",
+          "zh": "韦特描述船夫载客前往对岸，将此牌与路径及旅程相连。"
+        },
+        "reflection": {
+          "en": "Accepting practical assistance can make a transition more manageable.",
+          "zh": "接受实际帮助能让过渡更容易应对。"
+        }
+      },
+      {
+        "image": {
+          "en": "Six swords carried in the boat",
+          "zh": "船中携带的六把剑"
+        },
+        "traditional": {
+          "en": "The swords visibly accompany the passengers; Waite does not explicitly call them emotional baggage.",
+          "zh": "剑在画面中伴随乘客，韦特没有明确称它们为情绪包袱。"
+        },
+        "reflection": {
+          "en": "A new setting may help while some concerns still require attention.",
+          "zh": "新环境可以带来帮助，同时部分顾虑仍需处理。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Transition",
+          "zh": "过渡"
+        },
+        {
+          "en": "Passage",
+          "zh": "渡越"
+        },
+        {
+          "en": "Assistance",
+          "zh": "协助"
+        }
+      ],
+      "general": {
+        "en": "A gradual move toward a calmer situation can matter even before you feel settled.",
+        "zh": "即使尚未安定，逐渐走向较平静的处境也有意义。"
+      },
+      "love": {
+        "en": "Consider what a more peaceful pattern together would require, including outside support.",
+        "zh": "思考建立更平和的相处模式需要什么，包括外部支持。"
+      },
+      "career": {
+        "en": "A handover or change of role needs a route, a guide and realistic expectations.",
+        "zh": "交接或转岗需要路径、引导者和切实的预期。"
+      },
+      "personalGrowth": {
+        "en": "You can carry a difficult history without allowing it to choose your destination.",
+        "zh": "你可以带着艰难经历前行，而不让它决定目的地。"
+      },
+      "advice": {
+        "en": "Identify the next practical crossing instead of demanding instant emotional closure.",
+        "zh": "找出下一步实际的过渡行动，无须要求情绪立即画上句号。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Resistance to change",
+          "zh": "抗拒变化"
+        },
+        {
+          "en": "Unfinished passage",
+          "zh": "未完过渡"
+        },
+        {
+          "en": "Disclosure",
+          "zh": "坦露"
+        }
+      ],
+      "general": {
+        "en": "A transition may be stalled by unfinished arrangements or reluctance to leave the familiar.",
+        "zh": "尚未完成的安排或对熟悉事物的留恋，可能使过渡停滞。"
+      },
+      "love": {
+        "en": "Unspoken concerns can travel into a new chapter; bring them into a calm discussion.",
+        "zh": "未说出的顾虑可能被带入新阶段，可以平静地谈开。"
+      },
+      "career": {
+        "en": "Check what knowledge or responsibilities were left behind in a rushed handover.",
+        "zh": "检查仓促交接遗漏了哪些知识或职责。"
+      },
+      "personalGrowth": {
+        "en": "Ask whether returning to an old situation restores safety or merely familiarity.",
+        "zh": "思考重返旧处境带来的是安全，还是仅仅熟悉。"
+      },
+      "advice": {
+        "en": "Resolve one outstanding detail and ask for the support needed to proceed.",
+        "zh": "处理一个待定细节，并请求继续前进所需的帮助。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What am I taking with me that still needs care?",
+        "zh": "有哪些需要照顾的问题仍与我同行？"
+      },
+      {
+        "en": "Who can help me make the next part of this passage?",
+        "zh": "谁能帮助我走过下一段过渡？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/swords-06/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "transition",
+      "support",
+      "change"
+    ]
+  },
+  {
+    "id": "swords-07",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 7,
+    "name": {
+      "en": "Seven of Swords",
+      "zh": "宝剑七"
+    },
+    "imagePath": "/assets/variants/swords-07/standard.webp",
+    "element": "Air",
+    "story": {
+      "en": "A figure carries five swords away from a camp while glancing backward. Two swords remain planted in the ground. The awkward armful and turned head make the action feel unfinished. Waite himself gives this scene an uncertain interpretation; a modern reader can explore strategy, selective disclosure and the limits of acting alone.",
+      "zh": "一人抱着五把剑离开营地，一边回头张望。两把剑仍插在地上。别扭的抱法与回望的姿态，让行动显得尚未完成。韦特本人也认为此景意义不定；现代读者可以借它思考策略、选择性披露及独自行动的局限。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Five swords carried away",
+          "zh": "被带走的五把剑"
+        },
+        "traditional": {
+          "en": "Waite connects the uncertain scene with plans and attempts, not only with deception.",
+          "zh": "韦特将意义不定的场景与计划和尝试相连，而不仅是欺骗。"
+        },
+        "reflection": {
+          "en": "A clever workaround needs a clear account of its consequences.",
+          "zh": "巧妙的变通办法也需要交代其后果。"
+        }
+      },
+      {
+        "image": {
+          "en": "Two swords left behind",
+          "zh": "留下的两把剑"
+        },
+        "traditional": {
+          "en": "Waite explicitly notes that two weapons remain near the camp.",
+          "zh": "韦特明确指出营地附近仍留着两把武器。"
+        },
+        "reflection": {
+          "en": "Ask which part of a plan has been neglected or cannot be carried alone.",
+          "zh": "思考计划中哪一部分被忽略，或无法靠一人承担。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Strategy",
+          "zh": "策略"
+        },
+        {
+          "en": "Discretion",
+          "zh": "谨慎披露"
+        },
+        {
+          "en": "Independent action",
+          "zh": "独立行动"
+        }
+      ],
+      "general": {
+        "en": "An indirect approach may be useful, but examine the difference between privacy and evasion.",
+        "zh": "间接方法可能有用，但需检视隐私与逃避之间的区别。"
+      },
+      "love": {
+        "en": "Consider whether withholding information protects a reasonable boundary or undermines trust.",
+        "zh": "思考保留信息是在保护合理界限，还是在损伤信任。"
+      },
+      "career": {
+        "en": "A workaround should respect agreements and leave enough documentation for colleagues.",
+        "zh": "变通做法应尊重约定，并为同事留下足够记录。"
+      },
+      "personalGrowth": {
+        "en": "Notice when self-reliance prevents you from seeking helpful counsel.",
+        "zh": "留意自力更生何时阻止你寻求有益建议。"
+      },
+      "advice": {
+        "en": "Test the plan against both its effectiveness and its honesty.",
+        "zh": "同时从有效性与诚实性两方面检验计划。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Exposure",
+          "zh": "显露"
+        },
+        {
+          "en": "Counsel",
+          "zh": "建议"
+        },
+        {
+          "en": "Self-deception",
+          "zh": "自欺"
+        }
+      ],
+      "general": {
+        "en": "A concealed assumption may need examination before the plan becomes more tangled.",
+        "zh": "计划变得更纠结前，可能需要检视一个隐藏的假设。"
+      },
+      "love": {
+        "en": "Clear up a misleading impression rather than adding explanations that obscure it.",
+        "zh": "澄清误导印象，避免不断增加使事情更模糊的解释。"
+      },
+      "career": {
+        "en": "Invite a trusted review of shortcuts that have become difficult to defend.",
+        "zh": "请可信赖的人复查那些越来越难以说明的捷径。"
+      },
+      "personalGrowth": {
+        "en": "Admitting a flawed tactic can restore agency without turning the error into your identity.",
+        "zh": "承认策略有误能恢复主动性，无须把错误当作自己的全部。"
+      },
+      "advice": {
+        "en": "Ask for specific advice and correct the record where needed.",
+        "zh": "寻求具体建议，并在需要时更正记录。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What would I be comfortable explaining openly about this plan?",
+        "zh": "关于这个计划，哪些部分我愿意公开说明？"
+      },
+      {
+        "en": "Which missing piece would another person notice immediately?",
+        "zh": "哪块缺漏会被旁人立刻看见？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/swords-07/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "strategy",
+      "honesty",
+      "privacy"
+    ]
+  },
+  {
+    "id": "swords-08",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 8,
+    "name": {
+      "en": "Eight of Swords",
+      "zh": "宝剑八"
+    },
+    "imagePath": "/assets/variants/swords-08/standard.webp",
+    "element": "Air",
+    "story": {
+      "en": "A bound, blindfolded figure stands among eight swords on wet ground. A distant settlement rises behind, while the arrangement of blades leaves visible space around the person. Waite describes a temporary confinement. For reflection, the scene holds both real restriction and the possibility that a fuller view could reveal a usable next step.",
+      "zh": "被绑缚、蒙住眼睛的人站在八把剑之间，脚下地面湿润。远方有城堡，剑阵在人旁留有可见空间。韦特称这为暂时的禁锢。用来反思时，画面既承认真实限制，也提示看得更全面后也许能找到可行的一步。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Bonds and blindfold",
+          "zh": "绳索与眼罩"
+        },
+        "traditional": {
+          "en": "Waite describes restraint while emphasizing that the confinement is temporary.",
+          "zh": "韦特描述束缚，同时强调禁锢是暂时的。"
+        },
+        "reflection": {
+          "en": "Recognize limits without assuming they will last forever.",
+          "zh": "承认限制，同时避免假设它们永远不变。"
+        }
+      },
+      {
+        "image": {
+          "en": "Space between the swords",
+          "zh": "剑之间的空间"
+        },
+        "traditional": {
+          "en": "The RWS arrangement does not make a continuous wall; this is a visual observation.",
+          "zh": "韦特史密斯牌上的剑没有组成连续围墙，这是画面观察。"
+        },
+        "reflection": {
+          "en": "Ask for help assessing options that are difficult to see from inside a problem.",
+          "zh": "身处问题内部难以看清选项时，可以请求帮助评估。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Restriction",
+          "zh": "限制"
+        },
+        {
+          "en": "Limited perspective",
+          "zh": "视角受限"
+        },
+        {
+          "en": "Constrained choice",
+          "zh": "受限选择"
+        }
+      ],
+      "general": {
+        "en": "A narrow set of perceived options may combine external barriers with untested assumptions.",
+        "zh": "感觉选择很少时，原因可能同时包括外部阻碍与未经检验的假设。"
+      },
+      "love": {
+        "en": "Notice whether you can express disagreement safely and freely in the relationship.",
+        "zh": "留意在关系中能否安全、自由地表达不同意见。"
+      },
+      "career": {
+        "en": "Clarify which rules are fixed and which processes can be questioned or changed.",
+        "zh": "分清哪些规则固定，哪些流程可以质疑或调整。"
+      },
+      "personalGrowth": {
+        "en": "Replace global statements about helplessness with a precise description of the obstacle.",
+        "zh": "用对具体障碍的描述，代替对自己完全无能为力的笼统判断。"
+      },
+      "advice": {
+        "en": "Name one real constraint and one option you have not yet investigated.",
+        "zh": "说出一项真实限制，以及一个尚未调查的选择。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Emerging agency",
+          "zh": "恢复主动"
+        },
+        {
+          "en": "Persistent fear",
+          "zh": "持续恐惧"
+        },
+        {
+          "en": "Reassessment",
+          "zh": "重新评估"
+        }
+      ],
+      "general": {
+        "en": "An old limitation may be loosening, though acting differently can still feel unfamiliar.",
+        "zh": "旧有限制可能正在松动，但改变行动仍会让人感到陌生。"
+      },
+      "love": {
+        "en": "Small, respected boundaries can show whether a relationship has room for your autonomy.",
+        "zh": "小而受尊重的界限，可以显示关系是否容得下你的自主性。"
+      },
+      "career": {
+        "en": "A revised process may open options; verify it rather than relying on old instructions.",
+        "zh": "流程调整可能带来新选项，应核实情况，避免只依据旧指示。"
+      },
+      "personalGrowth": {
+        "en": "Question a restrictive belief without blaming yourself for the circumstances that shaped it.",
+        "zh": "质疑限制性的信念，同时不因塑造它的处境责怪自己。"
+      },
+      "advice": {
+        "en": "Try a safe, manageable experiment that tests whether the barrier still applies.",
+        "zh": "做一个安全、可承担的小尝试，检验障碍是否仍然存在。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Which obstacle is observable, and which is an assumption?",
+        "zh": "哪些障碍可以观察到，哪些只是推测？"
+      },
+      {
+        "en": "What support would increase my room to choose?",
+        "zh": "什么支持能增加我的选择空间？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/swords-08/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "agency",
+      "constraints",
+      "perspective"
+    ]
+  },
+  {
+    "id": "swords-09",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 9,
+    "name": {
+      "en": "Nine of Swords",
+      "zh": "宝剑九"
+    },
+    "imagePath": "/assets/variants/swords-09/standard.webp",
+    "element": "Air",
+    "story": {
+      "en": "A person sits upright in bed with the face covered by both hands. Nine swords hang across the dark background, while a patterned blanket covers the lower body. Nothing in the room tells us what has happened. The image brings attention to private distress and the stories that grow powerful when carried alone.",
+      "zh": "一人坐起床上，双手遮住脸。九把剑横列于黑暗背景，带图案的被子盖住下半身。房内没有细节说明发生了什么。画面让我们关注独自承受的苦恼，以及那些在孤身承担时变得格外强大的故事。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Figure covering the face",
+          "zh": "掩面的坐者"
+        },
+        "traditional": {
+          "en": "Waite describes lamentation and desolation; these are historical meanings, not a diagnosis.",
+          "zh": "韦特描述哀伤与孤寂；这些是历史牌义，并非诊断。"
+        },
+        "reflection": {
+          "en": "Distress deserves compassionate attention even when its cause is unclear.",
+          "zh": "即使原因不明，苦恼也值得温和对待。"
+        }
+      },
+      {
+        "image": {
+          "en": "Nine swords against darkness",
+          "zh": "黑暗中的九把剑"
+        },
+        "traditional": {
+          "en": "The blades occupy the background rather than visibly striking the person.",
+          "zh": "剑位于背景，并未在画面中刺向人物。"
+        },
+        "reflection": {
+          "en": "Separate an alarming thought from evidence that its feared event has occurred.",
+          "zh": "分清令人惊慌的念头与所担忧事件已经发生的证据。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Worry",
+          "zh": "忧虑"
+        },
+        {
+          "en": "Rumination",
+          "zh": "反复思虑"
+        },
+        {
+          "en": "Vulnerability",
+          "zh": "脆弱"
+        }
+      ],
+      "general": {
+        "en": "Private fears may be filling more space than the evidence supports.",
+        "zh": "私下的恐惧可能占据了超过现有证据所支持的空间。"
+      },
+      "love": {
+        "en": "Share the concern in your own words instead of assuming a partner knows its intensity.",
+        "zh": "用自己的话说出顾虑，避免假设伴侣知道你有多难受。"
+      },
+      "career": {
+        "en": "A mistake can feel larger in isolation; check its actual impact with an appropriate colleague.",
+        "zh": "独自面对时错误可能显得更大，可向合适的同事核实实际影响。"
+      },
+      "personalGrowth": {
+        "en": "Practice recognizing a worried prediction as a thought rather than a settled fact.",
+        "zh": "练习把担忧的预想认作一个念头，而不是确定事实。"
+      },
+      "advice": {
+        "en": "Write down what you know, what you fear and who you could talk to.",
+        "zh": "写下已知事实、担心的事，以及可以交谈的人。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Named fear",
+          "zh": "说出的恐惧"
+        },
+        {
+          "en": "Shame",
+          "zh": "羞愧"
+        },
+        {
+          "en": "Seeking support",
+          "zh": "寻求支持"
+        }
+      ],
+      "general": {
+        "en": "The burden may be becoming speakable, or shame may still be keeping it private.",
+        "zh": "负担可能开始能够被说出，也可能仍因羞愧而被隐藏。"
+      },
+      "love": {
+        "en": "Ask for listening before reassurance if repeated soothing has not addressed the concern.",
+        "zh": "如果反复安慰仍未触及顾虑，可先请求倾听而非保证。"
+      },
+      "career": {
+        "en": "Correct a concrete error through the usual process instead of endlessly rehearsing blame.",
+        "zh": "通过正常流程修正具体错误，避免无休止地反复责备。"
+      },
+      "personalGrowth": {
+        "en": "Allow another perspective without demanding that you instantly stop feeling afraid.",
+        "zh": "接纳另一种视角，同时不要求自己立刻停止害怕。"
+      },
+      "advice": {
+        "en": "Choose one trusted person or appropriate support channel and describe the difficulty plainly.",
+        "zh": "选择一位可信赖的人或合适的支持渠道，直接说明困难。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What do I know, as distinct from what I dread?",
+        "zh": "哪些是我知道的，哪些是我害怕的？"
+      },
+      {
+        "en": "What would make this burden easier to share?",
+        "zh": "怎样能让这份负担更容易被分享？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/swords-09/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "worry",
+      "support",
+      "self-compassion"
+    ]
+  },
+  {
+    "id": "swords-10",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 10,
+    "name": {
+      "en": "Ten of Swords",
+      "zh": "宝剑十"
+    },
+    "imagePath": "/assets/variants/swords-10/standard.webp",
+    "element": "Air",
+    "story": {
+      "en": "A motionless figure lies face down with ten swords in the back. A dark sky stretches above, but a strip of yellow light marks the far horizon beyond the water. The scene is stark and final. Waite explicitly warns against treating it as especially about violent death; reflection can instead explore exhaustion and endings.",
+      "zh": "一人俯卧不动，十把剑插在背上。上方天空昏暗，水的远方却有一道黄色天光。场景鲜明而带终结感。韦特明确指出不应特别把此牌理解为暴力死亡；反思时可以转向耗尽与结束。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Ten swords in the fallen figure",
+          "zh": "倒地人物背上的十把剑"
+        },
+        "traditional": {
+          "en": "Waite associates the design with pain and desolation, not a special prediction of violent death.",
+          "zh": "韦特将图像与痛苦和孤寂相连，而非特别预告暴力死亡。"
+        },
+        "reflection": {
+          "en": "Recognize when continuing the same struggle only deepens exhaustion.",
+          "zh": "辨认何时继续同样的挣扎只会加深耗尽。"
+        }
+      },
+      {
+        "image": {
+          "en": "Light along the horizon",
+          "zh": "地平线上的光"
+        },
+        "traditional": {
+          "en": "The bright horizon is visible in the RWS art; Waite does not explicitly promise renewal from it.",
+          "zh": "韦特史密斯图像中可见明亮地平线，韦特没有据此明确承诺新生。"
+        },
+        "reflection": {
+          "en": "An ending can leave open a next chapter without making the current pain trivial.",
+          "zh": "结束可以留下下一章的空间，同时不轻视当下的痛。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Ending",
+          "zh": "结束"
+        },
+        {
+          "en": "Exhaustion",
+          "zh": "耗尽"
+        },
+        {
+          "en": "Acceptance",
+          "zh": "接受"
+        }
+      ],
+      "general": {
+        "en": "A pattern may have reached the point where acknowledging its end is more useful than forcing it onward.",
+        "zh": "一种模式可能已走到承认结束比强行延续更有用的阶段。"
+      },
+      "love": {
+        "en": "Acknowledge what a relationship or conflict can no longer sustain before discussing next steps.",
+        "zh": "讨论下一步前，承认关系或冲突已无法继续承载什么。"
+      },
+      "career": {
+        "en": "Close an unworkable project responsibly and preserve what the team has learned.",
+        "zh": "负责任地结束不可行的项目，并保留团队所得经验。"
+      },
+      "personalGrowth": {
+        "en": "An experience can end without becoming the final verdict on your identity.",
+        "zh": "一种经历可以结束，却无须成为对你身份的最终定论。"
+      },
+      "advice": {
+        "en": "Stop adding effort to a closed route and arrange practical care for the aftermath.",
+        "zh": "停止向已封闭的道路投入更多力气，并安排后续的实际照顾。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Tentative recovery",
+          "zh": "初步恢复"
+        },
+        {
+          "en": "Resisted ending",
+          "zh": "抗拒结束"
+        },
+        {
+          "en": "Fragile relief",
+          "zh": "脆弱的缓解"
+        }
+      ],
+      "general": {
+        "en": "There may be room to recover, but an ending can remain difficult to accept.",
+        "zh": "可能已经有恢复空间，但接受结束仍会艰难。"
+      },
+      "love": {
+        "en": "Reopening contact needs changed conditions rather than fear of finality alone.",
+        "zh": "重新联系需要条件有所改变，而不仅是害怕彻底结束。"
+      },
+      "career": {
+        "en": "A temporary reprieve is a chance to revise the system that produced the breakdown.",
+        "zh": "暂时喘息提供了修改导致崩溃之系统的机会。"
+      },
+      "personalGrowth": {
+        "en": "Notice small returns of agency without demanding an immediate transformation.",
+        "zh": "留意主动性的小幅回归，无须要求立刻彻底转变。"
+      },
+      "advice": {
+        "en": "Identify what must stay finished and what can be rebuilt on different terms.",
+        "zh": "分清哪些事需要保持结束，哪些可以在不同条件下重建。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What am I trying to continue after it has already ended?",
+        "zh": "有什么已经结束，我却仍试图延续？"
+      },
+      {
+        "en": "What practical support would make the next day more manageable?",
+        "zh": "什么实际支持能让下一天更容易度过？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/swords-10/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "endings",
+      "acceptance",
+      "recovery"
+    ]
+  },
+  {
+    "id": "swords-11",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 11,
+    "name": {
+      "en": "Page of Swords",
+      "zh": "宝剑侍从"
+    },
+    "imagePath": "/assets/variants/swords-11/standard.webp",
+    "element": "Air",
+    "story": {
+      "en": "A young figure stands on uneven ground, gripping a raised sword while looking to the side. Wind stirs the hair and clouds gather behind; birds move across the sky. The body faces one way and the attention another. This is a scene of alert observation, with questions arriving before experience has fully settled.",
+      "zh": "年轻人站在起伏地面上，握着举起的剑，目光转向一旁。风吹动头发，云团聚集，飞鸟划过天空。身体与注意力朝向不同方向。这是警觉观察的场景：问题已出现，经验却仍在形成之中。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Raised sword and sideways glance",
+          "zh": "举剑与侧望"
+        },
+        "traditional": {
+          "en": "Waite emphasizes vigilance, examination and watching for an expected opponent.",
+          "zh": "韦特强调警戒、检查，以及留意预想中的对手。"
+        },
+        "reflection": {
+          "en": "Curiosity is stronger when it checks a claim before reacting.",
+          "zh": "好奇心在反应前核查说法，会更有力量。"
+        }
+      },
+      {
+        "image": {
+          "en": "Wind-blown hair and clouds",
+          "zh": "风中的头发与云"
+        },
+        "traditional": {
+          "en": "Waite notes the rugged setting and wildly arranged clouds.",
+          "zh": "韦特指出崎岖环境与凌乱的云。"
+        },
+        "reflection": {
+          "en": "A stimulating environment may demand steadiness as well as quick thinking.",
+          "zh": "充满刺激的环境既需要反应敏捷，也需要稳定。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Curiosity",
+          "zh": "好奇"
+        },
+        {
+          "en": "Vigilance",
+          "zh": "警觉"
+        },
+        {
+          "en": "Learning",
+          "zh": "学习"
+        }
+      ],
+      "general": {
+        "en": "A new question deserves investigation before it becomes a confident conclusion.",
+        "zh": "一个新问题值得调查，无须立刻把它变成自信的结论。"
+      },
+      "love": {
+        "en": "Ask what a message means instead of building a theory from its tone alone.",
+        "zh": "询问信息的意思，避免仅凭语气建立一套解释。"
+      },
+      "career": {
+        "en": "Research, testing and careful questions can reveal gaps in a promising proposal.",
+        "zh": "研究、测试和细致提问能揭示看好方案中的缺漏。"
+      },
+      "personalGrowth": {
+        "en": "Develop the habit of distinguishing observation, inference and rumor.",
+        "zh": "培养区分观察、推断与传言的习惯。"
+      },
+      "advice": {
+        "en": "Gather a small set of reliable facts and formulate a better question.",
+        "zh": "收集少量可靠事实，并提出一个更好的问题。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Rumor",
+          "zh": "传言"
+        },
+        {
+          "en": "Defensiveness",
+          "zh": "防御心"
+        },
+        {
+          "en": "Unpreparedness",
+          "zh": "准备不足"
+        }
+      ],
+      "general": {
+        "en": "Alertness may have become suspicion, or information may be circulating before verification.",
+        "zh": "警觉可能变成猜疑，也可能有信息在核实前就已流传。"
+      },
+      "love": {
+        "en": "Checking someone's activity repeatedly can replace direct conversation without creating trust.",
+        "zh": "反复查看对方动态可能取代直接交谈，却无法建立信任。"
+      },
+      "career": {
+        "en": "Review sources before forwarding a warning or challenging a colleague's work.",
+        "zh": "转发警告或质疑同事工作前，先检查来源。"
+      },
+      "personalGrowth": {
+        "en": "Notice whether you collect information to learn or to confirm a threat you already expect.",
+        "zh": "留意收集信息是为了学习，还是为了证实早已预期的威胁。"
+      },
+      "advice": {
+        "en": "Pause the speculation and ask one neutral, answerable question.",
+        "zh": "暂停猜测，提出一个中性且能够回答的问题。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What have I directly observed, and what have I inferred?",
+        "zh": "哪些是我直接观察的，哪些是推断的？"
+      },
+      {
+        "en": "How can my next question invite understanding?",
+        "zh": "下一个问题如何能促进理解？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/swords-11/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "curiosity",
+      "communication",
+      "learning"
+    ]
+  },
+  {
+    "id": "swords-12",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 12,
+    "name": {
+      "en": "Knight of Swords",
+      "zh": "宝剑骑士"
+    },
+    "imagePath": "/assets/variants/swords-12/standard.webp",
+    "element": "Air",
+    "story": {
+      "en": "An armored rider drives a white horse forward, sword raised into a turbulent sky. Trees bend and the horse stretches into the charge. The composition leaves little room for hesitation. Waite sees both skill and conflict here; the modern question is whether the speed of a response serves the purpose it means to defend.",
+      "zh": "披甲骑士驱白马向前，举剑指向动荡天空。树木弯曲，马匹伸展着冲刺，构图几乎不留犹豫的空间。韦特在其中同时看见能力与冲突；现代反思的问题是：回应的速度是否服务于它想捍卫的目的。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Charging white horse",
+          "zh": "冲刺的白马"
+        },
+        "traditional": {
+          "en": "Waite describes a full-speed rider and connects the card with bravery, skill and opposition.",
+          "zh": "韦特描述全速前行的骑士，将此牌与勇气、能力及对抗相连。"
+        },
+        "reflection": {
+          "en": "Decisive action needs a destination and awareness of others in its path.",
+          "zh": "果断行动需要目标，也需要顾及沿途的他人。"
+        }
+      },
+      {
+        "image": {
+          "en": "Raised sword in turbulent air",
+          "zh": "动荡空气中的举剑"
+        },
+        "traditional": {
+          "en": "The RWS scene presents forceful movement rather than a quiet audience.",
+          "zh": "韦特史密斯画面呈现强劲运动，而非静坐聆听。"
+        },
+        "reflection": {
+          "en": "Intensity can defend a principle or make listening impossible.",
+          "zh": "强烈投入可以捍卫原则，也可能使倾听变得不可能。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Determination",
+          "zh": "决心"
+        },
+        {
+          "en": "Direct action",
+          "zh": "直接行动"
+        },
+        {
+          "en": "Intellectual courage",
+          "zh": "思想勇气"
+        }
+      ],
+      "general": {
+        "en": "A clear objective can support swift action if you understand the terrain.",
+        "zh": "明确目标能支持迅速行动，前提是了解处境。"
+      },
+      "love": {
+        "en": "Address the real issue directly while leaving the other person time to answer.",
+        "zh": "直接触及真正的问题，同时留给对方回答的时间。"
+      },
+      "career": {
+        "en": "An urgent initiative needs a defined scope so speed does not create avoidable rework.",
+        "zh": "紧急行动需要明确范围，以免速度造成可避免的返工。"
+      },
+      "personalGrowth": {
+        "en": "Practice defending a principle without turning every disagreement into combat.",
+        "zh": "练习捍卫原则，同时避免把所有分歧都变成战斗。"
+      },
+      "advice": {
+        "en": "Check the objective, then act with a plan for consequences.",
+        "zh": "先核对目标，再带着应对后果的计划行动。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Impulsiveness",
+          "zh": "冲动"
+        },
+        {
+          "en": "Aggression",
+          "zh": "攻击性"
+        },
+        {
+          "en": "Misdirected effort",
+          "zh": "方向失准"
+        }
+      ],
+      "general": {
+        "en": "Moving faster may amplify a mistaken assumption rather than solve the problem.",
+        "zh": "加快速度可能放大错误假设，而非解决问题。"
+      },
+      "love": {
+        "en": "Interruptions and rapid rebuttals can shut down the discussion you want to resolve.",
+        "zh": "打断与快速反驳可能关闭你原本想解决问题的讨论。"
+      },
+      "career": {
+        "en": "Stop an uncontrolled rush long enough to confirm requirements and ownership.",
+        "zh": "让失控的赶工停一停，确认要求与责任归属。"
+      },
+      "personalGrowth": {
+        "en": "Ask whether urgency comes from the situation or your discomfort with waiting.",
+        "zh": "思考紧迫感来自局势，还是来自自己对等待的不适。"
+      },
+      "advice": {
+        "en": "Reduce the pace until you can state the risk and hear a reply.",
+        "zh": "放慢到足以说明风险并听见回应的速度。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What is the purpose behind my urgency?",
+        "zh": "我的急迫背后是什么目的？"
+      },
+      {
+        "en": "Who needs a chance to respond before I move ahead?",
+        "zh": "在我继续之前，谁需要回应的机会？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/swords-12/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "action",
+      "courage",
+      "impulsiveness"
+    ]
+  },
+  {
+    "id": "swords-13",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 13,
+    "name": {
+      "en": "Queen of Swords",
+      "zh": "宝剑王后"
+    },
+    "imagePath": "/assets/variants/swords-13/standard.webp",
+    "element": "Air",
+    "story": {
+      "en": "A crowned figure sits in profile, one hand raising an upright sword and the other extended into open air. Clouds cluster below the throne, and its carved winged details contrast with the firm posture. Waite describes a face shaped by sorrow. Modern reflection can see discernment earned through experience without equating clarity with emotional coldness.",
+      "zh": "戴冠者侧身坐着，一手举直剑，一手伸向空中。云聚在宝座下，雕刻的翼形细节与坚定姿态形成呼应。韦特描述这张面容经过悲伤磨砺；现代反思可将其看作经验带来的辨别力，而不把清晰等同于冷漠。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Vertical sword",
+          "zh": "竖直的剑"
+        },
+        "traditional": {
+          "en": "Waite explicitly describes the raised weapon and a severe, chastened expression.",
+          "zh": "韦特明确描述举起的武器，以及严肃而受过磨砺的表情。"
+        },
+        "reflection": {
+          "en": "A clear boundary can be stated without denying another person's dignity.",
+          "zh": "界限可以清楚表达，同时尊重他人的尊严。"
+        }
+      },
+      {
+        "image": {
+          "en": "Extended open hand",
+          "zh": "伸出的手"
+        },
+        "traditional": {
+          "en": "Waite notes the lifted left arm; its welcoming or questioning meaning is a modern interpretation.",
+          "zh": "韦特提到举起的左臂；欢迎或提问的含义属于现代解读。"
+        },
+        "reflection": {
+          "en": "Combine direct speech with genuine willingness to hear an answer.",
+          "zh": "让直接表达与真实听取回答的意愿并存。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Discernment",
+          "zh": "辨别"
+        },
+        {
+          "en": "Boundaries",
+          "zh": "界限"
+        },
+        {
+          "en": "Independent judgment",
+          "zh": "独立判断"
+        }
+      ],
+      "general": {
+        "en": "Experience can support a clear assessment that remains open to relevant new evidence.",
+        "zh": "经验能支持清晰判断，同时仍可接纳相关的新证据。"
+      },
+      "love": {
+        "en": "Express the boundary you need without assuming that closeness requires abandoning it.",
+        "zh": "表达自己需要的界限，无须假设亲密意味着放弃界限。"
+      },
+      "career": {
+        "en": "Give precise feedback that separates the quality of the work from the person's worth.",
+        "zh": "提供准确反馈，区分工作质量与个人价值。"
+      },
+      "personalGrowth": {
+        "en": "Let hard experience sharpen judgment without deciding that vulnerability is always unsafe.",
+        "zh": "让艰难经验磨炼判断，而不认定所有脆弱都不安全。"
+      },
+      "advice": {
+        "en": "Say what is acceptable, what is not and what happens next.",
+        "zh": "说明可以接受什么、不能接受什么，以及下一步怎么做。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Cynicism",
+          "zh": "愤世"
+        },
+        {
+          "en": "Cutting criticism",
+          "zh": "尖刻批评"
+        },
+        {
+          "en": "Rigid boundaries",
+          "zh": "僵硬界限"
+        }
+      ],
+      "general": {
+        "en": "Protective judgment may have hardened into a verdict that no new information can enter.",
+        "zh": "保护自己的判断可能已硬化成无法接纳新信息的定论。"
+      },
+      "love": {
+        "en": "A boundary works better as a clear limit than as a test no one can pass.",
+        "zh": "界限作为明确限制比作为无人能通过的考验更有效。"
+      },
+      "career": {
+        "en": "Check whether direct feedback has drifted into dismissiveness or personal labels.",
+        "zh": "检查直接反馈是否滑向轻视或给人贴标签。"
+      },
+      "personalGrowth": {
+        "en": "Notice where old disappointment is speaking for the present situation.",
+        "zh": "留意哪些地方是旧有失望在替当下发言。"
+      },
+      "advice": {
+        "en": "Rephrase one harsh conclusion as an observation, a need and a request.",
+        "zh": "把一个严厉结论改写成观察、需求和请求。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Which boundary protects me while leaving room for honest connection?",
+        "zh": "哪种界限既能保护我，也容许真实联结？"
+      },
+      {
+        "en": "What evidence would soften my current judgment?",
+        "zh": "什么证据会让我放松目前的判断？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/swords-13/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "boundaries",
+      "discernment",
+      "communication"
+    ]
+  },
+  {
+    "id": "swords-14",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 14,
+    "name": {
+      "en": "King of Swords",
+      "zh": "宝剑国王"
+    },
+    "imagePath": "/assets/variants/swords-14/standard.webp",
+    "element": "Air",
+    "story": {
+      "en": "A crowned ruler faces forward on a high-backed throne, holding a bare sword at an angle. Trees and open sky surround the seat of judgment. The posture is composed rather than rushing. Waite emphasizes the authority of an office; modern reflection asks how a person can exercise that authority with consistency and accountability.",
+      "zh": "戴冠的统治者正面坐在高背宝座上，斜持出鞘的剑。树木与开阔天空围绕审断之座，姿态沉着而不急进。韦特强调职位赋予的权力；现代反思则追问，一个人如何以一致且可被问责的方式行使权威。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Unsheathed sword",
+          "zh": "出鞘的剑"
+        },
+        "traditional": {
+          "en": "Waite connects this ruler with judgment, command, law and authority.",
+          "zh": "韦特将这位统治者与判断、指挥、法律及权威相连。"
+        },
+        "reflection": {
+          "en": "Use a standard that could be explained to those affected by it.",
+          "zh": "使用能够向受影响者说明的标准。"
+        }
+      },
+      {
+        "image": {
+          "en": "Front-facing throne",
+          "zh": "正面朝向的宝座"
+        },
+        "traditional": {
+          "en": "The RWS ruler occupies a formal seat; Waite stresses the power attached to the office.",
+          "zh": "韦特史密斯牌中的统治者坐在正式席位上；韦特强调职位附带的权力。"
+        },
+        "reflection": {
+          "en": "Responsibility includes being answerable for the effects of a decision.",
+          "zh": "责任包括对决定造成的影响作出交代。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Reasoned authority",
+          "zh": "理性权威"
+        },
+        {
+          "en": "Integrity",
+          "zh": "正直"
+        },
+        {
+          "en": "Fair standards",
+          "zh": "公平标准"
+        }
+      ],
+      "general": {
+        "en": "A consequential decision calls for evidence, consistency and responsibility for its effects.",
+        "zh": "重要决定需要证据、一致标准，以及对后果负责。"
+      },
+      "love": {
+        "en": "Fair agreements require both partners' voices rather than one person acting as final judge.",
+        "zh": "公平约定需要双方表达，而非一人担任最终裁判。"
+      },
+      "career": {
+        "en": "Define the criteria for a decision and apply them consistently across the team.",
+        "zh": "明确决策标准，并在团队中一致地运用。"
+      },
+      "personalGrowth": {
+        "en": "Develop authority through sound reasoning and willingness to correct your own judgment.",
+        "zh": "通过合理推理与修正自身判断的意愿来建立权威。"
+      },
+      "advice": {
+        "en": "Explain the rule, hear relevant evidence and document the decision.",
+        "zh": "说明规则，听取相关证据，并记录决定。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Abuse of authority",
+          "zh": "滥用权威"
+        },
+        {
+          "en": "Dogmatism",
+          "zh": "武断"
+        },
+        {
+          "en": "Detached judgment",
+          "zh": "疏离的判断"
+        }
+      ],
+      "general": {
+        "en": "Expertise may be used to silence challenge rather than improve a decision.",
+        "zh": "专业知识可能被用来压制质疑，而非改进决策。"
+      },
+      "love": {
+        "en": "An argument framed as pure logic can still dismiss another person's lived experience.",
+        "zh": "标榜纯逻辑的论证仍可能否定他人的亲身经验。"
+      },
+      "career": {
+        "en": "Look for unequal standards, withheld information or decisions insulated from review.",
+        "zh": "留意不一致标准、信息扣留，或无法被复核的决定。"
+      },
+      "personalGrowth": {
+        "en": "Ask whether admitting uncertainty feels threatening to your sense of competence.",
+        "zh": "思考承认不确定是否威胁了你对自身能力的感受。"
+      },
+      "advice": {
+        "en": "Invite an independent perspective and correct any standard you would not accept yourself.",
+        "zh": "邀请独立视角，修正那些你自己也不愿接受的标准。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Would I accept this rule if I had less power?",
+        "zh": "如果我拥有更少权力，还会接受这条规则吗？"
+      },
+      {
+        "en": "How can this decision be questioned or corrected?",
+        "zh": "这个决定如何被质疑或修正？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/swords-14/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "leadership",
+      "fairness",
+      "accountability"
+    ]
+  },
+  {
+    "id": "wands-01",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 1,
+    "name": {
+      "en": "Ace of Wands",
+      "zh": "权杖一"
+    },
+    "imagePath": "/assets/variants/wands-01/standard.webp",
+    "element": "Fire",
+    "story": {
+      "en": "A hand emerges from a cloud holding a leafy wand above a green landscape. Loose leaves seem to drift beside it, while a distant building crowns a hill. The wand has life but no finished project around it. The scene can invite attention to a fresh impulse before plans, commitments and results take shape.",
+      "zh": "一只手从云中伸出，握着长叶的权杖，下面是绿色景观。散叶仿佛飘在旁边，远处山丘上有建筑。权杖充满生机，周围却还没有完成的项目。画面邀请我们关注新出现的冲动，那时计划、承诺与成果尚未成形。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Leafy wand",
+          "zh": "长叶的权杖"
+        },
+        "traditional": {
+          "en": "Waite links the Ace with creation, invention and the beginning of enterprises.",
+          "zh": "韦特将此牌与创造、发明及事业的开端相连。"
+        },
+        "reflection": {
+          "en": "Give a promising idea a small, tangible first expression.",
+          "zh": "让有希望的想法先有一个小而具体的表达。"
+        }
+      },
+      {
+        "image": {
+          "en": "Hand emerging from cloud",
+          "zh": "云中伸出的手"
+        },
+        "traditional": {
+          "en": "Waite describes a hand grasping the wand; it presents the suit's initiating force.",
+          "zh": "韦特描述握住权杖的手，呈现该花色启动行动的力量。"
+        },
+        "reflection": {
+          "en": "An opportunity becomes yours through a considered response, not excitement alone.",
+          "zh": "机会需要经过考虑的回应，单有兴奋还不够。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Inspiration",
+          "zh": "灵感"
+        },
+        {
+          "en": "Initiative",
+          "zh": "主动"
+        },
+        {
+          "en": "Creative spark",
+          "zh": "创造火花"
+        }
+      ],
+      "general": {
+        "en": "A new impulse may be ready for an experiment that tests whether it can sustain your interest.",
+        "zh": "新的冲动或许已适合做个实验，检验它能否持续吸引你。"
+      },
+      "love": {
+        "en": "Make a warm invitation while leaving room for the other person's independent response.",
+        "zh": "发出热情邀请，同时给对方独立回应的空间。"
+      },
+      "career": {
+        "en": "Start with a prototype or concise proposal that gives the idea a practical form.",
+        "zh": "从原型或简洁提案开始，让想法获得实际形态。"
+      },
+      "personalGrowth": {
+        "en": "Notice what makes you feel engaged before measuring it against others' achievements.",
+        "zh": "先留意什么让你感到投入，再考虑与他人成就的比较。"
+      },
+      "advice": {
+        "en": "Take one small creative action while the idea still feels alive.",
+        "zh": "趁想法鲜活，做一个小小的创造行动。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Blocked spark",
+          "zh": "受阻的火花"
+        },
+        {
+          "en": "False start",
+          "zh": "未成的开端"
+        },
+        {
+          "en": "Uneven energy",
+          "zh": "动力不稳"
+        }
+      ],
+      "general": {
+        "en": "An appealing beginning may need better timing, a smaller scope or a clearer reason to continue.",
+        "zh": "吸引人的开端可能需要更合适的时机、更小范围或更清楚的持续理由。"
+      },
+      "love": {
+        "en": "Initial attraction does not establish shared intention; discuss what each person wants.",
+        "zh": "最初吸引不等于共同意愿，需要谈谈各自所求。"
+      },
+      "career": {
+        "en": "Before restarting a stalled idea, identify whether resources or motivation are missing.",
+        "zh": "重启停滞想法前，分清缺少的是资源还是动力。"
+      },
+      "personalGrowth": {
+        "en": "Allow curiosity to return gradually instead of demanding constant passion.",
+        "zh": "允许好奇心逐渐回来，避免要求自己始终热情高涨。"
+      },
+      "advice": {
+        "en": "Reduce the idea to a low-pressure trial and review your response afterward.",
+        "zh": "把想法缩成压力较小的尝试，之后再评估自己的感受。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What do I want to create before I know whether it will succeed?",
+        "zh": "还不知道会不会成功时，我就想创造什么？"
+      },
+      {
+        "en": "What is the smallest honest test of this spark?",
+        "zh": "检验这份火花最小而真实的尝试是什么？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/wands-01/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "creativity",
+      "beginnings",
+      "motivation"
+    ]
+  },
+  {
+    "id": "wands-02",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 2,
+    "name": {
+      "en": "Two of Wands",
+      "zh": "权杖二"
+    },
+    "imagePath": "/assets/variants/wands-02/standard.webp",
+    "element": "Fire",
+    "story": {
+      "en": "A figure stands on a battlement looking over sea and land, holding a small globe. One wand is held nearby and another is fixed to the wall. The viewpoint offers protection and a wide horizon at once. The scene can become a reflection on planning beyond familiar territory while recognizing what keeps you anchored.",
+      "zh": "一人站在城垛上俯瞰海陆，手持小地球仪。一根权杖在手边，另一根固定在墙上。这个位置既受保护，也拥有开阔地平线。画面可引导我们反思：如何为熟悉领域之外做计划，同时辨认仍将自己锚定的事物。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Globe in the hand",
+          "zh": "手中的地球仪"
+        },
+        "traditional": {
+          "en": "Waite describes the ruler contemplating a globe and offers conflicting meanings of grandeur and dissatisfaction.",
+          "zh": "韦特描述统治者凝视地球仪，并给出宏大与不满等互相冲突的含义。"
+        },
+        "reflection": {
+          "en": "Ask whether a larger ambition reflects your values or merely promises more.",
+          "zh": "思考更大的抱负反映了你的价值，还是仅仅许诺更多。"
+        }
+      },
+      {
+        "image": {
+          "en": "Wand fixed to the battlement",
+          "zh": "固定在城垛上的权杖"
+        },
+        "traditional": {
+          "en": "The fixed wand is explicit in Waite's description of the protected vantage point.",
+          "zh": "固定的权杖是韦特对受保护观望位置的明确描述。"
+        },
+        "reflection": {
+          "en": "A plan can honor existing commitments while exploring new possibilities.",
+          "zh": "计划可以尊重现有承诺，同时探索新的可能。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Planning",
+          "zh": "规划"
+        },
+        {
+          "en": "Vision",
+          "zh": "远景"
+        },
+        {
+          "en": "Choice of direction",
+          "zh": "方向选择"
+        }
+      ],
+      "general": {
+        "en": "A broader possibility invites deliberate comparison with the life or project you already have.",
+        "zh": "更广阔的可能邀请你认真比较现有生活或项目。"
+      },
+      "love": {
+        "en": "Discuss how individual ambitions fit into your shared plans rather than assuming alignment.",
+        "zh": "讨论个人抱负如何融入共同计划，避免假设彼此天然一致。"
+      },
+      "career": {
+        "en": "Assess an expansion through capabilities and constraints before committing to its scale.",
+        "zh": "投入扩张前，先从能力与限制评估规模。"
+      },
+      "personalGrowth": {
+        "en": "Distinguish a self-chosen horizon from a goal inherited from someone else's expectations.",
+        "zh": "分清自己选择的远景与继承他人期待而来的目标。"
+      },
+      "advice": {
+        "en": "Compare two concrete directions and name what each would require.",
+        "zh": "比较两个具体方向，说出各自所需的条件。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Fear of expansion",
+          "zh": "害怕拓展"
+        },
+        {
+          "en": "Overplanning",
+          "zh": "过度规划"
+        },
+        {
+          "en": "Narrow horizon",
+          "zh": "视野收窄"
+        }
+      ],
+      "general": {
+        "en": "Planning may be protecting you from the discomfort of a real commitment.",
+        "zh": "规划可能正在保护你，使你回避真实投入带来的不适。"
+      },
+      "love": {
+        "en": "A private plan can become a shared problem if its consequences affect your partner.",
+        "zh": "若后果会影响伴侣，私下的计划也会变成共同的问题。"
+      },
+      "career": {
+        "en": "Recheck a strategy built on assumptions about markets, partners or your available capacity.",
+        "zh": "复查战略中对市场、伙伴或自身能力所作的假设。"
+      },
+      "personalGrowth": {
+        "en": "Familiarity can be valuable, but notice when fear disguises itself as practicality.",
+        "zh": "熟悉可以有价值，但要留意恐惧何时伪装成务实。"
+      },
+      "advice": {
+        "en": "Replace one speculative scenario with a specific piece of research or a small trial.",
+        "zh": "用一次具体调查或小尝试，替换一个反复假想的场景。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Whose idea of a bigger life am I pursuing?",
+        "zh": "我正在追求谁所定义的更大人生？"
+      },
+      {
+        "en": "What would make this plan concrete enough to choose?",
+        "zh": "什么能让这份计划具体到可以作出选择？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/wands-02/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "planning",
+      "ambition",
+      "choices"
+    ]
+  },
+  {
+    "id": "wands-03",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 3,
+    "name": {
+      "en": "Three of Wands",
+      "zh": "权杖三"
+    },
+    "imagePath": "/assets/variants/wands-03/standard.webp",
+    "element": "Fire",
+    "story": {
+      "en": "A cloaked figure stands at a height with three rooted wands, watching ships cross a golden sea. One hand rests on a staff; the body remains on shore while the gaze follows activity beyond it. The view differs from a private daydream: something is already in motion, and its return is not fully controlled.",
+      "zh": "披斗篷的人站在高处，三根权杖立在周围，望着船只穿越金色海面。一手扶杖，身体留在岸上，视线却追随远方行动。此景不同于私下的白日梦：事情已在推进，而它的回报尚无法完全掌控。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Ships crossing the sea",
+          "zh": "穿越海面的船"
+        },
+        "traditional": {
+          "en": "Waite connects the ships with enterprise, commerce, discovery and cooperation.",
+          "zh": "韦特将船只与事业、商贸、发现及合作相联系。"
+        },
+        "reflection": {
+          "en": "Consider how your effort depends on people and conditions beyond your immediate reach.",
+          "zh": "思考自己的努力如何依赖掌控范围之外的人与条件。"
+        }
+      },
+      {
+        "image": {
+          "en": "Three planted wands",
+          "zh": "三根立在地上的权杖"
+        },
+        "traditional": {
+          "en": "Waite describes established strength and the figure leaning on a staff.",
+          "zh": "韦特描述已建立的力量及人物扶杖的姿态。"
+        },
+        "reflection": {
+          "en": "A stable base can support exploration rather than prevent it.",
+          "zh": "稳定基础可以支持探索，而不必阻碍探索。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Expansion",
+          "zh": "拓展"
+        },
+        {
+          "en": "Foresight",
+          "zh": "远见"
+        },
+        {
+          "en": "Cooperation",
+          "zh": "合作"
+        }
+      ],
+      "general": {
+        "en": "An initiative already underway may benefit from perspective, coordination and patience.",
+        "zh": "已经启动的行动可能需要视角、协调与耐心。"
+      },
+      "love": {
+        "en": "Make space for each person's development while agreeing how you will stay connected.",
+        "zh": "给彼此的发展空间，同时约定如何保持联结。"
+      },
+      "career": {
+        "en": "Track what happens beyond launch, including partners' needs and delivery dependencies.",
+        "zh": "在启动之后继续跟进，包括伙伴需求与交付依赖。"
+      },
+      "personalGrowth": {
+        "en": "Practice waiting actively by preparing for several plausible outcomes.",
+        "zh": "通过为几种可能结果做准备，练习主动等待。"
+      },
+      "advice": {
+        "en": "Review the horizon and prepare the next step without micromanaging every movement.",
+        "zh": "查看整体前景，准备下一步，避免微控每个动作。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Delayed progress",
+          "zh": "进展延迟"
+        },
+        {
+          "en": "Weak coordination",
+          "zh": "协调不足"
+        },
+        {
+          "en": "Revised expectations",
+          "zh": "调整预期"
+        }
+      ],
+      "general": {
+        "en": "A delayed response may call for revised assumptions rather than abandoning the whole direction.",
+        "zh": "回应延迟可能要求修正假设，而非放弃整个方向。"
+      },
+      "love": {
+        "en": "Different expectations about distance or independence need explicit discussion.",
+        "zh": "对于距离或独立性的不同期待，需要明确讨论。"
+      },
+      "career": {
+        "en": "Check whether the obstacle sits with scope, communication or a dependency outside your control.",
+        "zh": "检查障碍在范围、沟通，还是在掌控之外的依赖条件。"
+      },
+      "personalGrowth": {
+        "en": "An imperfect return can teach you more than a fantasy of effortless expansion.",
+        "zh": "不完美的回响可能比毫不费力扩张的幻想教给你更多。"
+      },
+      "advice": {
+        "en": "Ask for a realistic update and adjust the plan to what is actually known.",
+        "zh": "请求切实的进度说明，并依据已知事实调整计划。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What has already been set in motion that now needs stewardship?",
+        "zh": "哪些事情已经启动，如今需要持续照看？"
+      },
+      {
+        "en": "Where would cooperation help more than greater personal effort?",
+        "zh": "在哪些地方合作比自己更努力有帮助？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/wands-03/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "expansion",
+      "cooperation",
+      "patience"
+    ]
+  },
+  {
+    "id": "wands-04",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 4,
+    "name": {
+      "en": "Four of Wands",
+      "zh": "权杖四"
+    },
+    "imagePath": "/assets/variants/wands-04/standard.webp",
+    "element": "Fire",
+    "story": {
+      "en": "Four upright wands support a garland in the foreground. Beyond them, two figures raise flowers before a gathering and a substantial building. The scene offers a threshold into shared celebration rather than solitary achievement. Waite gives it unusually harmonious meanings in both orientations; modern reflection can ask what makes belonging feel real and welcoming.",
+      "zh": "前景四根直立权杖撑起花环，后方两人举花，附近有聚集的人群和厚实建筑。场景像一道通向共同庆祝的门槛，呈现共同而非独自的成就。韦特对它正逆位都赋予格外和谐的含义；现代反思可追问何种归属感真实且欢迎他人。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Garland between four wands",
+          "zh": "四杖之间的花环"
+        },
+        "traditional": {
+          "en": "Waite connects the scene with harmony, repose and a domestic harvest celebration.",
+          "zh": "韦特将场景与和谐、安歇及家庭收获庆典联系起来。"
+        },
+        "reflection": {
+          "en": "Marking a milestone can help a group recognize its shared work.",
+          "zh": "标记里程碑能帮助群体看见共同付出。"
+        }
+      },
+      {
+        "image": {
+          "en": "Figures lifting flowers",
+          "zh": "举花的人物"
+        },
+        "traditional": {
+          "en": "Waite explicitly notes the raised bouquets and the home beyond.",
+          "zh": "韦特明确提到举起的花束及后方家园。"
+        },
+        "reflection": {
+          "en": "A welcome is made through participation, not just a beautiful setting.",
+          "zh": "欢迎通过参与而形成，不只靠漂亮环境。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Celebration",
+          "zh": "庆祝"
+        },
+        {
+          "en": "Belonging",
+          "zh": "归属"
+        },
+        {
+          "en": "Shared foundation",
+          "zh": "共同基础"
+        }
+      ],
+      "general": {
+        "en": "A meaningful milestone deserves a pause in which people can enjoy what they built.",
+        "zh": "有意义的里程碑值得停下来，让人享受共同建成的事。"
+      },
+      "love": {
+        "en": "Create simple rituals that express welcome and mutual appreciation in everyday life.",
+        "zh": "创造简单仪式，在日常生活中表达欢迎与彼此欣赏。"
+      },
+      "career": {
+        "en": "Recognize a completed phase and include the people whose quiet work supported it.",
+        "zh": "庆祝一个阶段完成时，也纳入默默提供支持的人。"
+      },
+      "personalGrowth": {
+        "en": "Ask which communities let you participate as yourself rather than perform acceptance.",
+        "zh": "思考哪些群体容许你以真实面貌参与，而不必表演来换取接纳。"
+      },
+      "advice": {
+        "en": "Gather in a way that fits your resources and names what you appreciate.",
+        "zh": "以符合自身资源的方式相聚，并说出所珍惜的事。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Private celebration",
+          "zh": "私下庆祝"
+        },
+        {
+          "en": "Uneven belonging",
+          "zh": "归属不均"
+        },
+        {
+          "en": "Adjusted ritual",
+          "zh": "调整仪式"
+        }
+      ],
+      "general": {
+        "en": "A milestone can still be valuable even if celebration is delayed, intimate or unconventional.",
+        "zh": "即使庆祝延后、私密或不合常规，里程碑仍有价值。"
+      },
+      "love": {
+        "en": "Discuss what home and commitment mean to each person before borrowing a standard script.",
+        "zh": "套用标准模式前，先谈谈家与承诺对各自的意义。"
+      },
+      "career": {
+        "en": "Check whose contributions or access needs were missed in planning the celebration.",
+        "zh": "检查庆祝安排遗漏了谁的贡献或参与需求。"
+      },
+      "personalGrowth": {
+        "en": "You may need a different form of community rather than proof that you do not belong.",
+        "zh": "你可能需要不同形式的群体，而非证明自己没有归属。"
+      },
+      "advice": {
+        "en": "Adapt the ritual so the people involved can feel comfortable and included.",
+        "zh": "调整仪式，让参与者感到舒适并被纳入。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What are we celebrating beyond the visible result?",
+        "zh": "除了可见成果，我们还在庆祝什么？"
+      },
+      {
+        "en": "Who needs a more genuine invitation into this shared space?",
+        "zh": "谁需要得到进入这份共同空间的更真实邀请？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/wands-04/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "belonging",
+      "celebration",
+      "community"
+    ]
+  },
+  {
+    "id": "wands-05",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 5,
+    "name": {
+      "en": "Five of Wands",
+      "zh": "权杖五"
+    },
+    "imagePath": "/assets/variants/wands-05/standard.webp",
+    "element": "Fire",
+    "story": {
+      "en": "Five young figures hold wands at intersecting angles. Their bodies turn in different directions, and no single leader organizes the crossing sticks. The action could be practice, rivalry or a quarrel. Waite calls attention to mock combat and strenuous competition; reflection can examine when friction develops skill and when it wastes collective energy.",
+      "zh": "五位年轻人把权杖举成相交的角度，身体朝向不同方向，没有明确领头者组织交错的棍棒。行动可能是练习、竞争，也可能是争吵。韦特关注模拟战斗与激烈竞争；反思可检视摩擦何时锻炼能力，何时耗损群体精力。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Intersecting wands",
+          "zh": "相互交错的权杖"
+        },
+        "traditional": {
+          "en": "Waite describes mock warfare and competition rather than a single settled battle.",
+          "zh": "韦特描述模拟战斗与竞争，而非一场定局明确的战役。"
+        },
+        "reflection": {
+          "en": "Differences can become useful if everyone understands the purpose and rules.",
+          "zh": "如果每个人理解目的与规则，差异可以变得有用。"
+        }
+      },
+      {
+        "image": {
+          "en": "Five differently posed figures",
+          "zh": "姿态各异的五个人"
+        },
+        "traditional": {
+          "en": "The RWS scene distributes action across several participants rather than one victor.",
+          "zh": "韦特史密斯画面把行动分配给数名参与者，而非单独胜者。"
+        },
+        "reflection": {
+          "en": "Ask whether the group is testing ideas or competing to be heard.",
+          "zh": "思考群体是在检验想法，还是在争夺被听见的机会。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Friction",
+          "zh": "摩擦"
+        },
+        {
+          "en": "Competition",
+          "zh": "竞争"
+        },
+        {
+          "en": "Productive challenge",
+          "zh": "有益挑战"
+        }
+      ],
+      "general": {
+        "en": "Diverse impulses may be colliding before a shared method has been established.",
+        "zh": "不同冲动可能在共同方法形成前就相互碰撞。"
+      },
+      "love": {
+        "en": "Disagreement can reveal different needs if you avoid treating the other person as an opponent.",
+        "zh": "只要不把对方当敌手，分歧可以揭示不同需求。"
+      },
+      "career": {
+        "en": "A lively debate needs clear criteria and facilitation to produce a usable result.",
+        "zh": "热烈讨论需要明确标准与主持，才能产出可用结果。"
+      },
+      "personalGrowth": {
+        "en": "Practice disagreeing without interpreting every challenge as a rejection of you.",
+        "zh": "练习提出分歧，而不把每次质疑都视为对自己的拒绝。"
+      },
+      "advice": {
+        "en": "Agree on the goal and rules before investing more energy in the contest.",
+        "zh": "继续投入竞争前，先商定目标与规则。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Avoided conflict",
+          "zh": "回避冲突"
+        },
+        {
+          "en": "Escalation",
+          "zh": "冲突升级"
+        },
+        {
+          "en": "Unclear rules",
+          "zh": "规则不明"
+        }
+      ],
+      "general": {
+        "en": "Unspoken disagreements or poorly managed rivalry may be draining the group.",
+        "zh": "未说出的分歧或管理不佳的竞争，可能正在耗损群体。"
+      },
+      "love": {
+        "en": "Surface agreement may conceal irritation; discuss one concrete issue at a time.",
+        "zh": "表面认同可能藏着不满，一次讨论一个具体问题。"
+      },
+      "career": {
+        "en": "Remove incentives that reward interruption or territorial behavior over shared progress.",
+        "zh": "移除那些奖励打断或地盘意识、妨碍共同进步的激励。"
+      },
+      "personalGrowth": {
+        "en": "Notice whether keeping the peace requires you to silence a reasonable concern.",
+        "zh": "留意维持和平是否要求你压下合理的顾虑。"
+      },
+      "advice": {
+        "en": "Use a turn-taking process or a neutral facilitator to reset the discussion.",
+        "zh": "用轮流发言的方式或中立主持人重整讨论。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What are we actually competing over?",
+        "zh": "我们究竟在争夺什么？"
+      },
+      {
+        "en": "Which rule would make this disagreement more useful?",
+        "zh": "哪条规则能让这次分歧更有用？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/wands-05/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "competition",
+      "conflict",
+      "collaboration"
+    ]
+  },
+  {
+    "id": "wands-06",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 6,
+    "name": {
+      "en": "Six of Wands",
+      "zh": "权杖六"
+    },
+    "imagePath": "/assets/variants/wands-06/standard.webp",
+    "element": "Fire",
+    "story": {
+      "en": "A rider wearing a laurel crown passes among people carrying wands. Another wreath circles the top of the rider's staff, lifting recognition above the crowd. The white horse and procession make the moment public. The scene honors achievement while raising a modern question about the supporters and expectations that accompany visible success.",
+      "zh": "戴桂冠的骑者穿行于持杖人群中，杖顶另一圈桂冠将认可高高举起。白马与队列使这一刻带有公开意味。场景肯定成就，也提出现代问题：显眼的成功背后，有哪些支持者，以及随之而来的期待？"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Laurel wreaths",
+          "zh": "桂冠"
+        },
+        "traditional": {
+          "en": "Waite explicitly presents a victorious rider and hope brought to fulfillment.",
+          "zh": "韦特明确呈现得胜的骑者，以及愿望得到满足的希望。"
+        },
+        "reflection": {
+          "en": "Accept recognition without making it the sole measure of your worth.",
+          "zh": "接纳认可，同时避免把它作为自身价值的唯一尺度。"
+        }
+      },
+      {
+        "image": {
+          "en": "Accompanying people with wands",
+          "zh": "同行的持杖人群"
+        },
+        "traditional": {
+          "en": "Waite notes the attendants beside the rider in the public procession.",
+          "zh": "韦特提到公开队列中骑者身旁的同行者。"
+        },
+        "reflection": {
+          "en": "Visible success rests partly on less visible support.",
+          "zh": "可见成功部分建立在不那么显眼的支持上。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Recognition",
+          "zh": "认可"
+        },
+        {
+          "en": "Achievement",
+          "zh": "成就"
+        },
+        {
+          "en": "Supported confidence",
+          "zh": "受支持的信心"
+        }
+      ],
+      "general": {
+        "en": "A meaningful achievement can strengthen confidence when you recognize how it was reached.",
+        "zh": "看清成就是如何达成的，能让有意义的成功增强信心。"
+      },
+      "love": {
+        "en": "Offer specific appreciation and allow your partner's success to have its own space.",
+        "zh": "给予具体欣赏，也允许伴侣的成功拥有自己的空间。"
+      },
+      "career": {
+        "en": "Present the result clearly and share credit with those who made it possible.",
+        "zh": "清楚呈现成果，并与促成它的人分享功劳。"
+      },
+      "personalGrowth": {
+        "en": "Learn to receive praise without depending on an uninterrupted stream of approval.",
+        "zh": "学习接受赞美，同时不依赖源源不断的认可。"
+      },
+      "advice": {
+        "en": "Acknowledge the milestone and thank the people behind it.",
+        "zh": "承认这份里程碑，并感谢背后的人。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Approval seeking",
+          "zh": "寻求认同"
+        },
+        {
+          "en": "Hidden contribution",
+          "zh": "隐藏的贡献"
+        },
+        {
+          "en": "Shaken confidence",
+          "zh": "信心动摇"
+        }
+      ],
+      "general": {
+        "en": "A lack of applause may be distorting your assessment of otherwise meaningful progress.",
+        "zh": "缺少掌声可能扭曲你对原本有意义进步的判断。"
+      },
+      "love": {
+        "en": "Competition for admiration can obscure the mutual encouragement a relationship needs.",
+        "zh": "争夺赞赏可能遮蔽关系需要的相互鼓励。"
+      },
+      "career": {
+        "en": "Review the evidence of the work before judging its quality by public reception alone.",
+        "zh": "判断工作质量前先看证据，避免只看公开反响。"
+      },
+      "personalGrowth": {
+        "en": "Separate disappointment about recognition from the skills you have actually developed.",
+        "zh": "分清未获认可的失望与自己实际培养出的能力。"
+      },
+      "advice": {
+        "en": "Define success in observable terms that do not depend entirely on praise.",
+        "zh": "用可观察且不完全依赖赞美的方式定义成功。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Whose contribution should be visible beside mine?",
+        "zh": "谁的贡献应该与我的一起被看见？"
+      },
+      {
+        "en": "What would still make this achievement meaningful without applause?",
+        "zh": "没有掌声时，这份成就的什么部分仍有意义？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/wands-06/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "recognition",
+      "achievement",
+      "confidence"
+    ]
+  },
+  {
+    "id": "wands-07",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 7,
+    "name": {
+      "en": "Seven of Wands",
+      "zh": "权杖七"
+    },
+    "imagePath": "/assets/variants/wands-07/standard.webp",
+    "element": "Fire",
+    "story": {
+      "en": "A figure stands on high ground, holding one wand across the body as six others rise from below. The uneven footing makes the defense active rather than comfortable. The raised position offers an advantage, but effort is still required. The scene can illuminate the difference between protecting an important principle and answering every challenge.",
+      "zh": "一人站在高处，把权杖横在身前，下方六根杖向上伸来。不平的立足处使防守显得费力而非舒适。高位带来优势，却仍需付出。画面可帮助分清：保护重要原则，与回应每一项挑战，两者有何不同。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "One wand facing six",
+          "zh": "一杖面对六杖"
+        },
+        "traditional": {
+          "en": "Waite links the scene with courage, debate and competition from a vantage position.",
+          "zh": "韦特将场景与勇气、辩论及占据有利位置的竞争相连。"
+        },
+        "reflection": {
+          "en": "Defend what matters without assuming every question is an attack.",
+          "zh": "捍卫重要之事，同时避免把所有问题都认作攻击。"
+        }
+      },
+      {
+        "image": {
+          "en": "High, uneven ground",
+          "zh": "较高而不平的地面"
+        },
+        "traditional": {
+          "en": "Waite explicitly notes the figure's advantageous elevation.",
+          "zh": "韦特明确指出人物所处的有利高度。"
+        },
+        "reflection": {
+          "en": "Recognize both your resources and the effort needed to keep your footing.",
+          "zh": "同时看见自己的资源与站稳脚步所需的努力。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Conviction",
+          "zh": "信念"
+        },
+        {
+          "en": "Defense",
+          "zh": "捍卫"
+        },
+        {
+          "en": "Boundaries under pressure",
+          "zh": "压力下的界限"
+        }
+      ],
+      "general": {
+        "en": "A position you value may need a clear explanation and a proportionate defense.",
+        "zh": "珍惜的立场可能需要清楚解释与适度捍卫。"
+      },
+      "love": {
+        "en": "Hold a reasonable boundary while listening for a concern that deserves accommodation.",
+        "zh": "守住合理界限，同时听见值得回应的顾虑。"
+      },
+      "career": {
+        "en": "Prepare evidence for your proposal rather than relying on status or force of personality.",
+        "zh": "为提案准备证据，避免只凭地位或个人气势。"
+      },
+      "personalGrowth": {
+        "en": "Choose which challenges align with your values before committing your limited energy.",
+        "zh": "投入有限精力前，先选出与价值观相符的挑战。"
+      },
+      "advice": {
+        "en": "Name the principle you are protecting and respond only as strongly as needed.",
+        "zh": "说出要保护的原则，并作出所需程度的回应。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Overwhelm",
+          "zh": "不堪重负"
+        },
+        {
+          "en": "Defensiveness",
+          "zh": "防御过度"
+        },
+        {
+          "en": "Yielding ground",
+          "zh": "退让立场"
+        }
+      ],
+      "general": {
+        "en": "Constant defense can make it difficult to distinguish a real threat from useful feedback.",
+        "zh": "持续防守可能让人难以分清真实威胁与有益反馈。"
+      },
+      "love": {
+        "en": "Examine whether a boundary is being ignored or whether all negotiation has become impossible.",
+        "zh": "检视是界限被忽视，还是任何协商都已变得不可能。"
+      },
+      "career": {
+        "en": "Ask for support when several competing demands make it impossible to defend every priority.",
+        "zh": "多项要求冲突、无法守住所有优先事项时，可以寻求支持。"
+      },
+      "personalGrowth": {
+        "en": "Changing a position after reflection can be strength rather than surrender.",
+        "zh": "反思后改变立场，可以是力量，而非投降。"
+      },
+      "advice": {
+        "en": "Drop one unnecessary battle and seek backing for the issue that matters most.",
+        "zh": "放下一场不必要的争执，为最重要的问题寻求支持。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Which principle is worth my energy here?",
+        "zh": "此处什么原则值得我投入精力？"
+      },
+      {
+        "en": "What feedback could I hear without abandoning my boundary?",
+        "zh": "有哪些反馈我可以听取，而不放弃界限？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/wands-07/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "boundaries",
+      "courage",
+      "conviction"
+    ]
+  },
+  {
+    "id": "wands-08",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 8,
+    "name": {
+      "en": "Eight of Wands",
+      "zh": "权杖八"
+    },
+    "imagePath": "/assets/variants/wands-08/standard.webp",
+    "element": "Fire",
+    "story": {
+      "en": "Eight leafy wands angle through a broad blue sky above open country and a river. No person holds them, and their paths appear parallel as they approach the ground. The image concentrates on movement already released. Reflection can focus on coordinating momentum, communicating clearly and preparing to receive the consequences of rapid action.",
+      "zh": "八根长叶的权杖斜穿广阔蓝天，下面是开阔乡野与河流。没有人握着它们，它们近乎平行地接近地面。图像聚焦于已经释放的运动。反思可围绕协调势头、清楚沟通，以及准备承接快速行动的后果。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Eight flying wands",
+          "zh": "飞行中的八根权杖"
+        },
+        "traditional": {
+          "en": "Waite emphasizes motion, activity and speed toward the end of a course.",
+          "zh": "韦特强调运动、行动，以及快速接近一段过程的终点。"
+        },
+        "reflection": {
+          "en": "Momentum is useful when the destination and responsibilities are understood.",
+          "zh": "当目的地和责任都清楚时，势头才更有用。"
+        }
+      },
+      {
+        "image": {
+          "en": "Open country and river",
+          "zh": "开阔乡野与河流"
+        },
+        "traditional": {
+          "en": "Waite describes flight through open country; the landscape is visually unobstructed.",
+          "zh": "韦特描述权杖飞过开阔乡野，画面中的景观没有明显阻挡。"
+        },
+        "reflection": {
+          "en": "Clear a receiving space before more messages or tasks arrive.",
+          "zh": "更多消息或任务到来前，先腾出承接空间。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Momentum",
+          "zh": "势头"
+        },
+        {
+          "en": "Swift communication",
+          "zh": "迅速沟通"
+        },
+        {
+          "en": "Coordination",
+          "zh": "协调"
+        }
+      ],
+      "general": {
+        "en": "Several developments may be moving quickly enough to require concise decisions and follow-through.",
+        "zh": "若多项进展加快，就需要简洁决策与及时跟进。"
+      },
+      "love": {
+        "en": "A quick exchange can build connection if both people have room to respond at their own pace.",
+        "zh": "快速交流可以增进联结，前提是双方也能按自己的节奏回应。"
+      },
+      "career": {
+        "en": "Coordinate handoffs and confirm the latest version when work accelerates.",
+        "zh": "工作加速时协调交接，并确认最新版本。"
+      },
+      "personalGrowth": {
+        "en": "Practice staying present amid movement instead of equating speed with control.",
+        "zh": "练习在变化中保持在场，避免把速度等同于掌控。"
+      },
+      "advice": {
+        "en": "Send the necessary information clearly and confirm what happens next.",
+        "zh": "清楚发送必要信息，并确认接下来会发生什么。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Crossed messages",
+          "zh": "沟通错位"
+        },
+        {
+          "en": "Delay",
+          "zh": "延迟"
+        },
+        {
+          "en": "Scattered momentum",
+          "zh": "势头分散"
+        }
+      ],
+      "general": {
+        "en": "Rapid activity may be producing crossed signals or more open loops than you can manage.",
+        "zh": "快速活动可能造成信号错位，或留下过多难以管理的未完事项。"
+      },
+      "love": {
+        "en": "Clarify a short message before interpreting its timing as a statement about affection.",
+        "zh": "先澄清简短信息，再判断回复时机是否表达感情立场。"
+      },
+      "career": {
+        "en": "A delayed dependency may need a revised sequence rather than more urgent reminders.",
+        "zh": "依赖环节延迟时，可能需要重排顺序，而非增加催促。"
+      },
+      "personalGrowth": {
+        "en": "Notice when constant movement becomes a way to avoid choosing a direction.",
+        "zh": "留意不断忙动何时成了逃避选择方向的方式。"
+      },
+      "advice": {
+        "en": "Pause the stream, summarize the current state and agree on one next action.",
+        "zh": "暂停信息流，总结现状，并商定一个下一步行动。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Where is speed helping, and where is it creating confusion?",
+        "zh": "速度在哪里有帮助，又在哪里制造混乱？"
+      },
+      {
+        "en": "What needs confirmation before the next action is released?",
+        "zh": "下一项行动开始前，需要确认什么？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/wands-08/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "momentum",
+      "communication",
+      "coordination"
+    ]
+  },
+  {
+    "id": "wands-09",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 9,
+    "name": {
+      "en": "Nine of Wands",
+      "zh": "权杖九"
+    },
+    "imagePath": "/assets/variants/wands-09/standard.webp",
+    "element": "Fire",
+    "story": {
+      "en": "A figure with a bandaged head grips one wand and looks sideways. Eight more stand behind in a close row, forming a kind of barrier. The stance is tired but watchful. Waite connects it with strength under opposition; modern reflection can ask what persistence needs after repeated strain, including support and permission to rest.",
+      "zh": "头缠绷带的人握着一根权杖，侧目观察。身后另外八根杖紧密排列，像一道屏障。姿态疲惫却警醒。韦特将它与对抗中的力量相连；现代反思则可追问，反复承压后的坚持需要什么，包括支持与休息的许可。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Bandaged, watchful figure",
+          "zh": "缠绷带且警觉的人"
+        },
+        "traditional": {
+          "en": "Waite emphasizes readiness to meet opposition and the strength to withstand it.",
+          "zh": "韦特强调面对阻力的准备，以及承受它的力量。"
+        },
+        "reflection": {
+          "en": "Past difficulty can inform precautions without deciding that danger is everywhere.",
+          "zh": "过往困难可以帮助预防，却不必证明处处危险。"
+        }
+      },
+      {
+        "image": {
+          "en": "Row of eight upright wands",
+          "zh": "八根直立权杖组成的列阵"
+        },
+        "traditional": {
+          "en": "Waite compares the background staffs to a palisade.",
+          "zh": "韦特将背景的杖列比作栅栏。"
+        },
+        "reflection": {
+          "en": "A boundary should protect recovery as well as prepare for another demand.",
+          "zh": "界限应保护恢复，也应帮助应对下一个要求。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Resilience",
+          "zh": "韧性"
+        },
+        {
+          "en": "Vigilance",
+          "zh": "警惕"
+        },
+        {
+          "en": "Protected persistence",
+          "zh": "有保护的坚持"
+        }
+      ],
+      "general": {
+        "en": "You may have enough resolve to continue, while still needing to acknowledge accumulated strain.",
+        "zh": "你可能仍有继续的决心，同时也需要承认累积的压力。"
+      },
+      "love": {
+        "en": "Explain the caution you carry from past experience without asking a partner to prove innocence endlessly.",
+        "zh": "说明过往经验带来的谨慎，而不让伴侣无止境地自证无辜。"
+      },
+      "career": {
+        "en": "A nearly finished effort needs realistic buffers and support, not heroic endurance alone.",
+        "zh": "接近完成的工作需要现实缓冲与支持，而非仅靠英雄式忍耐。"
+      },
+      "personalGrowth": {
+        "en": "Recognize persistence that includes limits rather than treating rest as weakness.",
+        "zh": "认识到坚持也包含界限，避免把休息视为软弱。"
+      },
+      "advice": {
+        "en": "Check what is left to do and arrange protection for your remaining energy.",
+        "zh": "检查剩余任务，为有限精力安排保护。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Depleted defenses",
+          "zh": "防线疲惫"
+        },
+        {
+          "en": "Hypervigilance",
+          "zh": "过度警觉"
+        },
+        {
+          "en": "Rigid persistence",
+          "zh": "僵化坚持"
+        }
+      ],
+      "general": {
+        "en": "A defensive stance may be consuming the energy it was meant to protect.",
+        "zh": "防守姿态可能正在消耗原本想保护的精力。"
+      },
+      "love": {
+        "en": "Review whether present behavior justifies suspicion or old hurt is setting every test.",
+        "zh": "检视是当前行为值得怀疑，还是旧伤在设定每一项考验。"
+      },
+      "career": {
+        "en": "Escalate an unsustainable workload instead of silently absorbing another emergency.",
+        "zh": "面对不可持续的负荷，应提出问题，而非默默接下另一场紧急任务。"
+      },
+      "personalGrowth": {
+        "en": "You can revise a commitment without erasing the courage already shown.",
+        "zh": "调整承诺不会抹去你已经展现的勇气。"
+      },
+      "advice": {
+        "en": "Seek relief, renegotiate the demand and decide what is no longer yours to guard.",
+        "zh": "寻求缓解、重新协商要求，并决定哪些事不再由你守护。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What am I defending that still deserves protection?",
+        "zh": "我守护的东西中，哪些仍值得保护？"
+      },
+      {
+        "en": "What would persistence look like if support were allowed?",
+        "zh": "如果允许自己获得支持，坚持会是什么样子？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/wands-09/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "resilience",
+      "boundaries",
+      "support"
+    ]
+  },
+  {
+    "id": "wands-10",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 10,
+    "name": {
+      "en": "Ten of Wands",
+      "zh": "权杖十"
+    },
+    "imagePath": "/assets/variants/wands-10/standard.webp",
+    "element": "Fire",
+    "story": {
+      "en": "A person bends forward beneath ten wands, carrying them toward a town. The bundle fills the upper body and blocks much of the view ahead. A destination is visible, but the method is cumbersome. Waite observes that success itself can become oppressive; reflection can examine ownership, workload and the burden of never putting anything down.",
+      "zh": "一人弯身背负十根权杖，走向城镇。成束的杖挡住上身与前方大半视线。目的地可见，搬运方式却十分费力。韦特指出成功本身也可能形成压迫；反思可检视责任归属、工作量，以及从不放下任何事物的负担。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Ten wands carried together",
+          "zh": "一起扛起的十根权杖"
+        },
+        "traditional": {
+          "en": "Waite describes oppression under the weight of the staves, including burdens that come with success.",
+          "zh": "韦特描述杖的重量所带来的压迫，包括随成功而来的负担。"
+        },
+        "reflection": {
+          "en": "Being able to carry something does not mean carrying it alone is wise.",
+          "zh": "能够承担某事，并不意味独自承担就是明智的。"
+        }
+      },
+      {
+        "image": {
+          "en": "Town ahead of the bent figure",
+          "zh": "弯身人物前方的城镇"
+        },
+        "traditional": {
+          "en": "The destination is visible in the RWS image while the bundle obstructs the carrier's view.",
+          "zh": "韦特史密斯图像中目的地可见，但杖束遮住了搬运者的视线。"
+        },
+        "reflection": {
+          "en": "Reassess the method before the final stretch becomes unsustainable.",
+          "zh": "在最后一段变得不可持续前，重新评估方法。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Burden",
+          "zh": "重担"
+        },
+        {
+          "en": "Overcommitment",
+          "zh": "承诺过量"
+        },
+        {
+          "en": "Responsibility",
+          "zh": "责任"
+        }
+      ],
+      "general": {
+        "en": "Accumulated responsibilities may exceed what your current method can reasonably support.",
+        "zh": "累积责任可能超过当前方法能够合理承受的范围。"
+      },
+      "love": {
+        "en": "Invisible practical or emotional work needs to be named before it can be shared fairly.",
+        "zh": "看不见的实际或情绪劳动，需要先被说出，才能公平分担。"
+      },
+      "career": {
+        "en": "Review ownership, reduce scope and delegate with enough context for others to succeed.",
+        "zh": "复查归属、缩减范围，并提供足够背景后再分工。"
+      },
+      "personalGrowth": {
+        "en": "Question the belief that being needed requires being endlessly available.",
+        "zh": "质疑必须无止境地随时待命，才算被需要的信念。"
+      },
+      "advice": {
+        "en": "List the load and decide what to share, postpone or stop.",
+        "zh": "列出负担，决定哪些分担、延后或停止。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Release",
+          "zh": "卸下"
+        },
+        {
+          "en": "Failed delegation",
+          "zh": "分工失效"
+        },
+        {
+          "en": "Unowned responsibility",
+          "zh": "责任悬空"
+        }
+      ],
+      "general": {
+        "en": "A burden may be ready to lift, but simply dropping it can leave an unresolved obligation.",
+        "zh": "负担可能可以卸下，但直接丢下也可能留下未解决的责任。"
+      },
+      "love": {
+        "en": "Agree explicitly who takes which recurring task instead of waiting for resentment to force change.",
+        "zh": "明确商定重复任务的分配，避免等到怨怼迫使改变。"
+      },
+      "career": {
+        "en": "A handover needs authority and resources as well as the task itself.",
+        "zh": "交接除了任务本身，也需要相应权力与资源。"
+      },
+      "personalGrowth": {
+        "en": "Let relief coexist with guilt without treating guilt as proof you must take everything back.",
+        "zh": "允许轻松与内疚并存，而不把内疚当成必须重新全揽的证据。"
+      },
+      "advice": {
+        "en": "Renegotiate one commitment and confirm that the new arrangement is understood.",
+        "zh": "重新协商一项承诺，确认各方理解新的安排。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Which responsibilities are mine by agreement, and which by habit?",
+        "zh": "哪些责任来自约定，哪些只是习惯？"
+      },
+      {
+        "en": "What could be put down without betraying my values?",
+        "zh": "放下什么并不会背离我的价值？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/wands-10/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "responsibility",
+      "workload",
+      "delegation"
+    ]
+  },
+  {
+    "id": "wands-11",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 11,
+    "name": {
+      "en": "Page of Wands",
+      "zh": "权杖侍从"
+    },
+    "imagePath": "/assets/variants/wands-11/standard.webp",
+    "element": "Fire",
+    "story": {
+      "en": "A young figure stands in a dry landscape, looking upward along a leafy wand. A feathered cap and patterned clothing give the still pose an exploratory character; distant triangular hills sit behind. Waite describes a messenger ready to proclaim. Modern reflection can hear the tentative voice of enthusiasm learning how to become a useful offering.",
+      "zh": "年轻人站在干燥景观中，沿着长叶的权杖向上看。羽饰帽与花纹服装让静止姿势带有探索意味，远处是三角形丘陵。韦特描述一个准备宣告的信使；现代反思可听见热情的试探声音，正在学习如何形成有用的表达。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Young figure studying the wand",
+          "zh": "观察权杖的年轻人"
+        },
+        "traditional": {
+          "en": "Waite describes proclamation, messages and the animating qualities of the suit.",
+          "zh": "韦特描述宣告、消息及该花色充满活力的特质。"
+        },
+        "reflection": {
+          "en": "Curiosity can begin a project before you have a finished identity as its maker.",
+          "zh": "即使尚未成为熟练创作者，好奇心也可以启动项目。"
+        }
+      },
+      {
+        "image": {
+          "en": "Leafing staff in a dry landscape",
+          "zh": "干燥景观中的生叶杖"
+        },
+        "traditional": {
+          "en": "Waite associates leafy wands with life and animation throughout the suit.",
+          "zh": "韦特将整组花色中长叶的权杖与生命及活力相连。"
+        },
+        "reflection": {
+          "en": "A small creative practice can be nourishing even in an uninspiring setting.",
+          "zh": "即使环境缺乏灵感，小小的创造练习仍能滋养人。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Exploration",
+          "zh": "探索"
+        },
+        {
+          "en": "Enthusiasm",
+          "zh": "热情"
+        },
+        {
+          "en": "Creative message",
+          "zh": "创造性的讯息"
+        }
+      ],
+      "general": {
+        "en": "An unfamiliar interest may deserve playful exploration before a serious commitment.",
+        "zh": "陌生的兴趣值得先轻松探索，再作郑重承诺。"
+      },
+      "love": {
+        "en": "Bring curiosity and a fresh invitation rather than assuming you already know the other person.",
+        "zh": "带着好奇与新邀请相处，避免以为已经完全了解对方。"
+      },
+      "career": {
+        "en": "Pitch an idea honestly as an experiment and welcome questions that improve it.",
+        "zh": "诚实地把想法作为实验提出，欢迎帮助改进的问题。"
+      },
+      "personalGrowth": {
+        "en": "Allow yourself to be a beginner without turning every attempt into a performance review.",
+        "zh": "允许自己是初学者，避免把每次尝试都变成绩效评估。"
+      },
+      "advice": {
+        "en": "Try a small version and tell someone what you learned.",
+        "zh": "尝试一个小版本，并告诉别人自己学到了什么。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Scattered curiosity",
+          "zh": "好奇分散"
+        },
+        {
+          "en": "Hesitant expression",
+          "zh": "表达犹豫"
+        },
+        {
+          "en": "Unkept enthusiasm",
+          "zh": "热情未落实"
+        }
+      ],
+      "general": {
+        "en": "Many exciting starts may be competing for the attention needed to develop one of them.",
+        "zh": "许多兴奋的开端可能正在争夺深入发展其中一个所需的注意力。"
+      },
+      "love": {
+        "en": "Warm signals can remain confusing without a clear invitation or follow-through.",
+        "zh": "热情信号若没有明确邀请或后续行动，仍可能令人困惑。"
+      },
+      "career": {
+        "en": "Turn an enthusiastic announcement into a modest deliverable with a date.",
+        "zh": "把热情宣告变成有日期的小型交付事项。"
+      },
+      "personalGrowth": {
+        "en": "Notice whether fear of looking inexperienced is blocking a useful experiment.",
+        "zh": "留意害怕显得生疏是否阻止了有益尝试。"
+      },
+      "advice": {
+        "en": "Choose one interest for a short trial and let the others wait.",
+        "zh": "选择一个兴趣做短期尝试，让其他想法先等等。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What would I try if I were allowed to be inexperienced?",
+        "zh": "如果允许自己没有经验，我会尝试什么？"
+      },
+      {
+        "en": "How could this enthusiasm become one completed action?",
+        "zh": "这份热情如何变成一个完成的行动？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/wands-11/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "curiosity",
+      "creativity",
+      "learning"
+    ]
+  },
+  {
+    "id": "wands-12",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 12,
+    "name": {
+      "en": "Knight of Wands",
+      "zh": "权杖骑士"
+    },
+    "imagePath": "/assets/variants/wands-12/standard.webp",
+    "element": "Fire",
+    "story": {
+      "en": "An armored rider holds a short leafy wand as a horse rears beneath a plume of red. The surrounding land is dry, with distant pointed hills. The whole posture seems ready to depart. Waite emphasizes journey and a precipitate temperament; reflection can explore how adventure becomes purposeful movement rather than a series of exciting exits.",
+      "zh": "披甲骑士握短叶杖，红色羽饰下的马匹扬起前腿。四周土地干燥，远处是尖丘。整个姿态像随时准备出发。韦特强调旅途与急进气质；反思可探索冒险如何成为有目的的移动，而非一连串令人兴奋的离场。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Rearing horse",
+          "zh": "扬蹄的马"
+        },
+        "traditional": {
+          "en": "Waite treats the horse's motion as a key to the rider's precipitate character.",
+          "zh": "韦特把马的动作视为理解骑士急进性格的关键。"
+        },
+        "reflection": {
+          "en": "Courage needs a pace that other commitments can survive.",
+          "zh": "勇气也需要一种能让其他承诺维持下去的节奏。"
+        }
+      },
+      {
+        "image": {
+          "en": "Short leafy wand",
+          "zh": "短而长叶的权杖"
+        },
+        "traditional": {
+          "en": "Waite describes a traveler carrying a wand, not a knight on a specifically warlike errand.",
+          "zh": "韦特描述持杖旅人，而非正在执行明确战争任务的骑士。"
+        },
+        "reflection": {
+          "en": "Direct energy toward exploration without inventing an enemy.",
+          "zh": "把精力导向探索，无须制造敌人。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Adventure",
+          "zh": "冒险"
+        },
+        {
+          "en": "Bold movement",
+          "zh": "大胆行动"
+        },
+        {
+          "en": "Passion",
+          "zh": "热情"
+        }
+      ],
+      "general": {
+        "en": "An energetic departure or experiment can open experience when its practical demands are understood.",
+        "zh": "理解实际要求之后，充满活力的出发或尝试能打开新体验。"
+      },
+      "love": {
+        "en": "Enjoy spontaneity while being honest about availability and the kind of connection you want.",
+        "zh": "享受即兴，同时诚实说明可投入时间及所需关系形式。"
+      },
+      "career": {
+        "en": "A fast-moving assignment needs a clear finish line and someone tending follow-through.",
+        "zh": "快速任务需要明确终点，以及照看后续落实的人。"
+      },
+      "personalGrowth": {
+        "en": "Explore whether motion expresses curiosity or an urge to escape ordinary frustration.",
+        "zh": "探索行动出于好奇，还是为了逃离普通挫折。"
+      },
+      "advice": {
+        "en": "Commit to a manageable adventure and prepare what will keep it responsible.",
+        "zh": "选择可承担的冒险，并准备维持责任所需的条件。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Impulsive departure",
+          "zh": "冲动离开"
+        },
+        {
+          "en": "Inconsistency",
+          "zh": "不一致"
+        },
+        {
+          "en": "Frustrated energy",
+          "zh": "受挫动力"
+        }
+      ],
+      "general": {
+        "en": "Restless movement may be interrupting the continuity needed for a worthwhile goal.",
+        "zh": "躁动的移动可能正在破坏有价值目标所需的持续性。"
+      },
+      "love": {
+        "en": "Repeated intensity followed by absence needs an honest discussion of expectations.",
+        "zh": "反复热烈后又缺席，需要诚实讨论彼此期待。"
+      },
+      "career": {
+        "en": "Check whether a new initiative is drawing resources away from unfinished commitments.",
+        "zh": "检查新行动是否正在从未完成的承诺中抽走资源。"
+      },
+      "personalGrowth": {
+        "en": "Staying through a dull phase may teach you something a fresh start cannot.",
+        "zh": "留在乏味阶段可能教给你重新开始无法提供的经验。"
+      },
+      "advice": {
+        "en": "Slow down long enough to honor an existing promise before making another.",
+        "zh": "先放慢脚步履行一项现有承诺，再作出新的承诺。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "What am I moving toward, and what am I moving away from?",
+        "zh": "我正在靠近什么，又在远离什么？"
+      },
+      {
+        "en": "Which promise needs follow-through before the next adventure?",
+        "zh": "下一次冒险前，哪项承诺需要落实？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/wands-12/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "adventure",
+      "passion",
+      "commitment"
+    ]
+  },
+  {
+    "id": "wands-13",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 13,
+    "name": {
+      "en": "Queen of Wands",
+      "zh": "权杖王后"
+    },
+    "imagePath": "/assets/variants/wands-13/standard.webp",
+    "element": "Fire",
+    "story": {
+      "en": "A crowned figure sits between carved lions, holding a wand and a sunflower. A black cat rests in front of the throne. The posture is open and grounded, joining vivid color with steady attention. Waite emphasizes a magnetic, friendly presence; modern reflection can explore a confidence that welcomes others without depending on being the center.",
+      "zh": "戴冠者坐在雕刻狮子之间，手持权杖与向日葵。黑猫蹲在宝座前。姿态开阔而稳定，让鲜明色彩与沉着注意并存。韦特强调有吸引力且友善的气质；现代反思可探索一种欢迎他人、却不依赖自己始终居于中心的信心。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Leafy wand and sunflower",
+          "zh": "长叶的权杖与向日葵"
+        },
+        "traditional": {
+          "en": "Waite stresses the suit's life and animation; the sunflower is visible but not separately decoded by him.",
+          "zh": "韦特强调该花色的生命与活力；向日葵可见，但他未单独解释。"
+        },
+        "reflection": {
+          "en": "Let confidence include pleasure in what you nurture and create.",
+          "zh": "让信心也包含对自己照料与创造之物的喜悦。"
+        }
+      },
+      {
+        "image": {
+          "en": "Black cat before the throne",
+          "zh": "宝座前的黑猫"
+        },
+        "traditional": {
+          "en": "The cat is an observed RWS detail; Waite's entry gives no explicit cat symbolism.",
+          "zh": "猫是观察到的韦特史密斯图像细节，韦特没有明确解释其象征。"
+        },
+        "reflection": {
+          "en": "You can retain an independent inner life while being socially present.",
+          "zh": "积极参与社交时，也可以保留独立的内在生活。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Warm confidence",
+          "zh": "温暖的信心"
+        },
+        {
+          "en": "Creative presence",
+          "zh": "创造性的在场"
+        },
+        {
+          "en": "Generosity",
+          "zh": "慷慨"
+        }
+      ],
+      "general": {
+        "en": "A grounded, expressive presence can encourage others without taking over their choices.",
+        "zh": "稳定且善于表达的在场，可以鼓励他人，同时不接管他们的选择。"
+      },
+      "love": {
+        "en": "Bring affection and initiative while protecting both partners' independence.",
+        "zh": "带着关爱与主动相处，同时保护双方的独立性。"
+      },
+      "career": {
+        "en": "Lead a creative effort by making participation inviting and expectations clear.",
+        "zh": "让参与有吸引力、期待清楚，以此带领创造性工作。"
+      },
+      "personalGrowth": {
+        "en": "Build confidence through meaningful activity rather than comparison with a louder person.",
+        "zh": "通过有意义的行动建立信心，避免只与更张扬的人比较。"
+      },
+      "advice": {
+        "en": "Show up for one valued activity and make room for someone else's contribution.",
+        "zh": "投入一项珍惜的活动，也为别人的贡献留下空间。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Diminished confidence",
+          "zh": "信心减弱"
+        },
+        {
+          "en": "Jealous comparison",
+          "zh": "嫉妒比较"
+        },
+        {
+          "en": "Overextended giving",
+          "zh": "付出过度"
+        }
+      ],
+      "general": {
+        "en": "Confidence may be strained by comparison or the effort of maintaining an engaging image.",
+        "zh": "比较或维持讨喜形象的努力，可能让信心承压。"
+      },
+      "love": {
+        "en": "Ask directly for appreciation instead of testing affection through rivalry or withdrawal.",
+        "zh": "直接请求欣赏，避免借竞争或退开来考验感情。"
+      },
+      "career": {
+        "en": "Notice whether a leader's need for attention is crowding out other contributors.",
+        "zh": "留意领导者对关注的需求是否挤压了其他贡献者。"
+      },
+      "personalGrowth": {
+        "en": "You do not have to feel radiant to remain entitled to space and expression.",
+        "zh": "即使不觉得自己光彩照人，也仍有表达与占有空间的权利。"
+      },
+      "advice": {
+        "en": "Reduce one draining obligation and return to an activity you enjoy for its own sake.",
+        "zh": "减少一项耗神义务，回到一项本身就让你喜欢的活动。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Where do I feel expressive without performing for approval?",
+        "zh": "在哪里我能表达自己，而不必表演来换取认同？"
+      },
+      {
+        "en": "How can my confidence make room for someone else?",
+        "zh": "我的信心如何也为别人创造空间？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/wands-13/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "confidence",
+      "generosity",
+      "creativity"
+    ]
+  },
+  {
+    "id": "wands-14",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 14,
+    "name": {
+      "en": "King of Wands",
+      "zh": "权杖国王"
+    },
+    "imagePath": "/assets/variants/wands-14/standard.webp",
+    "element": "Fire",
+    "story": {
+      "en": "A crowned ruler sits in profile holding a flowering wand. Lions and curling salamander forms decorate the throne and clothing, while a small lizard appears near the feet. The body is seated but attentive to the world beyond it. Waite emphasizes ardor and honesty; modern reflection can examine leadership that turns conviction into sustained responsibility.",
+      "zh": "戴冠的统治者侧身而坐，握着生叶的权杖。狮子与盘曲的火蜥蜴图案装点宝座和衣服，脚边还有一只小蜥蜴。身体坐定，注意力却投向外界。韦特强调热忱与诚实；现代反思可检视如何把信念转为持续负责的领导。"
+    },
+    "symbolism": [
+      {
+        "image": {
+          "en": "Lion-decorated throne",
+          "zh": "饰有狮子的宝座"
+        },
+        "traditional": {
+          "en": "Waite explicitly connects this ruler with the lion and describes an ardent, conscientious character.",
+          "zh": "韦特明确将这位统治者与狮子相连，并描述热忱且尽责的性格。"
+        },
+        "reflection": {
+          "en": "Lead through a purpose you can explain and conduct you can stand behind.",
+          "zh": "用说得清的目的与能负责的行为来领导。"
+        }
+      },
+      {
+        "image": {
+          "en": "Flowering wand",
+          "zh": "生叶的权杖"
+        },
+        "traditional": {
+          "en": "Waite describes the uplifted flowering wand and emphasizes honesty in his interpretation.",
+          "zh": "韦特描述举起的生叶权杖，并在解释中强调诚实。"
+        },
+        "reflection": {
+          "en": "A vision becomes trustworthy when promises and everyday decisions agree.",
+          "zh": "当承诺与日常决定一致时，愿景才值得信赖。"
+        }
+      }
+    ],
+    "upright": {
+      "keywords": [
+        {
+          "en": "Visionary leadership",
+          "zh": "有远见的领导"
+        },
+        {
+          "en": "Integrity in action",
+          "zh": "行动中的正直"
+        },
+        {
+          "en": "Stewardship",
+          "zh": "持续照管"
+        }
+      ],
+      "general": {
+        "en": "A strong direction can motivate others when it is paired with honest, sustained responsibility.",
+        "zh": "坚定方向若配合诚实且持续的责任，就能带动他人。"
+      },
+      "love": {
+        "en": "Share your intentions clearly and ensure that confidence leaves room for mutual choice.",
+        "zh": "清楚分享意图，并确保自信仍容得下双方选择。"
+      },
+      "career": {
+        "en": "Set direction, delegate real authority and remain accountable for the environment you create.",
+        "zh": "设定方向、授予真实权限，并为自己创造的环境负责。"
+      },
+      "personalGrowth": {
+        "en": "Grow from initiating ideas toward tending the people and systems that sustain them.",
+        "zh": "从启动想法，成长为照料支持它们的人与系统。"
+      },
+      "advice": {
+        "en": "Turn the vision into a few commitments that others can understand and evaluate.",
+        "zh": "把愿景变成几项他人能够理解与评价的承诺。"
+      }
+    },
+    "reversed": {
+      "keywords": [
+        {
+          "en": "Domineering leadership",
+          "zh": "专断领导"
+        },
+        {
+          "en": "Impatience",
+          "zh": "急躁"
+        },
+        {
+          "en": "Unkept vision",
+          "zh": "愿景未落实"
+        }
+      ],
+      "general": {
+        "en": "A forceful vision may be outrunning the patience and accountability needed to realize it.",
+        "zh": "强势愿景可能超前于实现它所需的耐心与问责。"
+      },
+      "love": {
+        "en": "Certainty about your own desires does not establish agreement; ask and listen.",
+        "zh": "确定自己的愿望不等于双方同意，需要询问并倾听。"
+      },
+      "career": {
+        "en": "Review whether shifting priorities or a dominant voice are exhausting the team.",
+        "zh": "检视不断变动的优先事项或强势声音是否正在耗损团队。"
+      },
+      "personalGrowth": {
+        "en": "Notice whether being the visionary has made ordinary follow-through feel beneath you.",
+        "zh": "留意愿景领袖的身份是否让你觉得日常落实不值得做。"
+      },
+      "advice": {
+        "en": "Invite honest feedback and honor one concrete promise before expanding the vision.",
+        "zh": "邀请诚实反馈，在扩展愿景前兑现一项具体承诺。"
+      }
+    },
+    "reflectionQuestions": [
+      {
+        "en": "Who can safely challenge my direction?",
+        "zh": "谁能够安全地质疑我的方向？"
+      },
+      {
+        "en": "Which everyday action would make my stated values credible?",
+        "zh": "哪项日常行动能让我的价值主张可信？"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A. E. Waite, The Pictorial Key to the Tarot (1910), Part III; Wikisource 1922 reprint",
+        "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+        "kind": "primary"
+      },
+      {
+        "title": "Owner-provided card image, visually checked against asset manifest",
+        "url": "/assets/variants/wands-14/standard.webp",
+        "kind": "visual"
+      }
+    ],
+    "themes": [
+      "leadership",
+      "vision",
+      "accountability"
+    ]
+  }
+]

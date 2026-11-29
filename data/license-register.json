@@ -974,6 +974,28 @@
       "publicDistributionAllowed": false
     }
   ],
-  "fonts": [],
+  "fonts": [
+    {
+      "family": "UnifrakturMaguntia",
+      "licenseStatus": "verified-OFL-1.1",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/unifrakturmaguntia/OFL.txt",
+      "evidence": "/fonts/licenses/unifrakturmaguntia-OFL.txt",
+      "distributionLicense": "SIL Open Font License 1.1; unchanged upstream files, license retained"
+    },
+    {
+      "family": "Cormorant Garamond",
+      "licenseStatus": "verified-OFL-1.1",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/cormorantgaramond/OFL.txt",
+      "evidence": "/fonts/licenses/cormorantgaramond-OFL.txt",
+      "distributionLicense": "SIL Open Font License 1.1; unchanged upstream files, license retained"
+    },
+    {
+      "family": "Noto Serif SC",
+      "licenseStatus": "verified-OFL-1.1",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifsc/OFL.txt",
+      "evidence": "/fonts/licenses/notoserifsc-OFL.txt",
+      "distributionLicense": "SIL Open Font License 1.1; unchanged upstream files, license retained"
+    }
+  ],
   "fontPolicy": "M1.1 uses system serif/sans only; do not redistribute font files; custom Gothic font licensing deferred to M1.2"
 }

@@ -1,0 +1,14 @@
+{
+  "fps": 58.8,
+  "frameTime": 17.01,
+  "stars": 110,
+  "dust": 50,
+  "particles": 160,
+  "backend": "WebGL 1 · FBM fields",
+  "dpr": 1,
+  "renderDpr": 1,
+  "width": 940,
+  "height": 620,
+  "status": "Running",
+  "frames": 141
+}

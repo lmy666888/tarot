@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "preset": "gothic",
+  "config": {
+    "background": {
+      "enabled": true,
+      "opacity": 0.78,
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50,
+      "brightness": 0.26,
+      "contrast": 1.3
+    },
+    "depth": {
+      "enabled": true,
+      "intensity": 0.3
+    },
+    "darkMatter": {
+      "enabled": true,
+      "density": 0.58,
+      "opacity": 0.8,
+      "flowSpeed": 0.16,
+      "spatialScale": 2.1,
+      "turbulence": 0.65,
+      "color": "#11141e"
+    },
+    "nebula": {
+      "enabled": true,
+      "opacity": 1,
+      "intensity": 2,
+      "motionSpeed": 0.94,
+      "color": "#304454"
+    },
+    "starfield": {
+      "enabled": true,
+      "count": 121,
+      "size": 1.15,
+      "brightness": 0.65,
+      "twinkle": 0.38
+    },
+    "goldenDust": {
+      "enabled": true,
+      "count": 200,
+      "size": 3.3,
+      "speed": 0.96,
+      "glow": 1.34,
+      "depthVariation": 0.8
+    },
+    "geometry": {
+      "enabled": true,
+      "scale": 1.07,
+      "opacity": 0.67,
+      "rotationSpeed": 1,
+      "lineBrightness": 2
+    },
+    "parallax": {
+      "enabled": true,
+      "strength": 18,
+      "smoothing": 0.15,
+      "depthIntensity": 0.99
+    },
+    "lighting": {
+      "enabled": true,
+      "ambient": 1.33,
+      "goldGlow": 0.68,
+      "contrast": 1.1,
+      "shadow": 0.35
+    },
+    "vignette": {
+      "enabled": true,
+      "intensity": 0.65
+    }
+  }
+}

@@ -1,0 +1,10 @@
+npm notice run tarot@0.0.0 test:e2e
+npm notice run PLAYWRIGHT_BROWSERS_PATH=.local/browsers playwright test mvp.spec.ts --grep Simplified Chinese reading --reporter=list
+
+Running 1 test using 1 worker
+
+(node:10508) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/mvp.spec.ts:51:1 › Simplified Chinese reading completes and saves with the same fixed cards (5.9s)
+
+  1 passed (6.3s)

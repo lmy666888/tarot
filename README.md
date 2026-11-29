@@ -1,24 +1,15 @@
-# Tarot — M1.1 Atmosphere Atelier
+# The Arcana — functional Tarot MVP
 
-Local independent repository: `/Users/mingyi/Projects/tarot`, sibling of `/Users/mingyi/Projects/snowmate`.
+A local bilingual Tarot experience with all 78 Owner supplied RWS images, six reading types, secure draws, animated revelation, original card knowledge, local symbolic interpretation, history and favorites. Current authority: `docs/MVP_MASTER_V3.txt`. The Arcana is configurable provisional branding.
 
-Current delivery: read `docs/M0_1_RECOVERY_REPORT.md` and `docs/M1_1_REPORT.md`. Historical M0 evidence remains in `docs/M0_REPORT.md`. The complete original requirements are preserved in `docs/MASTER_PROMPT.txt`. This stage contains no tarot product interface, random engine or AI integration.
+Run with Node 24: `npm ci` then `npm run dev`. Open http://127.0.0.1:4317/. Production: `npm run build` then `npm start`. Stop any existing development server on4317 first. No account, network AI or cloud storage is required.
 
-Setup: `python3 -m venv .venv` then `.venv/bin/python -m pip install -r requirements.txt`.
-Run `npm test`, `npm run audit:assets`, `npm run assets:build`. `npm run audit:release` currently fails because all 81 licenses are unverified. `npm run preview:audit` serves a diagnostic asset viewer only on 127.0.0.1:4317.
+Routes: `/`, `/reading`, `/reading/session`, `/reading/result`, `/encyclopedia`, `/encyclopedia/[id]`, `/history`, `/favorites`, `/settings`. The earlier `/design-lab` and `/audit.html` remain available. Product atmosphere is the exact Owner selection in `docs/config/owner-atmosphere-v1.json`; lab drafts cannot change it.
 
-The files in assets/originals are byte-identical copies; the Downloads source directory is untouched. Production lossless WebP derivatives are fidelity baselines, not final size-optimized delivery. No remote, deployment, external fonts, sound or paid AI.
+Reading starts with a fixed cryptographic shuffle of78 cards and independent orientations. Selection, animation, reload and language changes preserve that deck. Daily tarot reuses the first session on the browser's local calendar date. Save completed results explicitly to history. All product data stays in browser localStorage, separately from lab drafts; clearing browser data loses it. Invalid stored data is preserved until an explicit reset. Quota failures fall back to memory with a visible warning.
 
-## M0.1 status
+Knowledge distinguishes actual image observations, traditional symbols and modern reflective applications, in English and Simplified Chinese. The local rules engine combines actual card/orientation/position, category, elemental emphasis and contrasts. It does not claim free-text comprehension or prediction. Primary sources and visual-review notes are recorded in `docs/KNOWLEDGE_SOURCES_*.md`.
 
-Owner conditionally approved M0. M0.1 adds responsive contained-image audit frames, quality tiers, no-upscale Q88 variants, isolated license registry and four new tests. Run `npm run assets:variants` and `npm run audit:build` to regenerate. `npm test` now includes the original eight plus four M0.1 tests. Existing exact lossless baseline validation is unchanged.
+Checks: `npm run typecheck`, `npm run lint`, `npm run test:config`, `npm run test:e2e`, `npm run build`. For image integrity, create an isolated Python venv, install `requirements.txt`, run `npm test` and `npm run audit:assets`. Project-local browser install: `PLAYWRIGHT_BROWSERS_PATH=.local/browsers npx playwright install chromium`. `npm run measure:product` records actual local browser performance. `PLAYWRIGHT_BROWSERS_PATH=.local/browsers node scripts/record-product.mjs` reproduces the continuous browser walkthrough. See `docs/MVP_REPORT.md` and `docs/evidence/mvp/` for measured results and real browser media.
 
-M0.1 remains BLOCKED because the browser control surface did not produce the five requested actual viewport dimensions. See docs/M0_1_REPORT.md. M1.1 `/design-lab` has NOT been implemented; it becomes executable without another approval only after the M0.1 gate passes. Do not implement M1.2–M8.
-
-## Current delivery: M0.1 PASS + M1.1 implemented
-
-Read docs/M0_1_RECOVERY_REPORT.md and docs/M1_1_REPORT.md. Exact viewport infrastructure now uses independent project-local Chromium; original blocked reports are retained as history. M1.1 stops for Owner style review, with no M1.2–M8 work.
-
-Local app: `npm ci`, then `PLAYWRIGHT_BROWSERS_PATH=.local/browsers npx playwright install chromium` if browsers are absent; `npm run dev` serves `http://127.0.0.1:4317/design-lab` and `/audit.html`. Python `.venv` setup remains required for asset tests. `npm test`, `npm run test:config`, `npm run test:e2e`, `npm run typecheck`, `npm run lint`, `npm run build` are separate reproducible checks. `npm run measure:lab` captures actual desktop/mobile-emulated headed/headless samples and a browser video; it needs the local app running and a graphical macOS session for headed results.
-
-Switch presets; adjust layer parameters; Save locally restores current config after reload. Export JSON for durable handoff; importable defaults are in docs/config. Clean preview hides tool panels; Escape exits. Native background-tab measurement is limited by test environment, separately documented from controlled visibility-event verification. No physical-phone/GPU timer/long-heap measurements are claimed. No public deployment or remote repository.
+All81 supplied originals and Downloads sources remain unchanged. Fonts are self-hosted official OFL distributions with license copies. Existing supplied-art license provenance remains unresolved; `npm run audit:release` deliberately blocks public distribution.58 source faces have limited native resolution; no fabricated HD. No remote repository or public deployment was created. Historical M0/M1 reports remain historical evidence, superseded for current scope by v3.
