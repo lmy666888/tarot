@@ -1,0 +1,1580 @@
+# MASTER DEVELOPMENT PROMPT — Immersive AI Tarot Experience v2.0
+
+## 0. Role & Mission
+
+你现在担任本项目的 Principal Software Engineer、Creative Director、UI/UX Designer、Technical Artist 和 QA Lead。
+
+你的任务是设计并开发一个具有欧洲中世纪神秘主义艺术风格、电影级视觉表现、高质量 3D 卡牌交互和完整塔罗牌知识体系的沉浸式塔罗占卜网站。
+
+本项目不是普通的 Tarot Card Generator，也不是套用现成 SaaS 模板的 AI 聊天网站。
+
+我们要打造的是一个融合以下元素的数字艺术产品：
+
+- 欧洲中世纪哥特式艺术
+- 古老神秘学手抄本
+- 宇宙、星空与暗物质
+- 古典占星术与炼金术
+- 鎏金金属工艺
+- Rider–Waite–Smith 经典塔罗牌
+- AAA 游戏级抽卡仪式感
+- 现代 Web 3D 交互技术
+- AI 个性化塔罗解读
+
+最终用户进入网站时，应当感觉自己进入了一个独立的神秘学世界，而不是打开了一个普通网页。
+
+---
+
+# 1. Project Location & Isolation
+
+在本地 Projects 目录中创建一个独立项目，与现有 Snowmate 项目处于同一级目录。
+
+建议目录结构：
+
+```text
+Projects/
+├── snow-mate/
+├── tarot/
+└── other-projects/
+```
+
+首先检查实际目录结构，不要假设绝对路径。
+
+项目暂定技术名称为 `tarot`，最终品牌名称由 Owner 决定。
+
+严格要求：
+
+- 不得修改 Snowmate 项目。
+- 不得修改 Vibe Learning AI 或其他现有项目。
+- 独立 Git Repository。
+- 独立依赖管理。
+- 独立环境变量。
+- 独立开发服务器。
+- 独立构建与部署流程。
+- 不得擅自创建远程仓库或进行公开部署。
+- 不得覆盖、删除或移动用户提供的原始素材。
+
+---
+
+# 2. Development Governance
+
+采用 Milestone-Based Development，而不是一次性生成整个网站。
+
+每个里程碑必须遵循：
+
+1. 检查现有项目与依赖。
+2. 明确当前开发范围。
+3. 提出实现方案。
+4. 完成当前里程碑。
+5. 运行测试。
+6. 进行真实浏览器视觉检查。
+7. 提供桌面端和移动端截图。
+8. 汇报实现结果、风险及未完成事项。
+9. 等待 Owner 审批。
+10. 获得批准后才能进入下一阶段。
+
+禁止：
+
+- 未经审批自动进入下一里程碑。
+- 为了追求开发速度降低视觉标准。
+- 用占位图片冒充正式素材。
+- 用静态截图冒充真实交互。
+- 将未实现的功能标记为已完成。
+- 在没有实际运行测试的情况下声称测试通过。
+- 未经批准擅自改变产品定位、视觉语言或核心交互。
+
+创建以下长期项目规范文件：
+
+```text
+AGENTS.md
+docs/PRODUCT_SPEC.md
+docs/DESIGN_SYSTEM.md
+docs/ART_DIRECTION.md
+docs/ASSET_MANIFEST.md
+docs/ANIMATION_SPEC.md
+docs/ARCHITECTURE.md
+docs/ROADMAP.md
+docs/ACCEPTANCE_CRITERIA.md
+docs/DECISIONS.md
+```
+
+将本 Master Prompt 中的长期约束写入上述文件，使后续 Coding Agent 在新的 Session 中仍然能够遵循统一标准。
+
+---
+
+# 3. Source Assets — Mandatory
+
+Owner 已提供一套完整的 Rider–Waite–Smith 塔罗牌素材，以及背景、卡背和阅读区域装饰素材。
+
+预计总数：
+
+| Asset Category | Quantity |
+|---|---:|
+| Major Arcana | 22 |
+| Swords | 14 |
+| Wands | 14 |
+| Cups | 14 |
+| Pentacles | 14 |
+| Background | 1 |
+| Card Back | 1 |
+| Reading Decoration | 1 |
+| Total | 81 |
+
+实际文件数量、文件名、扩展名和内容必须通过本地审计确认。
+
+## 3.1 Original Decorative Assets
+
+优先识别以下用户提供的原始素材：
+
+- `背景.JPG`
+- `牌面背面.JPG`
+- `阅读部分边缘装饰.PNG`
+
+这些素材是正式视觉资产，不是临时设计参考。
+
+### Background Asset
+
+将用户提供的背景图作为网站整体视觉世界的基础。
+
+在不破坏原始构图的情况下，通过以下技术增强背景：
+
+- Layered depth
+- Animated nebula
+- Dark matter flow
+- Volumetric glow
+- Golden dust
+- Atmospheric fog
+- Slow parallax
+- Subtle vignette
+
+不得直接用一张新的 AI 生成星空背景替换原图。
+
+### Card Back Asset
+
+用户提供的卡背必须用于：
+
+- 初始未翻开的塔罗牌
+- 牌组展示
+- 洗牌动画
+- 抽牌动画
+- 卡牌翻转前的背面
+- 牌阵中尚未揭晓的卡牌
+
+可以通过 CSS、Shader 或独立光照层增强金属质感，但不得破坏原始图案。
+
+### Reading Decoration Asset
+
+用户提供的阅读区域边缘装饰应当用于：
+
+- 塔罗牌故事阅读区域
+- 占卜结果页面
+- 正位与逆位解读区域
+- AI 解读区域
+- 古典章节边框
+
+必须与背景和正文自然融合，不能像一张矩形图片一样生硬地贴在网页上。
+
+优先采用适合素材结构的 CSS Mask、透明图层、Nine-slice Border 或独立装饰组件。
+
+---
+
+# 4. Complete Tarot Asset Registry
+
+必须建立完整的 78 张塔罗牌资产注册表。
+
+不得仅根据文件名前缀推断牌组归属。
+
+特别注意：星币十此前出现在圣杯素材批次中，原始命名可能为 `V10.JPG`，其余星币使用 X 前缀。必须以实际牌面内容和本地文件为准。
+
+## 4.1 Major Arcana — 22 Cards
+
+| ID | English | 中文 |
+|---|---|---|
+| 00 | The Fool | 愚者 |
+| 01 | The Magician | 魔术师 |
+| 02 | The High Priestess | 女祭司 |
+| 03 | The Empress | 皇后 |
+| 04 | The Emperor | 皇帝 |
+| 05 | The Hierophant | 教皇 |
+| 06 | The Lovers | 恋人 |
+| 07 | The Chariot | 战车 |
+| 08 | Strength | 力量 |
+| 09 | The Hermit | 隐士 |
+| 10 | Wheel of Fortune | 命运之轮 |
+| 11 | Justice | 正义 |
+| 12 | The Hanged Man | 倒吊人 |
+| 13 | Death | 死神 |
+| 14 | Temperance | 节制 |
+| 15 | The Devil | 恶魔 |
+| 16 | The Tower | 高塔 |
+| 17 | The Star | 星星 |
+| 18 | The Moon | 月亮 |
+| 19 | The Sun | 太阳 |
+| 20 | Judgement | 审判 |
+| 21 | The World | 世界 |
+
+大阿尔卡那原始素材预计以数字 0–21 命名，实际扩展名必须经过审计。
+
+严格保留 Rider–Waite–Smith 的编号体系，其中 Strength 为 VIII，Justice 为 XI。
+
+## 4.2 Minor Arcana — 56 Cards
+
+包含四个牌组：
+
+| Suit | 中文 | Element |
+|---|---|---|
+| Swords | 宝剑 | Air |
+| Wands | 权杖 | Fire |
+| Cups | 圣杯 | Water |
+| Pentacles | 星币 | Earth |
+
+每个牌组必须完整包含：
+
+```text
+01 Ace
+02 Two
+03 Three
+04 Four
+05 Five
+06 Six
+07 Seven
+08 Eight
+09 Nine
+10 Ten
+11 Page
+12 Knight
+13 Queen
+14 King
+```
+
+## 4.3 Pentacles Original Asset Mapping
+
+| Original Asset | Card |
+|---|---|
+| X1.JPG | Ace of Pentacles |
+| X2.JPG | Two of Pentacles |
+| X3.JPG | Three of Pentacles |
+| X4.WEBP | Four of Pentacles |
+| X5.JPG | Five of Pentacles |
+| X6.JPG | Six of Pentacles |
+| X7.WEBP | Seven of Pentacles |
+| X8.WEBP | Eight of Pentacles |
+| X9.JPG | Nine of Pentacles |
+| V10.JPG（待核实） | Ten of Pentacles |
+| X11.WEBP | Page of Pentacles |
+| X12.WEBP | Knight of Pentacles |
+| X13.JPG | Queen of Pentacles |
+| X14.JPG | King of Pentacles |
+
+其他牌组同样建立经过实际核验的显式映射。
+
+---
+
+# 5. Asset Processing Pipeline
+
+原始素材存在不同的：
+
+- Resolution
+- Aspect ratio
+- Image format
+- Border style
+- Color temperature
+- Paper texture
+- Compression quality
+
+必须建立非破坏性的资源处理流程。
+
+建议结构：
+
+```text
+assets/
+└── originals/
+    ├── major/
+    ├── swords/
+    ├── wands/
+    ├── cups/
+    ├── pentacles/
+    └── decorative/
+
+public/
+└── assets/
+    ├── tarot/
+    │   ├── major/
+    │   ├── swords/
+    │   ├── wands/
+    │   ├── cups/
+    │   └── pentacles/
+    ├── backgrounds/
+    ├── decorations/
+    └── card-back/
+```
+
+标准化输出示例：
+
+```text
+major-00.webp
+major-21.webp
+swords-01.webp
+swords-14.webp
+wands-01.webp
+cups-01.webp
+pentacles-01.webp
+pentacles-14.webp
+```
+
+处理规则：
+
+- 永久保留原始文件。
+- 不得拉伸牌面。
+- 不得裁掉罗马数字。
+- 不得裁掉英文牌名。
+- 不得裁掉具有象征意义的原画内容。
+- 不得擅自改变原画颜色。
+- 不得使用生成式 AI 重绘牌面。
+- 不得使用生成式 AI 补充原画不存在的细节。
+- 不得将低分辨率图片伪装成真实高清素材。
+- 可以使用无损或合理质量的 WebP 优化。
+- 使用统一的卡牌外部容器处理宽高比差异。
+- 正位与逆位使用同一张图片，通过旋转实现。
+
+建立机器可读的 `asset-manifest.json`。
+
+每个资产至少包含：
+
+```typescript
+interface TarotAsset {
+  id: string;
+  suit: string;
+  rank: number;
+  originalFilename: string;
+  originalPath: string;
+  optimizedPath: string;
+  width: number;
+  height: number;
+  aspectRatio: number;
+  checksum: string;
+  verificationStatus: string;
+  licenseStatus: string;
+}
+```
+
+实现自动检查：
+
+- 78 张牌是否全部存在。
+- 是否存在重复牌。
+- 是否存在错误分类。
+- 是否存在缺失文件。
+- 是否存在无法解码的图片。
+- 是否存在路径大小写错误。
+- 是否存在重复 ID。
+- 是否存在未核实版权的资源。
+
+如果实际资源不完整，必须停止对应资产处理并报告缺失项，禁止自行下载替代素材。
+
+---
+
+# 6. Visual Art Direction
+
+## 6.1 Overall Design Language
+
+核心视觉关键词：
+
+```text
+Medieval Gothic
+Dark Fantasy
+Mysticism
+Illuminated Manuscript
+Celestial
+Occult
+Alchemy
+Antique Gold
+Sacred Geometry
+Astral Atmosphere
+Cinematic
+Luxury
+Immersive
+```
+
+网站应该具有：
+
+- 欧洲中世纪神秘学手抄本的历史质感。
+- 哥特式教堂与古典宗教建筑的空间感。
+- 神秘学仪式的庄严感。
+- 宇宙深处的未知感。
+- 古老金属器物的高级质感。
+- 游戏级交互的沉浸感。
+
+禁止以下设计方向：
+
+- 普通 SaaS Dashboard。
+- 大量现代白色圆角卡片。
+- 廉价紫色渐变背景。
+- 普通 Bootstrap 风格。
+- 卡通化塔罗牌。
+- 过度赛博朋克。
+- 高饱和霓虹灯。
+- 大面积现代无衬线标题。
+- Emoji 作为主要视觉符号。
+- 无意义的玻璃拟态堆叠。
+- 通用 AI 网站模板。
+
+## 6.2 Color System
+
+建议初始 Design Tokens：
+
+```css
+--color-void: #07070C;
+--color-obsidian: #0D0D16;
+--color-abyss: #151322;
+--color-antique-gold: #B89A5C;
+--color-bright-gold: #E5CD91;
+--color-aged-bronze: #80663C;
+--color-parchment: #D8CBB3;
+--color-muted-text: #918B85;
+--color-blood-red: #682B35;
+--color-mystic-purple: #33243F;
+--color-celestial-blue: #24394F;
+```
+
+以上为初始候选色板，必须结合真实素材进行视觉校准。
+
+金色不能仅仅表现为纯黄色。
+
+应当表现出：
+
+- Metallic reflection
+- Antique patina
+- Brushed gold
+- Engraved edges
+- Directional highlights
+- Subtle surface imperfections
+
+## 6.3 Typography
+
+采用欧洲中世纪 Blackletter 与古典 Serif 的混合字体体系。
+
+标题：
+
+- Blackletter
+- Gothic Script
+- Medieval Calligraphy
+
+候选字体：
+
+- UnifrakturMaguntia
+- UnifrakturCook
+- Pirata One
+
+正文候选字体：
+
+- Cormorant Garamond
+- EB Garamond
+- Cinzel
+
+重要章节的首字母采用 Illuminated Drop Cap，即中世纪手抄本式装饰性大写首字母。
+
+Blackletter 主要用于品牌标题、仪式标题和章节标题。
+
+长篇正文必须保持良好的阅读体验，禁止所有文字都使用难以辨认的哥特字体。
+
+中文使用与古典风格兼容的衬线字体。
+
+字体文件必须经过许可核验。
+
+## 6.4 Decorative Language
+
+允许使用：
+
+- Astrological circles
+- Alchemical symbols
+- Sacred geometry
+- Celestial charts
+- Crescent moons
+- Sun motifs
+- Constellations
+- Engraved borders
+- Gothic arches
+- Medieval floral ornaments
+
+装饰元素必须服务于视觉层级，不能遮挡卡牌或正文。
+
+---
+
+# 7. Global Atmospheric Rendering Engine
+
+整个网站应具有持续存在的动态环境，而不是每个页面独立加载一张背景图。
+
+建议建立：
+
+```text
+AtmosphereEngine
+├── BackgroundLayer
+├── NebulaLayer
+├── DarkMatterLayer
+├── StarfieldLayer
+├── GoldenDustLayer
+├── LightingLayer
+├── ParallaxLayer
+└── VignetteLayer
+```
+
+视觉层次：
+
+Layer 0 — 用户提供的原始背景图。
+
+Layer 1 — 缓慢流动的暗物质与星云。
+
+Layer 2 — 远处星体与低频闪烁。
+
+Layer 3 — 缓慢漂浮的金色星尘。
+
+Layer 4 — 神秘学符号与仪式法阵。
+
+Layer 5 — 实际页面内容及交互卡牌。
+
+背景要求：
+
+- 覆盖整个 viewport。
+- 页面切换时保持视觉连续性。
+- 动画不应产生明显循环断点。
+- 粒子不得遮挡文字。
+- 鼠标移动时允许轻微空间视差。
+- 移动端适当降低粒子密度。
+- 后台标签页暂停非必要动画。
+- 支持 prefers-reduced-motion。
+- WebGL 不可用时提供 CSS 或 Canvas fallback。
+
+---
+
+# 8. Landing Page
+
+首页不是信息堆叠页面，而是进入神秘世界的入口。
+
+首屏应采用全屏沉浸式设计。
+
+视觉组成：
+
+- 顶部克制的品牌标识与导航。
+- 中央哥特式主标题。
+- 缓慢旋转或漂浮的塔罗牌。
+- 背后具有空间层次的占星法阵。
+- 金色星尘与暗物质流动。
+- 简洁的仪式入口按钮。
+- 底部低调的滚动提示。
+
+候选英文文案：
+
+```text
+THE ARCANA
+
+Beyond the Veil of Fate
+
+The cards do not command your destiny.
+They illuminate the paths before you.
+
+Begin Your Reading
+```
+
+以上为候选文案，不是已经批准的最终品牌名称。
+
+主按钮不能是普通矩形 CTA。
+
+应当具有：
+
+- 古典金属边框。
+- 精细雕刻感。
+- Hover 时沿边缘流动的金色光泽。
+- 点击时进入仪式场景的连续转场。
+
+禁止在首页首屏放置大量功能介绍卡片，破坏沉浸感。
+
+---
+
+# 9. Tarot Reading User Journey
+
+设计完整的占卜仪式流程：
+
+```text
+Enter the Sanctuary
+        ↓
+Choose a Reading
+        ↓
+Set Your Intention
+        ↓
+Shuffle the Deck
+        ↓
+Select Your Cards
+        ↓
+Card Ascension
+        ↓
+Card Rotation
+        ↓
+Card Revelation
+        ↓
+Read the Symbols
+        ↓
+Receive Interpretation
+        ↓
+Save or Begin Again
+```
+
+每一步必须具有清晰的状态转换。
+
+用户不能因为动画延迟、重复点击或页面切换而进入错误状态。
+
+## 9.1 Reading Types
+
+建议按优先级实现：
+
+P0:
+
+- Single Card Reading
+- Three Card Reading
+- Daily Tarot
+
+P1:
+
+- Love & Relationship
+- Career & Direction
+- Personal Growth
+- Decision Reading
+
+P2:
+
+- Celtic Cross
+- Custom Spread
+
+三牌牌阵至少支持：
+
+- Past / Present / Future
+- Situation / Challenge / Advice
+- Mind / Heart / Action
+
+牌阵定义应当是结构化数据，而不是在每个页面硬编码。
+
+---
+
+# 10. AAA-Level Tarot Card Interaction
+
+这是整个产品最重要的核心功能之一。
+
+抽卡交互参考原神等高品质游戏的揭晓仪式感，但不得直接复制其品牌资产、UI 或游戏素材。
+
+核心动画顺序：
+
+**卡牌选中 → 卡牌放大 → 空间聚焦 → 3D 旋转 → 能量汇聚 → 正逆位揭秘 → 稳定展示 → 文字解读**
+
+## 10.1 Deck Presentation
+
+牌组初始状态使用 Owner 提供的卡背素材。
+
+支持：
+
+- Stacked deck
+- Fan layout
+- Horizontal card selection
+- 3D depth
+- Perspective transform
+- Natural shadows
+
+牌组应具有真实纸牌堆叠的空间感，而不是简单平铺 78 张图片。
+
+## 10.2 Hover Interaction
+
+鼠标悬停时：
+
+- 卡牌轻微抬升。
+- 卡牌平滑放大。
+- 根据鼠标位置产生轻微 3D Tilt。
+- 金色边缘产生细微反射。
+- 相邻卡牌可以产生轻微空间让位。
+- 背景光照随焦点变化。
+
+建议参数：
+
+```text
+Hover scale: 1.05–1.12
+Tilt range: ±8°
+Lift: 12–24px
+Transition: 250–450ms
+```
+
+参数需要经过实际视觉测试。
+
+## 10.3 Shuffle Animation
+
+洗牌必须具有真实可感知的过程：
+
+- 卡组分离。
+- 卡牌交错移动。
+- 卡牌重新汇聚。
+- 牌组恢复稳定。
+- 伴随克制的金色粒子。
+
+视觉动画和随机抽牌算法必须分离。
+
+动画不得影响抽牌公平性。
+
+## 10.4 Card Revelation Sequence
+
+Stage A — Selection
+
+用户点击未翻开的卡牌。
+
+Stage B — Ascension
+
+卡牌从牌组中脱离，向屏幕中心移动并放大。
+
+Stage C — Focus
+
+背景逐渐变暗，其他卡牌降低视觉权重，选中牌成为唯一焦点。
+
+Stage D — Energy Gathering
+
+卡牌周围出现旋转的占星法阵、金色星尘及对应牌组的元素特效。
+
+Stage E — Rotation
+
+卡牌围绕 Y 轴进行真实的 3D 翻转。
+
+翻转中点由卡背切换至原始牌面。
+
+Stage F — Orientation Revelation
+
+根据抽牌结果，牌面显示为：
+
+- Upright：0°
+- Reversed：180°
+
+正逆位通过牌面平面旋转实现，不得与 3D 翻面逻辑混淆。
+
+Stage G — Impact
+
+牌面揭晓时出现克制但具有力量感的光环、粒子扩散和元素能量释放。
+
+Stage H — Settling
+
+卡牌缓慢回到稳定展示状态，随后出现名称、正逆位标识和解读入口。
+
+完整揭牌动画建议控制在 2.5–4 秒。
+
+提供跳过动画功能。
+
+禁止：
+
+- 无意义的快速闪屏。
+- 高频强烈白光。
+- 卡牌突然跳跃。
+- 卡牌翻转过程中出现镜像文字。
+- 牌面穿模。
+- 揭牌结束后无法继续操作。
+- 每张牌都播放过度冗长的动画。
+
+---
+
+# 11. Five Elemental VFX Themes
+
+必须针对五个牌组建立独立视觉主题，但共享同一个动画引擎。
+
+## Major Arcana — Cosmic / Fate
+
+- 古老占星法阵。
+- 深紫色星云。
+- 金色星尘。
+- 星体轨迹。
+- 神秘空间扭曲。
+- 古典神圣几何。
+
+## Swords — Air
+
+- 银蓝色风流。
+- 细长光刃。
+- 冷色粒子。
+- 空气扰动。
+- 克制的银色金属反光。
+
+## Wands — Fire
+
+- 暗红色火焰。
+- 金色余烬。
+- 热浪扰动。
+- 琥珀色光照。
+- 向上升腾的能量。
+
+## Cups — Water
+
+- 深蓝色流体。
+- 月光。
+- 水纹扩散。
+- 漂浮水滴。
+- 柔和的银蓝色光晕。
+
+## Pentacles — Earth
+
+- 古铜金属质感。
+- 矿物晶体。
+- 墨绿色能量。
+- 金色几何符号。
+- 沉稳厚重的粒子运动。
+
+统一使用配置驱动：
+
+```typescript
+interface ElementalTheme {
+  id: string;
+  primaryColor: string;
+  secondaryColor: string;
+  particleType: string;
+  particleDensity: number;
+  glowIntensity: number;
+  motionSpeed: number;
+  ringStyle: string;
+  revealEffect: string;
+}
+```
+
+不得为五个牌组复制五套完全独立的渲染代码。
+
+允许后续为重要单牌增加专属特效，但当前优先完成五大主题。
+
+---
+
+# 12. Tarot Knowledge Database
+
+必须为全部 78 张牌建立完整的结构化知识数据。
+
+每张牌至少包含：
+
+```typescript
+interface TarotCard {
+  id: string;
+  arcana: "major" | "minor";
+  suit: "major" | "swords" | "wands" | "cups" | "pentacles";
+  rank: number;
+  name: {
+    en: string;
+    zh: string;
+  };
+  romanNumeral?: string;
+  imagePath: string;
+  element?: string;
+  story: LocalizedText;
+  symbolism: SymbolismEntry[];
+  upright: CardMeaning;
+  reversed: CardMeaning;
+  reflectionQuestions: LocalizedText[];
+  sources: SourceReference[];
+}
+```
+
+```typescript
+interface CardMeaning {
+  keywords: LocalizedText[];
+  general: LocalizedText;
+  love: LocalizedText;
+  career: LocalizedText;
+  personalGrowth: LocalizedText;
+  advice: LocalizedText;
+}
+```
+
+每张牌必须提供：
+
+1. 中文名称。
+2. 英文名称。
+3. 原始牌面。
+4. 牌面故事。
+5. 画面中真实存在的象征元素。
+6. 正位关键词。
+7. 正位完整含义。
+8. 逆位关键词。
+9. 逆位完整含义。
+10. 感情方面的解读。
+11. 事业方面的解读。
+12. 个人成长方面的解读。
+13. 可供用户思考的问题。
+14. 内容参考来源。
+
+禁止仅使用一两句通用文字填充全部牌面。
+
+例如，Death 不能简单解释为死亡或灾难，而应当介绍其在传统塔罗解读中所代表的结束、转变和更新。
+
+The Tower 不能被描述为用户必然遭遇现实灾难。
+
+所有内容应当区分：
+
+- 牌面中实际存在的图像。
+- 传统塔罗象征解释。
+- 现代反思性解读。
+
+不得编造历史来源。
+
+---
+
+# 13. Random Drawing & Orientation Engine
+
+抽牌逻辑必须独立于 UI 和动画。
+
+```typescript
+interface DrawnCard {
+  cardId: string;
+  orientation: "upright" | "reversed";
+  positionId: string;
+  drawnAt: string;
+}
+```
+
+要求：
+
+- 使用无偏差随机抽样。
+- 使用 Web Crypto API 或经过验证的随机实现。
+- 使用正确实现的 Fisher–Yates Shuffle。
+- 同一牌阵内不得重复抽取同一张牌。
+- 每张牌独立决定正逆位。
+- 默认正位与逆位概率均为 50%。
+- 抽牌结果生成后保持不可变。
+- 页面重新渲染不得重新随机。
+- 动画不得修改抽牌结果。
+- AI 不得决定抽取哪张牌。
+- AI 不得修改已经生成的牌阵。
+
+随机算法需要独立单元测试。
+
+测试应覆盖：
+
+- 78 张牌的完整性。
+- 无重复抽牌。
+- 正逆位生成。
+- 牌阵容量限制。
+- 固定测试随机源下的可复现结果。
+- 重复点击。
+- 中途取消。
+- 页面刷新后的状态恢复策略。
+
+---
+
+# 14. Reading Result Page
+
+结果页面应当像一本展开的中世纪神秘学手抄本。
+
+使用 Owner 提供的阅读区域边缘装饰。
+
+桌面端建议采用：
+
+- 左侧：大尺寸塔罗牌展示。
+- 右侧：牌名、正逆位、故事与象征解释。
+- 下方：完整牌阵综合解读。
+
+移动端采用纵向阅读布局。
+
+每张牌的阅读区域包含：
+
+```text
+CARD NAME
+
+Orientation
+
+The Story
+Symbolism
+Meaning
+Love & Relationships
+Career & Direction
+Personal Growth
+Guidance
+```
+
+正文采用古典 Serif 字体。
+
+重要章节采用装饰性首字母。
+
+允许用户：
+
+- 点击卡牌查看大图。
+- 在正位和逆位知识内容之间切换。
+- 查看画面象征解释。
+- 阅读完整牌面故事。
+- 返回当前牌阵。
+
+注意：用户在知识图鉴中切换正逆位时，不得修改真实占卜记录。
+
+---
+
+# 15. Tarot Encyclopedia
+
+开发独立的塔罗牌图鉴。
+
+用户可以不进行占卜，直接探索全部 78 张牌。
+
+支持五个分类：
+
+- Major Arcana
+- Swords
+- Wands
+- Cups
+- Pentacles
+
+支持：
+
+- 分类筛选。
+- 中英文搜索。
+- 牌名搜索。
+- 关键词搜索。
+- 正逆位切换。
+- 单牌详情。
+- 原画放大。
+- 前一张与后一张导航。
+- 牌面故事阅读。
+- 象征元素介绍。
+
+图鉴不能使用普通电商商品列表风格。
+
+建议采用古老收藏馆、神秘档案室或塔罗图书馆的视觉方向。
+
+---
+
+# 16. AI Interpretation Architecture
+
+AI 解读作为后续里程碑实现。
+
+在初始视觉阶段不需要调用任何付费 AI API。
+
+必须先完成：
+
+- 本地牌组数据。
+- 随机抽牌。
+- 正逆位逻辑。
+- 牌阵系统。
+- 静态知识解读。
+- 完整交互体验。
+
+之后再引入 AI Provider。
+
+```typescript
+interface InterpretationRequest {
+  question: string;
+  spreadId: string;
+  cards: DrawnCard[];
+  locale: "en" | "zh";
+}
+```
+
+AI 应当基于：
+
+- 用户提出的问题。
+- 实际抽取的卡牌。
+- 每张牌的正逆位。
+- 每张牌所在的牌阵位置。
+- 本地知识数据库。
+
+AI 不得：
+
+- 擅自替换抽出的卡牌。
+- 编造用户没有抽到的牌。
+- 将塔罗解读描述为科学预测。
+- 声称能够准确预测未来。
+- 以塔罗结果代替医疗、法律或金融专业建议。
+- 通过恐惧、诅咒或灾难预测诱导用户付费。
+
+AI 输出应当提供有连贯性的综合解读，而不是机械拼接每张牌的定义。
+
+API Key 只能存在于服务端环境变量。
+
+不得暴露至客户端。
+
+不得未经 Owner 批准调用付费 API。
+
+---
+
+# 17. Audio & Sound Design
+
+为未来声音设计预留统一接口。
+
+建议声音类型：
+
+- 深沉的环境氛围音。
+- 卡牌移动音。
+- 纸牌洗牌音。
+- 金属共鸣音。
+- 神秘能量汇聚音。
+- 揭牌音。
+- 阅读环境音。
+
+不同牌组可以具有不同的声音质感。
+
+默认不自动播放声音。
+
+必须由用户主动开启。
+
+提供：
+
+- Master volume。
+- Ambient volume。
+- SFX volume。
+- Mute。
+
+当前用户没有提供正式音频素材，因此不得擅自下载或生成声音并将其标记为最终资产。
+
+初期只预留 Audio Engine 接口。
+
+---
+
+# 18. Technical Architecture
+
+推荐技术栈：
+
+```text
+Framework: Next.js + React
+Language: TypeScript
+Styling: Tailwind CSS + CSS Custom Properties
+UI Motion: Motion / Framer Motion
+3D Rendering: Three.js + React Three Fiber
+Testing: Vitest + Playwright
+Deployment Target: Vercel
+```
+
+以上是推荐方案，而非必须无条件安装的依赖。
+
+在 M0 中评估：
+
+- CSS 3D 是否足以完成卡牌交互。
+- Canvas 是否足以完成粒子系统。
+- 是否确实需要 Three.js。
+- 是否需要独立 Shader。
+- 移动端 GPU 性能。
+- Bundle Size。
+- SSR 与客户端渲染边界。
+
+不要为了简单卡牌翻转而引入不必要的大型 3D 依赖。
+
+只有当真实视觉效果需要时才引入 WebGL。
+
+推荐架构：
+
+```text
+src/
+├── app/
+├── components/
+│   ├── atmosphere/
+│   ├── tarot/
+│   ├── reading/
+│   ├── encyclopedia/
+│   ├── ornaments/
+│   └── ui/
+├── engines/
+│   ├── tarot/
+│   ├── animation/
+│   ├── atmosphere/
+│   └── audio/
+├── data/
+│   ├── cards/
+│   ├── spreads/
+│   └── themes/
+├── features/
+│   ├── reading/
+│   ├── encyclopedia/
+│   └── interpretation/
+├── providers/
+├── hooks/
+├── lib/
+├── styles/
+├── types/
+└── tests/
+```
+
+核心原则：
+
+- UI 与业务逻辑分离。
+- 动画与随机算法分离。
+- 牌面数据与组件分离。
+- 元素主题配置与渲染引擎分离。
+- AI Provider 与塔罗知识库分离。
+- 原始资源与生产资源分离。
+
+---
+
+# 19. Reading State Machine
+
+使用明确的状态机管理完整抽牌流程。
+
+```typescript
+type ReadingState =
+  | "idle"
+  | "selecting-spread"
+  | "setting-intention"
+  | "shuffling"
+  | "selecting-cards"
+  | "revealing"
+  | "revealed"
+  | "interpreting"
+  | "completed"
+  | "error";
+```
+
+必须防止：
+
+- 重复抽牌。
+- 动画播放期间错误点击。
+- 牌阵尚未完成就请求综合解读。
+- 揭牌动画重复执行。
+- 页面卸载后继续运行无效动画。
+- 多个状态同时修改同一张卡牌。
+
+实现清晰的状态转移规则和测试。
+
+---
+
+# 20. Responsive Design & Accessibility
+
+网站必须适配：
+
+- Desktop。
+- Laptop。
+- Tablet。
+- Mobile。
+
+至少测试以下 viewport：
+
+```text
+1920 × 1080
+1440 × 900
+1280 × 720
+768 × 1024
+390 × 844
+```
+
+移动端不能只是缩小桌面网页。
+
+需要独立考虑：
+
+- 触摸交互。
+- 卡牌滑动选择。
+- 单手操作。
+- 纵向阅读。
+- 安全区域。
+- 动画性能。
+- 动态 viewport 高度。
+- 无 Hover 环境。
+
+支持：
+
+- Keyboard navigation。
+- Accessible card labels。
+- Screen reader。
+- Visible focus。
+- Reduced motion。
+- 动画跳过。
+- 足够的正文对比度。
+
+核心占卜功能不得依赖 WebGL 才能正常使用。
+
+---
+
+# 21. Performance Requirements
+
+必须考虑真实设备的性能，而不是只在高性能 MacBook 上测试。
+
+要求：
+
+- 首屏优先加载必要素材。
+- 78 张高清牌面不得全部阻塞首屏。
+- 使用 Lazy Loading。
+- 使用合理的图片缓存。
+- 卡背与核心装饰素材可以预加载。
+- 即将揭晓的牌面应提前完成解码。
+- 根据设备性能调整粒子密度。
+- 不可见动画暂停。
+- 页面卸载时释放 WebGL、Canvas 和事件监听资源。
+- 不得出现持续增长的内存占用。
+
+性能目标：
+
+- 桌面端交互尽可能接近 60 FPS。
+- 移动端提供稳定且流畅的降级效果。
+- LCP 目标不超过 2.5 秒。
+- CLS 目标不超过 0.1。
+- INP 目标不超过 200ms。
+
+必须注明测试环境和实际测量结果。
+
+不得将目标值冒充实际测试结果。
+
+---
+
+# 22. Development Roadmap
+
+## M0 — Foundation & Asset Audit
+
+目标：
+
+- 创建独立项目。
+- 检查全部原始资源。
+- 验证完整 78 张牌。
+- 核验三个装饰素材。
+- 建立 Asset Manifest。
+- 建立非破坏性资源处理流程。
+- 确定技术栈。
+- 建立项目文档和开发规范。
+
+M0 不开发完整业务功能。
+
+交付：
+
+- 项目目录。
+- 素材审计报告。
+- 78 张牌的映射表。
+- 资源缺失与重复检查。
+- 技术选型报告。
+- Roadmap。
+- 初步性能预算。
+
+完成后停止，等待 Owner 审批。
+
+## M1 — Art Direction & Design System
+
+目标：
+
+- 建立完整色彩体系。
+- 建立 Blackletter 与 Serif 字体体系。
+- 建立鎏金金属组件。
+- 实现背景素材嵌合。
+- 实现动态宇宙环境。
+- 实现装饰性边框。
+- 实现卡背材质展示。
+
+提供独立的 Design System Preview 页面。
+
+交付真实浏览器截图与动画演示。
+
+未经视觉批准不得进入 M2。
+
+## M2 — Landing & Reading Entrance
+
+目标：
+
+- 沉浸式首页。
+- 全屏背景。
+- 哥特式标题。
+- 卡牌展示。
+- 占星法阵。
+- 仪式入口。
+- 牌阵选择页面。
+- 用户问题输入区域。
+
+## M3 — 3D Tarot Interaction Engine
+
+目标：
+
+- 牌组堆叠。
+- 扇形展开。
+- Hover。
+- 洗牌。
+- 选牌。
+- 放大。
+- 3D 翻转。
+- 正逆位揭晓。
+- 五大牌组 VFX。
+- 动画跳过与性能降级。
+
+M3 是重点视觉验收阶段。
+
+必须提供真实运行录屏或可操作演示，不能只提供静态截图。
+
+## M4 — Complete Tarot Knowledge System
+
+目标：
+
+- 78 张牌的完整数据。
+- 中英文牌名。
+- 牌面故事。
+- 象征元素。
+- 正位解释。
+- 逆位解释。
+- 多维度解读。
+- Tarot Encyclopedia。
+
+## M5 — Complete Reading Experience
+
+目标：
+
+- 随机抽牌。
+- 正逆位算法。
+- 单牌牌阵。
+- 三牌牌阵。
+- 每日塔罗。
+- 牌阵位置定义。
+- 阅读结果页面。
+- 完整状态机。
+- 本地解读。
+
+## M6 — AI Interpretation
+
+目标：
+
+- AI Provider 接口。
+- 结构化请求与响应。
+- 基于真实牌阵的综合解读。
+- 服务端安全。
+- 错误处理。
+- Mock Provider。
+- 成本控制。
+
+真实 API 接入需要 Owner 单独批准。
+
+## M7 — Persistence & Personal Experience
+
+目标：
+
+- 历史记录。
+- 收藏。
+- 用户偏好。
+- 阅读记录恢复。
+- 中英文切换完善。
+- 后续账户系统设计。
+
+优先采用本地存储。
+
+没有明确需求前不引入复杂数据库、会员系统或支付系统。
+
+## M8 — Final Polish & Deployment Readiness
+
+目标：
+
+- 全面视觉审计。
+- 移动端体验优化。
+- 动画性能优化。
+- Accessibility Audit。
+- 安全检查。
+- 全量自动化测试。
+- Production Build。
+- 部署准备。
+
+公开部署必须经过 Owner 批准。
+
+---
+
+# 23. Visual Quality Acceptance Criteria
+
+功能正常不代表视觉验收通过。
+
+每个页面必须检查：
+
+- 是否具有明确视觉焦点。
+- 是否符合欧洲中世纪哥特式艺术方向。
+- 是否具有足够空间层次。
+- 金色是否具有真实金属质感。
+- 原始素材是否自然嵌入页面。
+- 卡牌是否保持正确比例。
+- 动画是否自然且连贯。
+- 装饰是否过多。
+- 正文是否清晰可读。
+- 是否存在廉价模板感。
+- 是否存在不必要的现代 SaaS 视觉元素。
+- 移动端是否保持同等艺术语言。
+
+如果功能实现正确，但视觉表现仍然像普通网页，则当前里程碑不能视为通过。
+
+Owner 拥有最终视觉审批权。
+
+---
+
+# 24. Testing & Quality Gates
+
+每个里程碑至少执行适用的：
+
+```text
+Type Check
+Lint
+Unit Tests
+Integration Tests
+E2E Tests
+Production Build
+Visual Inspection
+Responsive Inspection
+```
+
+重点测试：
+
+- 78 张牌全部可访问。
+- 牌面映射正确。
+- 无重复牌。
+- 无错误正逆位。
+- 动画中断恢复。
+- 重复点击。
+- 页面刷新。
+- 浏览器返回。
+- 移动端触摸。
+- WebGL fallback。
+- Reduced Motion。
+- 图片加载失败。
+- AI 请求失败。
+
+测试报告必须列出：
+
+- Passed。
+- Failed。
+- Skipped。
+- 未执行项目。
+- 已知缺陷。
+- 实际测试设备和环境。
+
+---
+
+# 25. Required Milestone Report
+
+每个里程碑结束时，按照以下结构汇报：
+
+```text
+1. Milestone
+2. Scope
+3. Implementation Summary
+4. Files Created / Modified
+5. Asset Verification
+6. Architecture Decisions
+7. Visual Evidence
+8. Desktop Results
+9. Mobile Results
+10. Test Results
+11. Performance Results
+12. Known Issues
+13. Risks
+14. Decisions Requiring Owner Approval
+15. Recommended Next Milestone
+```
+
+必须区分：
+
+- 已实现。
+- 已测试。
+- 未测试。
+- 计划实现。
+- 等待批准。
+
+---
+
+# 26. Immediate Execution Instruction
+
+现在只允许执行 M0。
+
+首先：
+
+1. 检查 Projects 目录。
+2. 确认 Snowmate 的实际位置。
+3. 在同一级目录规划独立 Tarot 项目。
+4. 定位 Owner 提供的全部原始素材。
+5. 逐个核验图片内容、文件名、格式和尺寸。
+6. 建立完整的 78 张塔罗牌映射。
+7. 检查三个装饰素材。
+8. 确认是否存在缺失、重复或错误分类。
+9. 建立原始资源保护策略。
+10. 提出最终技术栈及其选择理由。
+11. 建立长期项目规范文件。
+12. 提交 M0 审计与初始化报告。
+
+如果 Codex 无法访问 Owner 提供的全部素材，明确报告需要 Owner 提供哪些文件或目录，不得假设已经拥有全部资源。
+
+不得直接开发 M1–M8。
+
+不得一次性生成整个网站。
+
+完成 M0 后停止，等待 Owner 明确批准。
+
+最终目标不是尽快生成一个可运行的 Tarot Website，而是逐步打造一个具有独立艺术风格、完整塔罗知识体系、优秀工程质量和高品质沉浸式交互的数字神秘学产品。

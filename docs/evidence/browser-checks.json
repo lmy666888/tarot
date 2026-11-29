@@ -1,0 +1,44 @@
+{
+  "limitation": "Viewport capability applies unexpected scale. Requested sizes are not evidence of actual sizes.",
+  "actualChecks": [
+    {
+      "requested": {
+        "width": 4096,
+        "height": 3348
+      },
+      "actual": {
+        "dpr": 3.7200000286102295,
+        "figures": 81,
+        "height": 900,
+        "overflow": false,
+        "width": 1101
+      }
+    },
+    {
+      "requested": {
+        "width": 2857,
+        "height": 3809
+      },
+      "actual": {
+        "dpr": 3.7200000286102295,
+        "figures": 81,
+        "height": 1024,
+        "overflow": false,
+        "width": 768
+      }
+    },
+    {
+      "requested": {
+        "width": 1451,
+        "height": 3140
+      },
+      "actual": {
+        "dpr": 3.7200000286102295,
+        "figures": 81,
+        "height": 844,
+        "overflow": false,
+        "width": 390
+      }
+    }
+  ]
+}

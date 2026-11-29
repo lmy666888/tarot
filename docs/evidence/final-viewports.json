@@ -1,0 +1,15 @@
+{
+  "desktop": {
+    "height": 900,
+    "overflow": false,
+    "scrollY": 0,
+    "width": 1101
+  },
+  "mobile": {
+    "height": 844,
+    "overflow": false,
+    "scrollY": 0,
+    "width": 390
+  },
+  "limitation": "Browser scale prevented the three required desktop viewport sizes; these are diagnostic screenshots only."
+}

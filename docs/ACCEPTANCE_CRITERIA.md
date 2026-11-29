@@ -1,0 +1,9 @@
+# Acceptance criteria
+
+M0: independent sibling repo, original source preserved, 22+14+14+14+14 verified cards plus three verified decorations; exact filename/case/decoded format/dimensions/hash recorded; V10 confirmed as pentacles ten; Strength VIII/Justice XI; explicit machine-readable mapping; duplicate/missing/decode/case/id/license checks; non-destructive reproducible pipeline; durable specs, stack rationale, roadmap, budgets and honest report. License status can remain unverified only if explicitly disclosed; release check must fail. Owner approval is still required.
+
+Integrity regression covers complete actual files, repeated IDs/hashes, missing file/card, wrong suit, missing visual review and license gate. Later domain tests must cover seeded RNG, deck completeness, no duplicates, independent orientations, capacity, repeat clicks, cancel, refresh recovery and immutable results. UI tests cover routes/back, touch, image errors, missing WebGL, reduced motion, skip, interrupted reveal and AI errors.
+
+Future pages: medieval focal hierarchy, integrated actual source art, aged directional gold, no stretching/cropping, natural continuous animation, legible serif body, restrained ornament, no SaaS template. Owner final visual approval. M3 operable evidence required. Browser checks at 1920×1080,1440×900,1280×720,768×1024,390×844; keyboard/focus/screen reader/touch/safe areas/reduced motion. Do not label desktop mobile emulation as physical testing.
+
+Per stage list typecheck, lint, unit, integration, E2E, build, visual/responsive, performance as passed/failed/skipped/not-run with rationale. M0 no app TypeScript/lint/build/reading E2E exists. Audit browser is diagnostic only. Performance targets are not measured results. Release requires confirmed rights for exact scans, decorative images, fonts and audio, not merely an assumption about historical RWS artwork.
