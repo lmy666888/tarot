@@ -2,13 +2,17 @@
   "name": "tarot",
   "version": "0.0.0",
   "private": true,
-  "description": "M0 asset audit and project governance; no application yet",
-  "engines": {"node": ">=24 <25"},
+  "description": "Tarot M0.1 asset remediation; M1.1 blocked by responsive verification",
+  "engines": {
+    "node": ">=24 <25"
+  },
   "scripts": {
     "audit:assets": ".venv/bin/python scripts/audit_assets.py",
     "audit:release": ".venv/bin/python scripts/audit_assets.py --strict-license",
     "assets:build": ".venv/bin/python scripts/process_assets.py",
     "test": ".venv/bin/python -m unittest discover -s tests -v",
-    "preview:audit": ".venv/bin/python -m http.server 4317 --bind 127.0.0.1 --directory public"
+    "preview:audit": ".venv/bin/python -m http.server 4317 --bind 127.0.0.1 --directory public",
+    "assets:variants": ".venv/bin/python scripts/process_variants.py",
+    "audit:build": ".venv/bin/python scripts/build_audit.py"
   }
 }

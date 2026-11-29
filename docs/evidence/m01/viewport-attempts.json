@@ -1,0 +1,38 @@
+[
+  {
+    "dpr": 3.7200000286102295,
+    "height": 290,
+    "images": 81,
+    "overflow": false,
+    "requested": "1920x1080",
+    "width": 516
+  },
+  {
+    "dpr": 3.7200000286102295,
+    "height": 242,
+    "overflow": false,
+    "requested": "1440x900",
+    "width": 387
+  },
+  {
+    "dpr": 3.7200000286102295,
+    "height": 193,
+    "overflow": false,
+    "requested": "1280x720",
+    "width": 344
+  },
+  {
+    "dpr": 3.7200000286102295,
+    "height": 275,
+    "overflow": false,
+    "requested": "768x1024",
+    "width": 206
+  },
+  {
+    "dpr": 3.7200000286102295,
+    "height": 226,
+    "overflow": false,
+    "requested": "390x844",
+    "width": 104
+  }
+]

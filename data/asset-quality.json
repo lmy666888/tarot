@@ -1,0 +1,2845 @@
+{
+  "version": 1,
+  "thresholds": {
+    "highMinWidth": 1000,
+    "mediumMinWidth": 400,
+    "lowMaxWidth": 399
+  },
+  "assets": [
+    {
+      "id": "major-00",
+      "nativeWidth": 736,
+      "nativeHeight": 1224,
+      "qualityTier": "native-medium",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-00/thumbnail.webp",
+          "width": 160,
+          "height": 266,
+          "bytes": 15856,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "190f2efca20033c5418568d9568a6ade3b41f26f557a55f529ee49c9886a8099"
+        },
+        "standard": {
+          "path": "/assets/variants/major-00/standard.webp",
+          "width": 600,
+          "height": 998,
+          "bytes": 120146,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "18d08147eec8b59784d105ba758211863a31356614372deedb8ef3a77d26a96f"
+        },
+        "detail": {
+          "path": "/assets/variants/major-00/detail.webp",
+          "width": 736,
+          "height": 1224,
+          "bytes": 157660,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "4fe4b0ecfdb76d690772014ca9539e093138c35c6a6437ddbd1526c1ea7a2732"
+        }
+      }
+    },
+    {
+      "id": "major-01",
+      "nativeWidth": 1108,
+      "nativeHeight": 1920,
+      "qualityTier": "native-high",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-01/thumbnail.webp",
+          "width": 160,
+          "height": 277,
+          "bytes": 18314,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "9c6d7025be8e44c206da9eb63a8939671a2507ab06c662bcd48b11da1d7c99d5"
+        },
+        "standard": {
+          "path": "/assets/variants/major-01/standard.webp",
+          "width": 600,
+          "height": 1040,
+          "bytes": 212754,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "64952e96bcd93668b3e4526a16f54d9887c51897f7c5999dadfee8f7ec887f62"
+        },
+        "detail": {
+          "path": "/assets/variants/major-01/detail.webp",
+          "width": 1108,
+          "height": 1920,
+          "bytes": 647196,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "f9e1050b18cbca49273d6f5e2e22053b0a2578aba170707d1aacbd45715d6aa2"
+        }
+      }
+    },
+    {
+      "id": "major-02",
+      "nativeWidth": 735,
+      "nativeHeight": 1250,
+      "qualityTier": "native-medium",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-02/thumbnail.webp",
+          "width": 160,
+          "height": 272,
+          "bytes": 19350,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "885a7a7c88192544c27a34793af42f0021fadee8fd7b59ef60351df82f58f23d"
+        },
+        "standard": {
+          "path": "/assets/variants/major-02/standard.webp",
+          "width": 600,
+          "height": 1020,
+          "bytes": 168830,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "f9720617b8ccc8b892be032a45aff22191735f9f0c29529674c42bb361fa4b64"
+        },
+        "detail": {
+          "path": "/assets/variants/major-02/detail.webp",
+          "width": 735,
+          "height": 1250,
+          "bytes": 227640,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "f311b900eae2797e6a235a36977092ad3ecfc83c4e26c5609b7d1ce6dababe82"
+        }
+      }
+    },
+    {
+      "id": "major-03",
+      "nativeWidth": 695,
+      "nativeHeight": 1202,
+      "qualityTier": "native-medium",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-03/thumbnail.webp",
+          "width": 160,
+          "height": 277,
+          "bytes": 22398,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "2e8495a714b3d1a1cc71d9042d8065b8c5054a7a0a42773b8851737d843dcca2"
+        },
+        "standard": {
+          "path": "/assets/variants/major-03/standard.webp",
+          "width": 600,
+          "height": 1038,
+          "bytes": 203266,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "f15ba05ce7022fbd8aa97414697b081a85c71894d1c05d86b0ae40baa82547eb"
+        },
+        "detail": {
+          "path": "/assets/variants/major-03/detail.webp",
+          "width": 695,
+          "height": 1202,
+          "bytes": 240426,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "ef00ee952f1f4d903ab1c01c04b6abb1ff78e33049fc16f9d9290514c6d5c8f9"
+        }
+      }
+    },
+    {
+      "id": "major-04",
+      "nativeWidth": 1110,
+      "nativeHeight": 1869,
+      "qualityTier": "native-high",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-04/thumbnail.webp",
+          "width": 160,
+          "height": 269,
+          "bytes": 20594,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "a668e046deefb7fc87fefdf261110604c48639470d8b61c91de776811e014883"
+        },
+        "standard": {
+          "path": "/assets/variants/major-04/standard.webp",
+          "width": 600,
+          "height": 1010,
+          "bytes": 247108,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "626729fde7bb54c2908f21ea18f2f7ae5e102b0a84ee384edd67e259d04c9340"
+        },
+        "detail": {
+          "path": "/assets/variants/major-04/detail.webp",
+          "width": 1110,
+          "height": 1869,
+          "bytes": 550738,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "4ae0e682d6bbd9fec2f01b3e1200f066a95a2e6e7a3d99fe3724ae78ff8adf64"
+        }
+      }
+    },
+    {
+      "id": "major-05",
+      "nativeWidth": 1200,
+      "nativeHeight": 2053,
+      "qualityTier": "native-high",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-05/thumbnail.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 24766,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "f0748377ec479ef2c6474b6d6a9b8aa34ea549f8326d53f2a3d47c04ba138b25"
+        },
+        "standard": {
+          "path": "/assets/variants/major-05/standard.webp",
+          "width": 600,
+          "height": 1026,
+          "bytes": 252292,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "afe1c221ed619515a6e3a98658c7949735c99d137e3d19237538d8d9df8ce35b"
+        },
+        "detail": {
+          "path": "/assets/variants/major-05/detail.webp",
+          "width": 1200,
+          "height": 2053,
+          "bytes": 618756,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "af149effed2beae3bb5d5d1cf47385c0b1b7cf7b01a4c0025a14cbe4075d6aee"
+        }
+      }
+    },
+    {
+      "id": "major-06",
+      "nativeWidth": 1080,
+      "nativeHeight": 1777,
+      "qualityTier": "native-high",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-06/thumbnail.webp",
+          "width": 160,
+          "height": 263,
+          "bytes": 18898,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "e607653c60d967f57a3b714f68011388d91539bcc9e9ddb39fd424b82974a48b"
+        },
+        "standard": {
+          "path": "/assets/variants/major-06/standard.webp",
+          "width": 600,
+          "height": 987,
+          "bytes": 149978,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "da6139a5e443cf7e391795d252df98d1d88cbf2dcff4355281f3598673910e32"
+        },
+        "detail": {
+          "path": "/assets/variants/major-06/detail.webp",
+          "width": 1080,
+          "height": 1777,
+          "bytes": 305010,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "40ec1fa2458e89f1e59c972bed24c0fd89f30a07d329f3d9f3bd48527fa9cce0"
+        }
+      }
+    },
+    {
+      "id": "major-07",
+      "nativeWidth": 1080,
+      "nativeHeight": 1812,
+      "qualityTier": "native-high",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-07/thumbnail.webp",
+          "width": 160,
+          "height": 268,
+          "bytes": 17568,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "cb11d8e1045812f1e947968b75157c80dd1b50687b099524fa5a9ba8476ed5b2"
+        },
+        "standard": {
+          "path": "/assets/variants/major-07/standard.webp",
+          "width": 600,
+          "height": 1007,
+          "bytes": 129624,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d4800b37b47d9b75e178238f9e3edba4b512cc6f4e9dd4854e2d0600d60842b5"
+        },
+        "detail": {
+          "path": "/assets/variants/major-07/detail.webp",
+          "width": 1080,
+          "height": 1812,
+          "bytes": 260844,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "6aef6fe6cd738f36cb1e12d78747c3e6f615ecaba845e60551f3a3d4585cca42"
+        }
+      }
+    },
+    {
+      "id": "major-08",
+      "nativeWidth": 1199,
+      "nativeHeight": 2098,
+      "qualityTier": "native-high",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-08/thumbnail.webp",
+          "width": 160,
+          "height": 280,
+          "bytes": 18368,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "bcb104d93e3f9544ee1c0dd64874ada32be3b63e4308fd5758335a17177a4f9c"
+        },
+        "standard": {
+          "path": "/assets/variants/major-08/standard.webp",
+          "width": 600,
+          "height": 1050,
+          "bytes": 228416,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "5edfc21a3312d1fb763d23f02db9fde645195e0939eba30ef2e06346615f7357"
+        },
+        "detail": {
+          "path": "/assets/variants/major-08/detail.webp",
+          "width": 1199,
+          "height": 2098,
+          "bytes": 840576,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "f04626d588898279f8b82c55cd3aaae26d45e0ae0d03e379cfc21c9e4fe5c558"
+        }
+      }
+    },
+    {
+      "id": "major-09",
+      "nativeWidth": 1200,
+      "nativeHeight": 2133,
+      "qualityTier": "native-high",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-09/thumbnail.webp",
+          "width": 160,
+          "height": 284,
+          "bytes": 20022,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "96572f4f576e9ec99ab6db6184c36bfefc0d914343adefbdb9c6cf2a271a9911"
+        },
+        "standard": {
+          "path": "/assets/variants/major-09/standard.webp",
+          "width": 600,
+          "height": 1066,
+          "bytes": 238940,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "cb1f0e22475d6b5b934d25dd011764aca4f6748285394c568e7db782a69e0c9d"
+        },
+        "detail": {
+          "path": "/assets/variants/major-09/detail.webp",
+          "width": 1200,
+          "height": 2133,
+          "bytes": 900416,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "7728bf58aeefc8d75d18f318ccf73bfe9b48e263df7f6f69b490a903aefdc45b"
+        }
+      }
+    },
+    {
+      "id": "major-10",
+      "nativeWidth": 1200,
+      "nativeHeight": 2077,
+      "qualityTier": "native-high",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-10/thumbnail.webp",
+          "width": 160,
+          "height": 277,
+          "bytes": 23696,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "7f2a43187fcbf0ccc6479bfc6499e5d23da9f26f14d1bbd432b41170bb1e9514"
+        },
+        "standard": {
+          "path": "/assets/variants/major-10/standard.webp",
+          "width": 600,
+          "height": 1038,
+          "bytes": 274862,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "3978d09c1ca2d2b941184fa8ab2dafba61f41c517b9fb29d6b8fb8c474c0ee08"
+        },
+        "detail": {
+          "path": "/assets/variants/major-10/detail.webp",
+          "width": 1200,
+          "height": 2077,
+          "bytes": 952864,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d0aa3eba132c66aba6dd0c3edacb4e72ce9f56775d029fbf1e57c89e3e96cafc"
+        }
+      }
+    },
+    {
+      "id": "major-11",
+      "nativeWidth": 960,
+      "nativeHeight": 1654,
+      "qualityTier": "native-medium",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-11/thumbnail.webp",
+          "width": 160,
+          "height": 276,
+          "bytes": 20460,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "f276352848cd26e02ec0615ea74c186312b892ed6dd06059faa39855cffe1395"
+        },
+        "standard": {
+          "path": "/assets/variants/major-11/standard.webp",
+          "width": 600,
+          "height": 1034,
+          "bytes": 224484,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "fe78fa4a3021cf934ca57ab7913b511ee3290005e7cfcf0a435da9a92bf4bb5d"
+        },
+        "detail": {
+          "path": "/assets/variants/major-11/detail.webp",
+          "width": 960,
+          "height": 1654,
+          "bytes": 454698,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "c1d4d492238fef86514b82be7febd2c18c214650596dc0317ab69e2fdd077112"
+        }
+      }
+    },
+    {
+      "id": "major-12",
+      "nativeWidth": 368,
+      "nativeHeight": 640,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-12/thumbnail.webp",
+          "width": 160,
+          "height": 278,
+          "bytes": 20150,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "7603a86257e0a7d392fec169d5400f5ce6dcc84cc843e5bb466614d168f3d7f0"
+        },
+        "standard": {
+          "path": "/assets/variants/major-12/standard.webp",
+          "width": 368,
+          "height": 640,
+          "bytes": 97760,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d9f0ec1617f22dcb71166ebbd635d74ca2beb20c4169279d8c5baf4d04471013"
+        },
+        "detail": {
+          "path": "/assets/variants/major-12/detail.webp",
+          "width": 368,
+          "height": 640,
+          "bytes": 97760,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d9f0ec1617f22dcb71166ebbd635d74ca2beb20c4169279d8c5baf4d04471013"
+        }
+      }
+    },
+    {
+      "id": "major-13",
+      "nativeWidth": 284,
+      "nativeHeight": 499,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-13/thumbnail.webp",
+          "width": 160,
+          "height": 281,
+          "bytes": 21238,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "a56bd18c4880fedf23f784cf2fefdbe948e4cb80b0f30f09df94840cdf40588e"
+        },
+        "standard": {
+          "path": "/assets/variants/major-13/standard.webp",
+          "width": 284,
+          "height": 499,
+          "bytes": 56104,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "db62562d56a4655581287e78b9fbe4483215c74060a5cc84d12775719014eb7e"
+        },
+        "detail": {
+          "path": "/assets/variants/major-13/detail.webp",
+          "width": 284,
+          "height": 499,
+          "bytes": 56104,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "db62562d56a4655581287e78b9fbe4483215c74060a5cc84d12775719014eb7e"
+        }
+      }
+    },
+    {
+      "id": "major-14",
+      "nativeWidth": 640,
+      "nativeHeight": 1081,
+      "qualityTier": "native-medium",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-14/thumbnail.webp",
+          "width": 160,
+          "height": 270,
+          "bytes": 18624,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "60d9ad3ec869ffe0d4fbbdd31d53ccb725ad26b8ac02a744bbe3b2887067a4d7"
+        },
+        "standard": {
+          "path": "/assets/variants/major-14/standard.webp",
+          "width": 600,
+          "height": 1013,
+          "bytes": 202472,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "ce3957ddccdad26d87a098b6f2341e7a7b521dcd199e5d6668c34aea091587c5"
+        },
+        "detail": {
+          "path": "/assets/variants/major-14/detail.webp",
+          "width": 640,
+          "height": 1081,
+          "bytes": 220048,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "c3b0655e838676a738a8ff7dda98a99f289803232f842f2dc4d537b926c60135"
+        }
+      }
+    },
+    {
+      "id": "major-15",
+      "nativeWidth": 546,
+      "nativeHeight": 916,
+      "qualityTier": "native-medium",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-15/thumbnail.webp",
+          "width": 160,
+          "height": 268,
+          "bytes": 19298,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "1fadb209e062377beae48ef0cdaa013dc86fa14d5eef8f200e526010574b6592"
+        },
+        "standard": {
+          "path": "/assets/variants/major-15/standard.webp",
+          "width": 546,
+          "height": 916,
+          "bytes": 207756,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "e40658a4b600321dbd016fd8dc1bb9068fed4c6376b95a0a2a33594b1cf92084"
+        },
+        "detail": {
+          "path": "/assets/variants/major-15/detail.webp",
+          "width": 546,
+          "height": 916,
+          "bytes": 207756,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "e40658a4b600321dbd016fd8dc1bb9068fed4c6376b95a0a2a33594b1cf92084"
+        }
+      }
+    },
+    {
+      "id": "major-16",
+      "nativeWidth": 236,
+      "nativeHeight": 399,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-16/thumbnail.webp",
+          "width": 160,
+          "height": 271,
+          "bytes": 15186,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "50cdc9f2305ff32a107ea9feab0512b17fa3ac8e5f218ca32b294a9be5db84c3"
+        },
+        "standard": {
+          "path": "/assets/variants/major-16/standard.webp",
+          "width": 236,
+          "height": 399,
+          "bytes": 27984,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "3efd1b9db2f3596f6d0a0403e125eaba298775d367b8b0840b9473cbec6cd880"
+        },
+        "detail": {
+          "path": "/assets/variants/major-16/detail.webp",
+          "width": 236,
+          "height": 399,
+          "bytes": 27984,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "3efd1b9db2f3596f6d0a0403e125eaba298775d367b8b0840b9473cbec6cd880"
+        }
+      }
+    },
+    {
+      "id": "major-17",
+      "nativeWidth": 622,
+      "nativeHeight": 1074,
+      "qualityTier": "native-medium",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-17/thumbnail.webp",
+          "width": 160,
+          "height": 276,
+          "bytes": 18998,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "57defe09d373898d352d054255d5e8bc46b649459b4beef3dbd11197b20364ad"
+        },
+        "standard": {
+          "path": "/assets/variants/major-17/standard.webp",
+          "width": 600,
+          "height": 1036,
+          "bytes": 122692,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "b2b622f5c479f31de66b962c0cd204f17e657a210cb498920574715d97310eb2"
+        },
+        "detail": {
+          "path": "/assets/variants/major-17/detail.webp",
+          "width": 622,
+          "height": 1074,
+          "bytes": 124172,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "a05041b27a6fa556208db22de4b476dc05211661424a2e37ce8f007e29f32ef9"
+        }
+      }
+    },
+    {
+      "id": "major-18",
+      "nativeWidth": 1086,
+      "nativeHeight": 1810,
+      "qualityTier": "native-high",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-18/thumbnail.webp",
+          "width": 160,
+          "height": 267,
+          "bytes": 19574,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "505fa674e3c2b9707025deb31209380979abdcdc744ead09b48b07cbe14ad086"
+        },
+        "standard": {
+          "path": "/assets/variants/major-18/standard.webp",
+          "width": 600,
+          "height": 1000,
+          "bytes": 190496,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "6b2785346d376615b19dcbaced3cf04501fd1a80362383ff39c148809ef5081c"
+        },
+        "detail": {
+          "path": "/assets/variants/major-18/detail.webp",
+          "width": 1086,
+          "height": 1810,
+          "bytes": 433860,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "62efef2b4e018a0603f1f0bb0455448ee333ff5a3531c62b6c4c25eaa51832a0"
+        }
+      }
+    },
+    {
+      "id": "major-19",
+      "nativeWidth": 1080,
+      "nativeHeight": 1750,
+      "qualityTier": "native-high",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-19/thumbnail.webp",
+          "width": 160,
+          "height": 259,
+          "bytes": 17710,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "92ecf1f66f190bcb5ab14cdb498480cc8493fce09b84795d1b5704e03b532091"
+        },
+        "standard": {
+          "path": "/assets/variants/major-19/standard.webp",
+          "width": 600,
+          "height": 972,
+          "bytes": 103656,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "fdbeef20917a3e5b826cd1d8bcd3859dc1cb9cef1e0dc973f2c32cfb421c6f1b"
+        },
+        "detail": {
+          "path": "/assets/variants/major-19/detail.webp",
+          "width": 1080,
+          "height": 1750,
+          "bytes": 184854,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "9c1498120cb36cb246d5158a105542ab47ce6df628dab19f3dbc9ac61e7c4166"
+        }
+      }
+    },
+    {
+      "id": "major-20",
+      "nativeWidth": 235,
+      "nativeHeight": 402,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-20/thumbnail.webp",
+          "width": 160,
+          "height": 274,
+          "bytes": 22166,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "c40ad320fdc9176be4de10b4e7140dea2a288064ac087ed3a9bf88b230c47622"
+        },
+        "standard": {
+          "path": "/assets/variants/major-20/standard.webp",
+          "width": 235,
+          "height": 402,
+          "bytes": 41364,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d889b5db9a80b10dd8ca4d186b2787d8d5cea30046e0d46e1d23db4d2daad263"
+        },
+        "detail": {
+          "path": "/assets/variants/major-20/detail.webp",
+          "width": 235,
+          "height": 402,
+          "bytes": 41364,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d889b5db9a80b10dd8ca4d186b2787d8d5cea30046e0d46e1d23db4d2daad263"
+        }
+      }
+    },
+    {
+      "id": "major-21",
+      "nativeWidth": 736,
+      "nativeHeight": 1223,
+      "qualityTier": "native-medium",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/major-21/thumbnail.webp",
+          "width": 160,
+          "height": 266,
+          "bytes": 18600,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "dada6903af80e2744fd85095b258f5d42f2cb5cce015e4a2d3956c9cd8fcd2a9"
+        },
+        "standard": {
+          "path": "/assets/variants/major-21/standard.webp",
+          "width": 600,
+          "height": 997,
+          "bytes": 165752,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "26f13eff98bbd853699619e0ad48d81383d2fccfa02fc451c79c5ccafaae6a41"
+        },
+        "detail": {
+          "path": "/assets/variants/major-21/detail.webp",
+          "width": 736,
+          "height": 1223,
+          "bytes": 206568,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "27f26d4768952952a58ad13464cdefab37d2c16ff16670223091ce0fe418bdf6"
+        }
+      }
+    },
+    {
+      "id": "swords-01",
+      "nativeWidth": 300,
+      "nativeHeight": 526,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/swords-01/thumbnail.webp",
+          "width": 160,
+          "height": 281,
+          "bytes": 13510,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "60db47bb4b5fad1d587191b0a74855856b6d2c690ad5cea8755368d555c38a2d"
+        },
+        "standard": {
+          "path": "/assets/variants/swords-01/standard.webp",
+          "width": 300,
+          "height": 526,
+          "bytes": 28592,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d91563a327f4c7b7e00b0a4d7ab1557316a192d3931ccfd07aea69182a7f4f47"
+        },
+        "detail": {
+          "path": "/assets/variants/swords-01/detail.webp",
+          "width": 300,
+          "height": 526,
+          "bytes": 28592,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d91563a327f4c7b7e00b0a4d7ab1557316a192d3931ccfd07aea69182a7f4f47"
+        }
+      }
+    },
+    {
+      "id": "swords-02",
+      "nativeWidth": 300,
+      "nativeHeight": 521,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/swords-02/thumbnail.webp",
+          "width": 160,
+          "height": 278,
+          "bytes": 11682,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "3b6e2c87d5e244b9bd3355b6b342a8c689a4be190d3902750941eae45ee5b2a0"
+        },
+        "standard": {
+          "path": "/assets/variants/swords-02/standard.webp",
+          "width": 300,
+          "height": 521,
+          "bytes": 21826,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "2476cabf766bb68afd7c15aae55db3a3c4a513490a59f97bd2782f4b3d4da6e0"
+        },
+        "detail": {
+          "path": "/assets/variants/swords-02/detail.webp",
+          "width": 300,
+          "height": 521,
+          "bytes": 21826,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "2476cabf766bb68afd7c15aae55db3a3c4a513490a59f97bd2782f4b3d4da6e0"
+        }
+      }
+    },
+    {
+      "id": "swords-03",
+      "nativeWidth": 300,
+      "nativeHeight": 533,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/swords-03/thumbnail.webp",
+          "width": 160,
+          "height": 284,
+          "bytes": 11740,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "6c8f0cc9f9359fdbe5910f389eefa66e2a411fe0da8fbc2e799fdf64abcd86b3"
+        },
+        "standard": {
+          "path": "/assets/variants/swords-03/standard.webp",
+          "width": 300,
+          "height": 533,
+          "bytes": 24056,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "98976125729cb60a3975f1aee23bba8cb456509eabba5952f8998e1ffd46d337"
+        },
+        "detail": {
+          "path": "/assets/variants/swords-03/detail.webp",
+          "width": 300,
+          "height": 533,
+          "bytes": 24056,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "98976125729cb60a3975f1aee23bba8cb456509eabba5952f8998e1ffd46d337"
+        }
+      }
+    },
+    {
+      "id": "swords-04",
+      "nativeWidth": 300,
+      "nativeHeight": 534,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/swords-04/thumbnail.webp",
+          "width": 160,
+          "height": 285,
+          "bytes": 14078,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "4f4226817f7219c2dd15a1793c04111c0b969f28e6751b04ab839e00ec32907b"
+        },
+        "standard": {
+          "path": "/assets/variants/swords-04/standard.webp",
+          "width": 300,
+          "height": 534,
+          "bytes": 28838,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "69a8f131d1b6871ac1cf63f98406f2b50ce2fb12706462caa18e89e053c32a39"
+        },
+        "detail": {
+          "path": "/assets/variants/swords-04/detail.webp",
+          "width": 300,
+          "height": 534,
+          "bytes": 28838,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "69a8f131d1b6871ac1cf63f98406f2b50ce2fb12706462caa18e89e053c32a39"
+        }
+      }
+    },
+    {
+      "id": "swords-05",
+      "nativeWidth": 300,
+      "nativeHeight": 527,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/swords-05/thumbnail.webp",
+          "width": 160,
+          "height": 281,
+          "bytes": 17502,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "780cc30472f825f0bc63e947b657d45dd388d646dc6757978b158dc3b4591b0a"
+        },
+        "standard": {
+          "path": "/assets/variants/swords-05/standard.webp",
+          "width": 300,
+          "height": 527,
+          "bytes": 44370,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d8cff2dd868060f291f8da024b153ed0e0475dc3ff7eaf0f16d7926e068a2a08"
+        },
+        "detail": {
+          "path": "/assets/variants/swords-05/detail.webp",
+          "width": 300,
+          "height": 527,
+          "bytes": 44370,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d8cff2dd868060f291f8da024b153ed0e0475dc3ff7eaf0f16d7926e068a2a08"
+        }
+      }
+    },
+    {
+      "id": "swords-06",
+      "nativeWidth": 300,
+      "nativeHeight": 518,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/swords-06/thumbnail.webp",
+          "width": 160,
+          "height": 276,
+          "bytes": 14374,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "27aee229d97422451d9de9cafc842e7150a8e8e48e9a65478901ff6b15a52051"
+        },
+        "standard": {
+          "path": "/assets/variants/swords-06/standard.webp",
+          "width": 300,
+          "height": 518,
+          "bytes": 29750,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "239b8a8b027656eff273a8e6a683b3b4cdcfc5698fbdb2be710353c074029e46"
+        },
+        "detail": {
+          "path": "/assets/variants/swords-06/detail.webp",
+          "width": 300,
+          "height": 518,
+          "bytes": 29750,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "239b8a8b027656eff273a8e6a683b3b4cdcfc5698fbdb2be710353c074029e46"
+        }
+      }
+    },
+    {
+      "id": "swords-07",
+      "nativeWidth": 300,
+      "nativeHeight": 521,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/swords-07/thumbnail.webp",
+          "width": 160,
+          "height": 278,
+          "bytes": 13870,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "9bbb1d46df32ac4b9b4ad86cf52a98d338cae549224750481223bb0db3095cb4"
+        },
+        "standard": {
+          "path": "/assets/variants/swords-07/standard.webp",
+          "width": 300,
+          "height": 521,
+          "bytes": 28782,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "2396ad59c02ff4e455bdc09f834a3906c49b0d646e8af58663af621b3819275c"
+        },
+        "detail": {
+          "path": "/assets/variants/swords-07/detail.webp",
+          "width": 300,
+          "height": 521,
+          "bytes": 28782,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "2396ad59c02ff4e455bdc09f834a3906c49b0d646e8af58663af621b3819275c"
+        }
+      }
+    },
+    {
+      "id": "swords-08",
+      "nativeWidth": 300,
+      "nativeHeight": 518,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/swords-08/thumbnail.webp",
+          "width": 160,
+          "height": 276,
+          "bytes": 15542,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "053ed0dc3546478f771af2bc5fde2b9f492ae381cecdf938fe89a67b5907af2f"
+        },
+        "standard": {
+          "path": "/assets/variants/swords-08/standard.webp",
+          "width": 300,
+          "height": 518,
+          "bytes": 46182,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "e8cc5c2403f380ec48b1ad84722eaaef05f15281378d25144f8cc5feaf694b34"
+        },
+        "detail": {
+          "path": "/assets/variants/swords-08/detail.webp",
+          "width": 300,
+          "height": 518,
+          "bytes": 46182,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "e8cc5c2403f380ec48b1ad84722eaaef05f15281378d25144f8cc5feaf694b34"
+        }
+      }
+    },
+    {
+      "id": "swords-09",
+      "nativeWidth": 300,
+      "nativeHeight": 522,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/swords-09/thumbnail.webp",
+          "width": 160,
+          "height": 278,
+          "bytes": 15846,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "f7e6abe65da9789de051ab81e3aa091c99562d707ef4299a722775367194ae9c"
+        },
+        "standard": {
+          "path": "/assets/variants/swords-09/standard.webp",
+          "width": 300,
+          "height": 522,
+          "bytes": 31718,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "8ab5c22cd2fe6cc403e32bf668f178a2be12d0c8576bbe30d09ea7093a473117"
+        },
+        "detail": {
+          "path": "/assets/variants/swords-09/detail.webp",
+          "width": 300,
+          "height": 522,
+          "bytes": 31718,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "8ab5c22cd2fe6cc403e32bf668f178a2be12d0c8576bbe30d09ea7093a473117"
+        }
+      }
+    },
+    {
+      "id": "swords-10",
+      "nativeWidth": 300,
+      "nativeHeight": 518,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/swords-10/thumbnail.webp",
+          "width": 160,
+          "height": 276,
+          "bytes": 14858,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "14d73be55462785a4b01172c1d50ff6b2f095fe17533385dd15765742d3f5b57"
+        },
+        "standard": {
+          "path": "/assets/variants/swords-10/standard.webp",
+          "width": 300,
+          "height": 518,
+          "bytes": 28356,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "f3edfa67cfd94b2b9ac1154c0899b79e83dfe9187f2a5e9f78ab2d114f6caa91"
+        },
+        "detail": {
+          "path": "/assets/variants/swords-10/detail.webp",
+          "width": 300,
+          "height": 518,
+          "bytes": 28356,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "f3edfa67cfd94b2b9ac1154c0899b79e83dfe9187f2a5e9f78ab2d114f6caa91"
+        }
+      }
+    },
+    {
+      "id": "swords-11",
+      "nativeWidth": 300,
+      "nativeHeight": 525,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/swords-11/thumbnail.webp",
+          "width": 160,
+          "height": 280,
+          "bytes": 16252,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d5d41893d2fe1bf556ddef6c8c3d713b927a4bcf8405bb8bf2eee6ad9a1a76e8"
+        },
+        "standard": {
+          "path": "/assets/variants/swords-11/standard.webp",
+          "width": 300,
+          "height": 525,
+          "bytes": 32616,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "864c2615fe02301ce3f25b396ccac251e1891f902729b68e7c69f63fa3e75ea9"
+        },
+        "detail": {
+          "path": "/assets/variants/swords-11/detail.webp",
+          "width": 300,
+          "height": 525,
+          "bytes": 32616,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "864c2615fe02301ce3f25b396ccac251e1891f902729b68e7c69f63fa3e75ea9"
+        }
+      }
+    },
+    {
+      "id": "swords-12",
+      "nativeWidth": 300,
+      "nativeHeight": 524,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/swords-12/thumbnail.webp",
+          "width": 160,
+          "height": 279,
+          "bytes": 18794,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "654d81a97a28107eb0ce0f753a19e914d7b162d7a99fa745bcb0c6d2569ca714"
+        },
+        "standard": {
+          "path": "/assets/variants/swords-12/standard.webp",
+          "width": 300,
+          "height": 524,
+          "bytes": 36624,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "699c4c248918f0336b37b4fc8e511dbeaa9232b9b94647b34d59bdf0d464ce75"
+        },
+        "detail": {
+          "path": "/assets/variants/swords-12/detail.webp",
+          "width": 300,
+          "height": 524,
+          "bytes": 36624,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "699c4c248918f0336b37b4fc8e511dbeaa9232b9b94647b34d59bdf0d464ce75"
+        }
+      }
+    },
+    {
+      "id": "swords-13",
+      "nativeWidth": 300,
+      "nativeHeight": 535,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/swords-13/thumbnail.webp",
+          "width": 160,
+          "height": 285,
+          "bytes": 15702,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "8ff2ab0a70152027a0907deb1b5be16a24b247e1c0fedaf5a7a979fa27b59195"
+        },
+        "standard": {
+          "path": "/assets/variants/swords-13/standard.webp",
+          "width": 300,
+          "height": 535,
+          "bytes": 32338,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "ea916c2d3e91fa15573ca224406b8ae74554327d4a612bc8d416f2f09ad6c293"
+        },
+        "detail": {
+          "path": "/assets/variants/swords-13/detail.webp",
+          "width": 300,
+          "height": 535,
+          "bytes": 32338,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "ea916c2d3e91fa15573ca224406b8ae74554327d4a612bc8d416f2f09ad6c293"
+        }
+      }
+    },
+    {
+      "id": "swords-14",
+      "nativeWidth": 300,
+      "nativeHeight": 526,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/swords-14/thumbnail.webp",
+          "width": 160,
+          "height": 281,
+          "bytes": 17854,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "cee2aa1d83f13cad0e0196da3e3f31a0faa128a077d79344e60ca62e9e7dd210"
+        },
+        "standard": {
+          "path": "/assets/variants/swords-14/standard.webp",
+          "width": 300,
+          "height": 526,
+          "bytes": 48842,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "2b97dc5f0c0917a15d562fb30698d6589033ccd2a074c6c3e33c0810302e2452"
+        },
+        "detail": {
+          "path": "/assets/variants/swords-14/detail.webp",
+          "width": 300,
+          "height": 526,
+          "bytes": 48842,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "2b97dc5f0c0917a15d562fb30698d6589033ccd2a074c6c3e33c0810302e2452"
+        }
+      }
+    },
+    {
+      "id": "wands-01",
+      "nativeWidth": 300,
+      "nativeHeight": 523,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/wands-01/thumbnail.webp",
+          "width": 160,
+          "height": 279,
+          "bytes": 13040,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "093fc496528efb06b5bfee445a6fe31856c5f8e48cf06ea9ca03be7f4e12af65"
+        },
+        "standard": {
+          "path": "/assets/variants/wands-01/standard.webp",
+          "width": 300,
+          "height": 523,
+          "bytes": 28234,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "6d6b92710a644da0324d9f37bfb167d9fb92dff8f7574794adae9f0b7d545a18"
+        },
+        "detail": {
+          "path": "/assets/variants/wands-01/detail.webp",
+          "width": 300,
+          "height": 523,
+          "bytes": 28234,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "6d6b92710a644da0324d9f37bfb167d9fb92dff8f7574794adae9f0b7d545a18"
+        }
+      }
+    },
+    {
+      "id": "wands-02",
+      "nativeWidth": 300,
+      "nativeHeight": 521,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/wands-02/thumbnail.webp",
+          "width": 160,
+          "height": 278,
+          "bytes": 13964,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "549d720052a259157274d499ae9344e72346e3a97d5aa92daca78c923380489a"
+        },
+        "standard": {
+          "path": "/assets/variants/wands-02/standard.webp",
+          "width": 300,
+          "height": 521,
+          "bytes": 28634,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "4a7b5008502e7ac08b09f0d23ce592a31aa96e61133ba5e2fa5c467ed532aacd"
+        },
+        "detail": {
+          "path": "/assets/variants/wands-02/detail.webp",
+          "width": 300,
+          "height": 521,
+          "bytes": 28634,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "4a7b5008502e7ac08b09f0d23ce592a31aa96e61133ba5e2fa5c467ed532aacd"
+        }
+      }
+    },
+    {
+      "id": "wands-03",
+      "nativeWidth": 300,
+      "nativeHeight": 530,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/wands-03/thumbnail.webp",
+          "width": 160,
+          "height": 283,
+          "bytes": 15562,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "89c8f063d9b36c13953a39155dd686e3f0e25c66fb4f38bedcf7609cee1e063b"
+        },
+        "standard": {
+          "path": "/assets/variants/wands-03/standard.webp",
+          "width": 300,
+          "height": 530,
+          "bytes": 45020,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "1b6c9281bd72ae423e0db8df4947c8826a8ed9622bb519fa517bf2480ac55e47"
+        },
+        "detail": {
+          "path": "/assets/variants/wands-03/detail.webp",
+          "width": 300,
+          "height": 530,
+          "bytes": 45020,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "1b6c9281bd72ae423e0db8df4947c8826a8ed9622bb519fa517bf2480ac55e47"
+        }
+      }
+    },
+    {
+      "id": "wands-04",
+      "nativeWidth": 300,
+      "nativeHeight": 527,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/wands-04/thumbnail.webp",
+          "width": 160,
+          "height": 281,
+          "bytes": 15000,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "31a80b214dfc90b9c5208c7a42cd5991f1e347a61c26b12654e74b5b9e11298e"
+        },
+        "standard": {
+          "path": "/assets/variants/wands-04/standard.webp",
+          "width": 300,
+          "height": 527,
+          "bytes": 30262,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "5cba236e6b24e79a099f24917284c1f75ce9731d5601b4be0b43357be25d98c2"
+        },
+        "detail": {
+          "path": "/assets/variants/wands-04/detail.webp",
+          "width": 300,
+          "height": 527,
+          "bytes": 30262,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "5cba236e6b24e79a099f24917284c1f75ce9731d5601b4be0b43357be25d98c2"
+        }
+      }
+    },
+    {
+      "id": "wands-05",
+      "nativeWidth": 300,
+      "nativeHeight": 526,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/wands-05/thumbnail.webp",
+          "width": 160,
+          "height": 281,
+          "bytes": 16780,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "8c8d7e1187b00c4313f40b264ddf69f990c0b67574f6155a1fdf8cc0cde6e90a"
+        },
+        "standard": {
+          "path": "/assets/variants/wands-05/standard.webp",
+          "width": 300,
+          "height": 526,
+          "bytes": 32620,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d3a764d16f9fb1acb1387cd22d655ea1cc92d0c4ea12211f0ef175dfd27dd877"
+        },
+        "detail": {
+          "path": "/assets/variants/wands-05/detail.webp",
+          "width": 300,
+          "height": 526,
+          "bytes": 32620,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d3a764d16f9fb1acb1387cd22d655ea1cc92d0c4ea12211f0ef175dfd27dd877"
+        }
+      }
+    },
+    {
+      "id": "wands-06",
+      "nativeWidth": 300,
+      "nativeHeight": 520,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/wands-06/thumbnail.webp",
+          "width": 160,
+          "height": 277,
+          "bytes": 17136,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "aca3dcad1b66f4dd51ae82caaca1c852b4b14791d041121cfd991de3ee06c9c2"
+        },
+        "standard": {
+          "path": "/assets/variants/wands-06/standard.webp",
+          "width": 300,
+          "height": 520,
+          "bytes": 45282,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "fdc0d622a4ff50498b27d1f3d6fc3fa324c166793d0124af44a01405f957adf1"
+        },
+        "detail": {
+          "path": "/assets/variants/wands-06/detail.webp",
+          "width": 300,
+          "height": 520,
+          "bytes": 45282,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "fdc0d622a4ff50498b27d1f3d6fc3fa324c166793d0124af44a01405f957adf1"
+        }
+      }
+    },
+    {
+      "id": "wands-07",
+      "nativeWidth": 300,
+      "nativeHeight": 529,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/wands-07/thumbnail.webp",
+          "width": 160,
+          "height": 282,
+          "bytes": 13624,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "2481b7e2d921a94e30cd94d0f967462fbe3a7d9d5628bc0ebbdfaa6da8ca0296"
+        },
+        "standard": {
+          "path": "/assets/variants/wands-07/standard.webp",
+          "width": 300,
+          "height": 529,
+          "bytes": 25212,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "497f5e872bbcedb076140ad2df75baccf8e7d564664ab84c31e32a0a069d9a42"
+        },
+        "detail": {
+          "path": "/assets/variants/wands-07/detail.webp",
+          "width": 300,
+          "height": 529,
+          "bytes": 25212,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "497f5e872bbcedb076140ad2df75baccf8e7d564664ab84c31e32a0a069d9a42"
+        }
+      }
+    },
+    {
+      "id": "wands-08",
+      "nativeWidth": 300,
+      "nativeHeight": 530,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/wands-08/thumbnail.webp",
+          "width": 160,
+          "height": 283,
+          "bytes": 13260,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "eb5a2ef7f0123c8301e678c1dde44b5c03407f0c272cb094b6c25f0ec4646ac7"
+        },
+        "standard": {
+          "path": "/assets/variants/wands-08/standard.webp",
+          "width": 300,
+          "height": 530,
+          "bytes": 25752,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "714d35568c86fe327fe8d7f2de7e8261a11665e088cc73cd5d68c6d87c9407ae"
+        },
+        "detail": {
+          "path": "/assets/variants/wands-08/detail.webp",
+          "width": 300,
+          "height": 530,
+          "bytes": 25752,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "714d35568c86fe327fe8d7f2de7e8261a11665e088cc73cd5d68c6d87c9407ae"
+        }
+      }
+    },
+    {
+      "id": "wands-09",
+      "nativeWidth": 300,
+      "nativeHeight": 522,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/wands-09/thumbnail.webp",
+          "width": 160,
+          "height": 278,
+          "bytes": 16656,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "435a45f7896e43e179944e9367600ad3c92e2ee2af7e04e823665454e5467d3e"
+        },
+        "standard": {
+          "path": "/assets/variants/wands-09/standard.webp",
+          "width": 300,
+          "height": 522,
+          "bytes": 34440,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "0aee0803829cf51613ba70adec4f53c593bf17f220e860ded18a5446f635a455"
+        },
+        "detail": {
+          "path": "/assets/variants/wands-09/detail.webp",
+          "width": 300,
+          "height": 522,
+          "bytes": 34440,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "0aee0803829cf51613ba70adec4f53c593bf17f220e860ded18a5446f635a455"
+        }
+      }
+    },
+    {
+      "id": "wands-10",
+      "nativeWidth": 300,
+      "nativeHeight": 517,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/wands-10/thumbnail.webp",
+          "width": 160,
+          "height": 276,
+          "bytes": 14356,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "0b290384977059b251b83549ecbc321a1e0cb97421d0c54860ee0b041c070287"
+        },
+        "standard": {
+          "path": "/assets/variants/wands-10/standard.webp",
+          "width": 300,
+          "height": 517,
+          "bytes": 30622,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "93beff775113eb969a1e1fb01912eac897ba6dbd68e59aa41e7bdb8ea8ef1cf3"
+        },
+        "detail": {
+          "path": "/assets/variants/wands-10/detail.webp",
+          "width": 300,
+          "height": 517,
+          "bytes": 30622,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "93beff775113eb969a1e1fb01912eac897ba6dbd68e59aa41e7bdb8ea8ef1cf3"
+        }
+      }
+    },
+    {
+      "id": "wands-11",
+      "nativeWidth": 300,
+      "nativeHeight": 527,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/wands-11/thumbnail.webp",
+          "width": 160,
+          "height": 281,
+          "bytes": 15256,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "ef56ea6b0413dd6b3c1248cb0749f569778dd840eec1ef28edfda4be0c0257d2"
+        },
+        "standard": {
+          "path": "/assets/variants/wands-11/standard.webp",
+          "width": 300,
+          "height": 527,
+          "bytes": 32224,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "ff0e6fc0234bbd1184a49247ecfbc89a7820e2276ca27d171e19620d0a926b8c"
+        },
+        "detail": {
+          "path": "/assets/variants/wands-11/detail.webp",
+          "width": 300,
+          "height": 527,
+          "bytes": 32224,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "ff0e6fc0234bbd1184a49247ecfbc89a7820e2276ca27d171e19620d0a926b8c"
+        }
+      }
+    },
+    {
+      "id": "wands-12",
+      "nativeWidth": 300,
+      "nativeHeight": 527,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/wands-12/thumbnail.webp",
+          "width": 160,
+          "height": 281,
+          "bytes": 18060,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "dec4d7e1d4d870388e05a1a26fb322b9622c34bc99b69ebbfa21f0b3f76efa67"
+        },
+        "standard": {
+          "path": "/assets/variants/wands-12/standard.webp",
+          "width": 300,
+          "height": 527,
+          "bytes": 54814,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "9bbec4576d408d30b5a220c8f1e632aef47cd2b5ede7ddd2ca9e8c9903397afc"
+        },
+        "detail": {
+          "path": "/assets/variants/wands-12/detail.webp",
+          "width": 300,
+          "height": 527,
+          "bytes": 54814,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "9bbec4576d408d30b5a220c8f1e632aef47cd2b5ede7ddd2ca9e8c9903397afc"
+        }
+      }
+    },
+    {
+      "id": "wands-13",
+      "nativeWidth": 300,
+      "nativeHeight": 523,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/wands-13/thumbnail.webp",
+          "width": 160,
+          "height": 279,
+          "bytes": 20616,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "c5913cb550067117d3059b95187f8e714ecc2f005107615cc77c7c9a64852da8"
+        },
+        "standard": {
+          "path": "/assets/variants/wands-13/standard.webp",
+          "width": 300,
+          "height": 523,
+          "bytes": 58358,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "939c68898ebafc3d6f473f1d21a5af2d9131c371217e066c54b1af5c2ef4db79"
+        },
+        "detail": {
+          "path": "/assets/variants/wands-13/detail.webp",
+          "width": 300,
+          "height": 523,
+          "bytes": 58358,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "939c68898ebafc3d6f473f1d21a5af2d9131c371217e066c54b1af5c2ef4db79"
+        }
+      }
+    },
+    {
+      "id": "wands-14",
+      "nativeWidth": 300,
+      "nativeHeight": 534,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/wands-14/thumbnail.webp",
+          "width": 160,
+          "height": 285,
+          "bytes": 19928,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "cb6797af809b7258d8deb944c57de963d16c50a39ece61dc9c65d0ce2c1d571c"
+        },
+        "standard": {
+          "path": "/assets/variants/wands-14/standard.webp",
+          "width": 300,
+          "height": 534,
+          "bytes": 59154,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "8d8021993683d5a457e67e75130a4da80ab1a6b9de886d8f04c8ffc17f2addf6"
+        },
+        "detail": {
+          "path": "/assets/variants/wands-14/detail.webp",
+          "width": 300,
+          "height": 534,
+          "bytes": 59154,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "8d8021993683d5a457e67e75130a4da80ab1a6b9de886d8f04c8ffc17f2addf6"
+        }
+      }
+    },
+    {
+      "id": "cups-01",
+      "nativeWidth": 300,
+      "nativeHeight": 537,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/cups-01/thumbnail.webp",
+          "width": 160,
+          "height": 286,
+          "bytes": 16104,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "6e5d568029073d223a99de7620fea6edd85ed6200f64a72b195acf381b7e6395"
+        },
+        "standard": {
+          "path": "/assets/variants/cups-01/standard.webp",
+          "width": 300,
+          "height": 537,
+          "bytes": 45932,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "169f2bf6d67c20157dd33bedf5ba938aaa08bff93c1dd5983057348c81c9fc9e"
+        },
+        "detail": {
+          "path": "/assets/variants/cups-01/detail.webp",
+          "width": 300,
+          "height": 537,
+          "bytes": 45932,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "169f2bf6d67c20157dd33bedf5ba938aaa08bff93c1dd5983057348c81c9fc9e"
+        }
+      }
+    },
+    {
+      "id": "cups-02",
+      "nativeWidth": 300,
+      "nativeHeight": 531,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/cups-02/thumbnail.webp",
+          "width": 160,
+          "height": 283,
+          "bytes": 16202,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "02d1ca0fb9d9bd01c0c3ab167466abb89f3d7f70795ac81376fa650bab04dea5"
+        },
+        "standard": {
+          "path": "/assets/variants/cups-02/standard.webp",
+          "width": 300,
+          "height": 531,
+          "bytes": 33230,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "56ab43744439787d746ffcddd1be523f7e786bcd7bd9c08e0c5a1a15666f4f80"
+        },
+        "detail": {
+          "path": "/assets/variants/cups-02/detail.webp",
+          "width": 300,
+          "height": 531,
+          "bytes": 33230,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "56ab43744439787d746ffcddd1be523f7e786bcd7bd9c08e0c5a1a15666f4f80"
+        }
+      }
+    },
+    {
+      "id": "cups-03",
+      "nativeWidth": 300,
+      "nativeHeight": 530,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/cups-03/thumbnail.webp",
+          "width": 160,
+          "height": 283,
+          "bytes": 18690,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "78dedbdac4d6d2097d291f626c083a1883cb10710919dfff90e20579962b1ceb"
+        },
+        "standard": {
+          "path": "/assets/variants/cups-03/standard.webp",
+          "width": 300,
+          "height": 530,
+          "bytes": 48642,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "46a6b2287754229f9a4c7d522c1881f8d57572dbc7448588f5f47510411c1e47"
+        },
+        "detail": {
+          "path": "/assets/variants/cups-03/detail.webp",
+          "width": 300,
+          "height": 530,
+          "bytes": 48642,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "46a6b2287754229f9a4c7d522c1881f8d57572dbc7448588f5f47510411c1e47"
+        }
+      }
+    },
+    {
+      "id": "cups-04",
+      "nativeWidth": 300,
+      "nativeHeight": 526,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/cups-04/thumbnail.webp",
+          "width": 160,
+          "height": 281,
+          "bytes": 15140,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "9ae696cde3105efd6b2bf1fd2d6ece2ebb508c1d0207342b7d502a14ec1efacc"
+        },
+        "standard": {
+          "path": "/assets/variants/cups-04/standard.webp",
+          "width": 300,
+          "height": 526,
+          "bytes": 26948,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "59dadd3d7e771a6bbee2fcf060951ac7873556df59a7791c2196e009307c5d48"
+        },
+        "detail": {
+          "path": "/assets/variants/cups-04/detail.webp",
+          "width": 300,
+          "height": 526,
+          "bytes": 26948,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "59dadd3d7e771a6bbee2fcf060951ac7873556df59a7791c2196e009307c5d48"
+        }
+      }
+    },
+    {
+      "id": "cups-05",
+      "nativeWidth": 300,
+      "nativeHeight": 537,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/cups-05/thumbnail.webp",
+          "width": 160,
+          "height": 286,
+          "bytes": 9416,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "cf3909b491dcdcd3eb4dbe670e91de3a1662d0e45fd17c9679d2fa60e42ebbce"
+        },
+        "standard": {
+          "path": "/assets/variants/cups-05/standard.webp",
+          "width": 300,
+          "height": 537,
+          "bytes": 18292,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "1f106d677e3b436a283c390632679cdbe3f2f824fecf4fb5a14c7c7a02c1909c"
+        },
+        "detail": {
+          "path": "/assets/variants/cups-05/detail.webp",
+          "width": 300,
+          "height": 537,
+          "bytes": 18292,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "1f106d677e3b436a283c390632679cdbe3f2f824fecf4fb5a14c7c7a02c1909c"
+        }
+      }
+    },
+    {
+      "id": "cups-06",
+      "nativeWidth": 300,
+      "nativeHeight": 532,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/cups-06/thumbnail.webp",
+          "width": 160,
+          "height": 284,
+          "bytes": 21136,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "da9ad6c05c94d1ea10393e40e04c80e93251a2014ef5dcd84e7fb9905f5b6c52"
+        },
+        "standard": {
+          "path": "/assets/variants/cups-06/standard.webp",
+          "width": 300,
+          "height": 532,
+          "bytes": 68862,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "8629edb269406d9691910c86bd98baf7d3bfd110786fa5175ef7a0e257c216c0"
+        },
+        "detail": {
+          "path": "/assets/variants/cups-06/detail.webp",
+          "width": 300,
+          "height": 532,
+          "bytes": 68862,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "8629edb269406d9691910c86bd98baf7d3bfd110786fa5175ef7a0e257c216c0"
+        }
+      }
+    },
+    {
+      "id": "cups-07",
+      "nativeWidth": 300,
+      "nativeHeight": 524,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/cups-07/thumbnail.webp",
+          "width": 160,
+          "height": 279,
+          "bytes": 19576,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "4ff3ce02aa88f2e082a527e880b242c4a33160bedba1729b05e82926b3181896"
+        },
+        "standard": {
+          "path": "/assets/variants/cups-07/standard.webp",
+          "width": 300,
+          "height": 524,
+          "bytes": 49650,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "08f67d02840883c7c72984d0c87f4e07044679ef125ea74168657fb931967576"
+        },
+        "detail": {
+          "path": "/assets/variants/cups-07/detail.webp",
+          "width": 300,
+          "height": 524,
+          "bytes": 49650,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "08f67d02840883c7c72984d0c87f4e07044679ef125ea74168657fb931967576"
+        }
+      }
+    },
+    {
+      "id": "cups-08",
+      "nativeWidth": 300,
+      "nativeHeight": 526,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/cups-08/thumbnail.webp",
+          "width": 160,
+          "height": 281,
+          "bytes": 13338,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "72810a7d104d0d54a9946c8adef05663590b436e02a52fba7f602e1557e3ac67"
+        },
+        "standard": {
+          "path": "/assets/variants/cups-08/standard.webp",
+          "width": 300,
+          "height": 526,
+          "bytes": 25480,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "50d1538bb854daad35b16ec7df505febe53e22338b071077dbf5e8897828c08a"
+        },
+        "detail": {
+          "path": "/assets/variants/cups-08/detail.webp",
+          "width": 300,
+          "height": 526,
+          "bytes": 25480,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "50d1538bb854daad35b16ec7df505febe53e22338b071077dbf5e8897828c08a"
+        }
+      }
+    },
+    {
+      "id": "cups-09",
+      "nativeWidth": 300,
+      "nativeHeight": 529,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/cups-09/thumbnail.webp",
+          "width": 160,
+          "height": 282,
+          "bytes": 18256,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "32f4827acd8252c43b49db18b56882ce71e02f14b30bcc7ae508a82d24c9a607"
+        },
+        "standard": {
+          "path": "/assets/variants/cups-09/standard.webp",
+          "width": 300,
+          "height": 529,
+          "bytes": 45070,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "caa89c06cb96c10056108e8eef686b7a8f518b9877798fb732bd4b9de45b777d"
+        },
+        "detail": {
+          "path": "/assets/variants/cups-09/detail.webp",
+          "width": 300,
+          "height": 529,
+          "bytes": 45070,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "caa89c06cb96c10056108e8eef686b7a8f518b9877798fb732bd4b9de45b777d"
+        }
+      }
+    },
+    {
+      "id": "cups-10",
+      "nativeWidth": 300,
+      "nativeHeight": 527,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/cups-10/thumbnail.webp",
+          "width": 160,
+          "height": 281,
+          "bytes": 15440,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "5da58f6f6385df5530c0ccaa8c50d7bc51394bfaf929d7bef683a39ee23a59cb"
+        },
+        "standard": {
+          "path": "/assets/variants/cups-10/standard.webp",
+          "width": 300,
+          "height": 527,
+          "bytes": 53028,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "2fcd15ce11d57f115233eb91dd539c3de172578785068c6873e8b08e0a6646ff"
+        },
+        "detail": {
+          "path": "/assets/variants/cups-10/detail.webp",
+          "width": 300,
+          "height": 527,
+          "bytes": 53028,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "2fcd15ce11d57f115233eb91dd539c3de172578785068c6873e8b08e0a6646ff"
+        }
+      }
+    },
+    {
+      "id": "cups-11",
+      "nativeWidth": 300,
+      "nativeHeight": 535,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/cups-11/thumbnail.webp",
+          "width": 160,
+          "height": 285,
+          "bytes": 13874,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "6502a526005802e407224c57ad7bce76a436c3057b2a7320880861af8d5ef481"
+        },
+        "standard": {
+          "path": "/assets/variants/cups-11/standard.webp",
+          "width": 300,
+          "height": 535,
+          "bytes": 45166,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "e1b1b1e33ea8b6f4624e1a203bad2e8986e5449eaa08ae98b4a252df182d3c6d"
+        },
+        "detail": {
+          "path": "/assets/variants/cups-11/detail.webp",
+          "width": 300,
+          "height": 535,
+          "bytes": 45166,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "e1b1b1e33ea8b6f4624e1a203bad2e8986e5449eaa08ae98b4a252df182d3c6d"
+        }
+      }
+    },
+    {
+      "id": "cups-12",
+      "nativeWidth": 300,
+      "nativeHeight": 517,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/cups-12/thumbnail.webp",
+          "width": 160,
+          "height": 276,
+          "bytes": 15576,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "f8b2aa383780acfdfda2cabda8e0f1b4d54c62c09b8613f3133993313901fdea"
+        },
+        "standard": {
+          "path": "/assets/variants/cups-12/standard.webp",
+          "width": 300,
+          "height": 517,
+          "bytes": 45176,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "1a45e7bf77ccb10b4b0a53f18e05ba689bdd2af318926bb90ccf5e379e961114"
+        },
+        "detail": {
+          "path": "/assets/variants/cups-12/detail.webp",
+          "width": 300,
+          "height": 517,
+          "bytes": 45176,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "1a45e7bf77ccb10b4b0a53f18e05ba689bdd2af318926bb90ccf5e379e961114"
+        }
+      }
+    },
+    {
+      "id": "cups-13",
+      "nativeWidth": 300,
+      "nativeHeight": 519,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/cups-13/thumbnail.webp",
+          "width": 160,
+          "height": 277,
+          "bytes": 18782,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "871fd52d423d372d66e084d168ea22178ba5c5256509a26ec8a32906f7edfe01"
+        },
+        "standard": {
+          "path": "/assets/variants/cups-13/standard.webp",
+          "width": 300,
+          "height": 519,
+          "bytes": 46946,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "5c390ea0b7b5ea6bcfa15eaf8560a4a2bd4b100aff1c36749e0a2ed110a3d5d1"
+        },
+        "detail": {
+          "path": "/assets/variants/cups-13/detail.webp",
+          "width": 300,
+          "height": 519,
+          "bytes": 46946,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "5c390ea0b7b5ea6bcfa15eaf8560a4a2bd4b100aff1c36749e0a2ed110a3d5d1"
+        }
+      }
+    },
+    {
+      "id": "cups-14",
+      "nativeWidth": 300,
+      "nativeHeight": 530,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/cups-14/thumbnail.webp",
+          "width": 160,
+          "height": 283,
+          "bytes": 16802,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "400921bb4aa5691d387024bf739cba426c54e12efad6c5052866236c3b8647af"
+        },
+        "standard": {
+          "path": "/assets/variants/cups-14/standard.webp",
+          "width": 300,
+          "height": 530,
+          "bytes": 46704,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "32855d69bfa2c8ca369bc26a07b589124e139e4f331e1e3caf995a4b3b09b159"
+        },
+        "detail": {
+          "path": "/assets/variants/cups-14/detail.webp",
+          "width": 300,
+          "height": 530,
+          "bytes": 46704,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "32855d69bfa2c8ca369bc26a07b589124e139e4f331e1e3caf995a4b3b09b159"
+        }
+      }
+    },
+    {
+      "id": "pentacles-01",
+      "nativeWidth": 1086,
+      "nativeHeight": 1810,
+      "qualityTier": "native-high",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/pentacles-01/thumbnail.webp",
+          "width": 160,
+          "height": 267,
+          "bytes": 14050,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "457f5df104aedc14693d42e9a2bfbd23071b07495a31ce987590381357a9e592"
+        },
+        "standard": {
+          "path": "/assets/variants/pentacles-01/standard.webp",
+          "width": 600,
+          "height": 1000,
+          "bytes": 188856,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "8281eb0658092a817bbc7fe4f1ba58bf9d68e66a7c38657bf0757941ad51ad12"
+        },
+        "detail": {
+          "path": "/assets/variants/pentacles-01/detail.webp",
+          "width": 1086,
+          "height": 1810,
+          "bytes": 408228,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "9d4ef8abfbce672091ae9e43848746c5b5b58afa1e19682c836c8ad20173d6a5"
+        }
+      }
+    },
+    {
+      "id": "pentacles-02",
+      "nativeWidth": 1080,
+      "nativeHeight": 1798,
+      "qualityTier": "native-high",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/pentacles-02/thumbnail.webp",
+          "width": 160,
+          "height": 266,
+          "bytes": 12580,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "41853d68a88bea8d046dd5d84a944ba534e55627e85ba507976a83ef75674e31"
+        },
+        "standard": {
+          "path": "/assets/variants/pentacles-02/standard.webp",
+          "width": 600,
+          "height": 999,
+          "bytes": 77104,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "9cc92d07cd170d576dd460074d66e61fcba5745ce3c3b98e19fb6a5613152e5a"
+        },
+        "detail": {
+          "path": "/assets/variants/pentacles-02/detail.webp",
+          "width": 1080,
+          "height": 1798,
+          "bytes": 154586,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "96e6b55adbe5bde34be3f4b5930fa822df350a09c37a496beb43c6a91c7db8a0"
+        }
+      }
+    },
+    {
+      "id": "pentacles-03",
+      "nativeWidth": 300,
+      "nativeHeight": 523,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/pentacles-03/thumbnail.webp",
+          "width": 160,
+          "height": 279,
+          "bytes": 20692,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "0eae474d84126f6118dec088a07f59467a6f4c3096c25438bc8ea77662f5ff7e"
+        },
+        "standard": {
+          "path": "/assets/variants/pentacles-03/standard.webp",
+          "width": 300,
+          "height": 523,
+          "bytes": 55638,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d319c62d868164b0f29ef1c6c774347585e5e89d63c4f3cd3f82cbb32b6d7d8c"
+        },
+        "detail": {
+          "path": "/assets/variants/pentacles-03/detail.webp",
+          "width": 300,
+          "height": 523,
+          "bytes": 55638,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d319c62d868164b0f29ef1c6c774347585e5e89d63c4f3cd3f82cbb32b6d7d8c"
+        }
+      }
+    },
+    {
+      "id": "pentacles-04",
+      "nativeWidth": 300,
+      "nativeHeight": 530,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/pentacles-04/thumbnail.webp",
+          "width": 160,
+          "height": 283,
+          "bytes": 10688,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "94e21f51d20b6e5168f1f1fc183fda6e23108b7bea0a7f0c0638f605fa6a72c0"
+        },
+        "standard": {
+          "path": "/assets/variants/pentacles-04/standard.webp",
+          "width": 300,
+          "height": 530,
+          "bytes": 24572,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "2597d6565d2b170413c93c56a8b1ea117b6c6ed7cbbbd271628fc485002fd0bc"
+        },
+        "detail": {
+          "path": "/assets/variants/pentacles-04/detail.webp",
+          "width": 300,
+          "height": 530,
+          "bytes": 24572,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "2597d6565d2b170413c93c56a8b1ea117b6c6ed7cbbbd271628fc485002fd0bc"
+        }
+      }
+    },
+    {
+      "id": "pentacles-05",
+      "nativeWidth": 300,
+      "nativeHeight": 524,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/pentacles-05/thumbnail.webp",
+          "width": 160,
+          "height": 279,
+          "bytes": 24028,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "e6d2d8da125f44b915025cd3b7e712917dd51be6275b64b350519a753cc7478f"
+        },
+        "standard": {
+          "path": "/assets/variants/pentacles-05/standard.webp",
+          "width": 300,
+          "height": 524,
+          "bytes": 65662,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "1e372b67e9b29b73ce0775432f3b2ec2544d1b3511230fa64d3cdb20ebcfabcc"
+        },
+        "detail": {
+          "path": "/assets/variants/pentacles-05/detail.webp",
+          "width": 300,
+          "height": 524,
+          "bytes": 65662,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "1e372b67e9b29b73ce0775432f3b2ec2544d1b3511230fa64d3cdb20ebcfabcc"
+        }
+      }
+    },
+    {
+      "id": "pentacles-06",
+      "nativeWidth": 300,
+      "nativeHeight": 521,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/pentacles-06/thumbnail.webp",
+          "width": 160,
+          "height": 278,
+          "bytes": 15358,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "2f8fccf2cf417b015cb64af6cb4eca2188b05e726bca1ca4ebfcc8e6057274e0"
+        },
+        "standard": {
+          "path": "/assets/variants/pentacles-06/standard.webp",
+          "width": 300,
+          "height": 521,
+          "bytes": 43122,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "ebe482aa00faa010a0d61933a7f98c09ab0837468060a0f4ff63049b8cdb939f"
+        },
+        "detail": {
+          "path": "/assets/variants/pentacles-06/detail.webp",
+          "width": 300,
+          "height": 521,
+          "bytes": 43122,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "ebe482aa00faa010a0d61933a7f98c09ab0837468060a0f4ff63049b8cdb939f"
+        }
+      }
+    },
+    {
+      "id": "pentacles-07",
+      "nativeWidth": 300,
+      "nativeHeight": 528,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/pentacles-07/thumbnail.webp",
+          "width": 160,
+          "height": 282,
+          "bytes": 16856,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "6807be25e02e2aae43167f0cf5db4052955900b71a38695dc5ead3545162ddc6"
+        },
+        "standard": {
+          "path": "/assets/variants/pentacles-07/standard.webp",
+          "width": 300,
+          "height": 528,
+          "bytes": 34458,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "8b10b492af5dc81ca78eddaf3dd9a9f8db2df5314db6b4fee2442da6d995c73c"
+        },
+        "detail": {
+          "path": "/assets/variants/pentacles-07/detail.webp",
+          "width": 300,
+          "height": 528,
+          "bytes": 34458,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "8b10b492af5dc81ca78eddaf3dd9a9f8db2df5314db6b4fee2442da6d995c73c"
+        }
+      }
+    },
+    {
+      "id": "pentacles-08",
+      "nativeWidth": 300,
+      "nativeHeight": 524,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/pentacles-08/thumbnail.webp",
+          "width": 160,
+          "height": 279,
+          "bytes": 13690,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "91160ac456cd008d695a4e20333825c3c08e3399876bcb19f950486d427a9bed"
+        },
+        "standard": {
+          "path": "/assets/variants/pentacles-08/standard.webp",
+          "width": 300,
+          "height": 524,
+          "bytes": 28290,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "ff499895fb54982781642ba70ea9062b6f34bc2b4f31903de1567618bd29dcd2"
+        },
+        "detail": {
+          "path": "/assets/variants/pentacles-08/detail.webp",
+          "width": 300,
+          "height": 524,
+          "bytes": 28290,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "ff499895fb54982781642ba70ea9062b6f34bc2b4f31903de1567618bd29dcd2"
+        }
+      }
+    },
+    {
+      "id": "pentacles-09",
+      "nativeWidth": 300,
+      "nativeHeight": 523,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/pentacles-09/thumbnail.webp",
+          "width": 160,
+          "height": 279,
+          "bytes": 19588,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "0c6e9b837da37b2a34b3c27da78e9656fbad0b197e6531b8a02ab85dfb3723d2"
+        },
+        "standard": {
+          "path": "/assets/variants/pentacles-09/standard.webp",
+          "width": 300,
+          "height": 523,
+          "bytes": 46990,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "5aea0310f135d86ab43d46c86d06e2c036f073e4a8dc70ff740e13ce4cbb9929"
+        },
+        "detail": {
+          "path": "/assets/variants/pentacles-09/detail.webp",
+          "width": 300,
+          "height": 523,
+          "bytes": 46990,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "5aea0310f135d86ab43d46c86d06e2c036f073e4a8dc70ff740e13ce4cbb9929"
+        }
+      }
+    },
+    {
+      "id": "pentacles-10",
+      "nativeWidth": 300,
+      "nativeHeight": 516,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/pentacles-10/thumbnail.webp",
+          "width": 160,
+          "height": 275,
+          "bytes": 22250,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "a7aa1648f291221ef3019906bf1ccfd84407e0b650032deabaa689421d8bb396"
+        },
+        "standard": {
+          "path": "/assets/variants/pentacles-10/standard.webp",
+          "width": 300,
+          "height": 516,
+          "bytes": 60032,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "04fe4259f7b0a0bc7c4fb9dcee9fd12545661295f6d0bcfa3a084a3a64c76d32"
+        },
+        "detail": {
+          "path": "/assets/variants/pentacles-10/detail.webp",
+          "width": 300,
+          "height": 516,
+          "bytes": 60032,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "04fe4259f7b0a0bc7c4fb9dcee9fd12545661295f6d0bcfa3a084a3a64c76d32"
+        }
+      }
+    },
+    {
+      "id": "pentacles-11",
+      "nativeWidth": 300,
+      "nativeHeight": 526,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/pentacles-11/thumbnail.webp",
+          "width": 160,
+          "height": 281,
+          "bytes": 13206,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "9c4dc5f015010bebbf76fb685ee7ae6321276ff46fd68e338451d2dccc8dcc18"
+        },
+        "standard": {
+          "path": "/assets/variants/pentacles-11/standard.webp",
+          "width": 300,
+          "height": 526,
+          "bytes": 25920,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "90c8a26882eaca26054d48f5c01694d17bb972c05dde4d089f8c0c445f800482"
+        },
+        "detail": {
+          "path": "/assets/variants/pentacles-11/detail.webp",
+          "width": 300,
+          "height": 526,
+          "bytes": 25920,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "90c8a26882eaca26054d48f5c01694d17bb972c05dde4d089f8c0c445f800482"
+        }
+      }
+    },
+    {
+      "id": "pentacles-12",
+      "nativeWidth": 300,
+      "nativeHeight": 527,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/pentacles-12/thumbnail.webp",
+          "width": 160,
+          "height": 281,
+          "bytes": 13968,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "a382d9b387201fe34fdf16b53a97ae003b91e33023319d763e3b42537d5c21f1"
+        },
+        "standard": {
+          "path": "/assets/variants/pentacles-12/standard.webp",
+          "width": 300,
+          "height": 527,
+          "bytes": 27148,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "a2249e04f87b65a293e41f514812ad32d66672bb70a23d874f436027299b17e2"
+        },
+        "detail": {
+          "path": "/assets/variants/pentacles-12/detail.webp",
+          "width": 300,
+          "height": 527,
+          "bytes": 27148,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "a2249e04f87b65a293e41f514812ad32d66672bb70a23d874f436027299b17e2"
+        }
+      }
+    },
+    {
+      "id": "pentacles-13",
+      "nativeWidth": 300,
+      "nativeHeight": 527,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/pentacles-13/thumbnail.webp",
+          "width": 160,
+          "height": 281,
+          "bytes": 23734,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "64382c0d971a19317db3967eea722301ac4e953a37d08aa94e2a970d665a155f"
+        },
+        "standard": {
+          "path": "/assets/variants/pentacles-13/standard.webp",
+          "width": 300,
+          "height": 527,
+          "bytes": 62498,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "f9d10ac593aef71e2a270c9e01ef75f53e0cf222ca38100bcb2959e8ca5574e8"
+        },
+        "detail": {
+          "path": "/assets/variants/pentacles-13/detail.webp",
+          "width": 300,
+          "height": 527,
+          "bytes": 62498,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "f9d10ac593aef71e2a270c9e01ef75f53e0cf222ca38100bcb2959e8ca5574e8"
+        }
+      }
+    },
+    {
+      "id": "pentacles-14",
+      "nativeWidth": 300,
+      "nativeHeight": 522,
+      "qualityTier": "native-low",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/pentacles-14/thumbnail.webp",
+          "width": 160,
+          "height": 278,
+          "bytes": 20844,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "7548a3b6b52c07d8d09d33102625b39ba61ff874006f55269367bad43fe70562"
+        },
+        "standard": {
+          "path": "/assets/variants/pentacles-14/standard.webp",
+          "width": 300,
+          "height": 522,
+          "bytes": 53546,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "b709f3570da421dd91e38b0cb47ad77cc3a35d0fd922916090f7ab07461fc683"
+        },
+        "detail": {
+          "path": "/assets/variants/pentacles-14/detail.webp",
+          "width": 300,
+          "height": 522,
+          "bytes": 53546,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "b709f3570da421dd91e38b0cb47ad77cc3a35d0fd922916090f7ab07461fc683"
+        }
+      }
+    },
+    {
+      "id": "background",
+      "nativeWidth": 736,
+      "nativeHeight": 919,
+      "qualityTier": "native-medium",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/background/thumbnail.webp",
+          "width": 160,
+          "height": 200,
+          "bytes": 9252,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "8af74e0996a788598279d29eb7f94c94236bbb9725e49d7dd868ec8a6304c617"
+        },
+        "standard": {
+          "path": "/assets/variants/background/standard.webp",
+          "width": 600,
+          "height": 749,
+          "bytes": 175604,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "64fce7120c351aef4bcb2522e40b31d6b76ea36dbaad6f90d6ad09f13c4f919e"
+        },
+        "detail": {
+          "path": "/assets/variants/background/detail.webp",
+          "width": 736,
+          "height": 919,
+          "bytes": 253368,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "b7b96d3e0b89ccc07bf7fd49aa65f6ff29022bb0ddfde018d60451b82676ea97"
+        }
+      }
+    },
+    {
+      "id": "card-back",
+      "nativeWidth": 1116,
+      "nativeHeight": 1915,
+      "qualityTier": "native-high",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/card-back/thumbnail.webp",
+          "width": 160,
+          "height": 275,
+          "bytes": 19470,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "d5d4a45a9f9d954033fab256f47aea1b49ae2bfcaeb831e17e3c101395d7a0a7"
+        },
+        "standard": {
+          "path": "/assets/variants/card-back/standard.webp",
+          "width": 600,
+          "height": 1030,
+          "bytes": 226000,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "03c79b7b528fba5e791748516a78e9e8e2eb05ea183bf2eb72f873ee65de85d9"
+        },
+        "detail": {
+          "path": "/assets/variants/card-back/detail.webp",
+          "width": 1116,
+          "height": 1915,
+          "bytes": 651024,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "823c18cf4e3a607e0e320dd23784906b5612fe65eea3104757d5a506a33144c4"
+        }
+      }
+    },
+    {
+      "id": "reading-decoration",
+      "nativeWidth": 1645,
+      "nativeHeight": 3146,
+      "qualityTier": "native-high",
+      "variants": {
+        "thumbnail": {
+          "path": "/assets/variants/reading-decoration/thumbnail.webp",
+          "width": 160,
+          "height": 306,
+          "bytes": 35404,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "4dbca8d77f796260ffd67fd33484c935b9aab38f2a3b3fb53e5781db786da750"
+        },
+        "standard": {
+          "path": "/assets/variants/reading-decoration/standard.webp",
+          "width": 600,
+          "height": 1147,
+          "bytes": 298242,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "99b823527618cc92e702d06c1d9921495917fb231e83b70b6ed074a8e691c522"
+        },
+        "detail": {
+          "path": "/assets/variants/reading-decoration/detail.webp",
+          "width": 1200,
+          "height": 2295,
+          "bytes": 775478,
+          "quality": 88,
+          "upscaled": false,
+          "checksum": "8ff527ee824b5a6197700b7de08bf1dcaa3dc6199cd86408b0147d1bbc4c0d33"
+        }
+      }
+    }
+  ]
+}

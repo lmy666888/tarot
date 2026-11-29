@@ -1,0 +1,505 @@
+# M0 Conditional Approval & M1 Visual Design Lab
+
+## 1. Owner Decision
+
+M0 获得有条件批准。
+
+接受以下已交付成果：
+
+- 独立项目 `/Users/mingyi/Projects/tarot`
+- 本地提交 `6cf261d`
+- 78 张塔罗牌与 3 个装饰素材
+- V10.JPG 正确映射为 Ten of Pentacles
+- Asset Manifest
+- SHA-256 校验
+- 非破坏性素材处理流程
+- 长期项目规范
+- 8 项通过的自动化测试
+
+但是，以下问题仍然需要记录和处理：
+
+- 移动端截图存在缩放与裁切异常。
+- 桌面端规定尺寸的截图验收尚未完成。
+- 58 张低分辨率牌面。
+- 无损转换后的图片体积偏大。
+- 素材授权尚未完成核验。
+
+不得将上述未解决问题标记为已通过。
+
+## 2. M0.1 — Remediation Gate
+
+进入 M1 前，先完成一个小型修复阶段 M0.1。
+
+### 2.1 Responsive Asset Rendering
+
+修复素材审计页面中的：
+
+- 移动端图片裁切。
+- 错误的缩放比例。
+- Horizontal overflow。
+- 图片容器尺寸异常。
+- 卡牌文字或罗马数字被遮挡。
+- 不同原始图片比例造成的布局异常。
+
+所有牌面必须保持原始宽高比。
+
+优先使用合理的 aspect-ratio、object-fit: contain 和响应式容器。
+
+不得通过裁掉牌面内容解决布局问题。
+
+### 2.2 Asset Quality Strategy
+
+针对 58 张低清素材建立质量分级：
+
+- Native high-resolution。
+- Native medium-resolution。
+- Native low-resolution。
+
+记录每张图片的真实像素尺寸。
+
+建立适合不同使用场景的派生资源策略：
+
+- Thumbnail。
+- Standard display。
+- Detail display。
+
+根据原始分辨率生成合理的尺寸，不得盲目放大。
+
+对比 WebP 有损与无损转换的：
+
+- 文件体积。
+- 视觉质量。
+- 解码性能。
+- 文字清晰度。
+- 原画细节保留程度。
+
+不得擅自使用 AI 重绘或替换任何牌面。
+
+不得将插值放大描述为真实高清修复。
+
+低清问题可以保留为后续技术债务，不阻塞 M1。
+
+### 2.3 License Governance
+
+建立独立的素材授权登记表。
+
+区分：
+
+- 原始 Rider–Waite–Smith 艺术作品的版权状态。
+- 具体扫描版本的版权状态。
+- 后期重新上色版本的版权状态。
+- 装饰素材的版权状态。
+- 字体授权。
+
+不能因为原始塔罗牌作品可能属于公有领域，就自动认定所有扫描、重新上色和装饰素材均可自由商业使用。
+
+授权未确认的素材仅用于当前本地开发与设计验证。
+
+禁止公开部署、商业发布或对外分发未经核实的资源。
+
+### 2.4 Responsive Verification
+
+通过真实浏览器测试以下尺寸：
+
+- 1920 × 1080
+- 1440 × 900
+- 1280 × 720
+- 768 × 1024
+- 390 × 844
+
+提供实际截图。
+
+确认：
+
+- 无横向溢出。
+- 无非预期裁切。
+- 卡牌比例正确。
+- 原始素材 SHA-256 未发生变化。
+- 原有测试继续通过。
+
+M0.1 达到上述功能性验收标准后，允许直接进入 M1.1，无须再次等待批准。
+
+如果 M0.1 仍存在阻塞性缺陷，停止并报告。
+
+---
+
+# 3. M1 — Visual Design Lab
+
+M1 的目标不是开发完整产品页面。
+
+M1 的目标是建立未来整个 Tarot 产品统一使用的艺术语言、视觉引擎和可复用组件。
+
+创建仅用于本地开发的独立视觉实验室页面：
+
+`/design-lab`
+
+不得在当前阶段实现完整占卜业务、AI 解读、用户账户或支付系统。
+
+视觉实验室必须使用真实运行的前端组件，而不是静态效果图。
+
+## 4. M1.1 — Atmospheric Rendering Engine
+
+本次实际执行范围仅限 M0.1 与 M1.1。
+
+### 4.1 Core Objective
+
+使用 Owner 提供的原始背景素材作为整个视觉世界的基础。
+
+目标是实现：
+
+- 欧洲中世纪神秘主义。
+- 深邃宇宙空间。
+- 流动的暗物质。
+- 古老星象学。
+- 金色星尘。
+- 电影级环境光照。
+- 具有真实纵深感的动态背景。
+
+原始背景必须能够被辨认。
+
+不得用新的 AI 图片、通用渐变或普通粒子模板替换原始背景。
+
+### 4.2 Layer Architecture
+
+建立独立可配置的 Atmosphere Engine。
+
+建议包含：
+
+```text
+AtmosphereEngine
+├── OriginalBackground
+├── DepthLayer
+├── NebulaLayer
+├── DarkMatterLayer
+├── StarfieldLayer
+├── GoldenDustLayer
+├── SacredGeometryLayer
+├── LightingLayer
+├── ParallaxController
+└── VignetteLayer
+```
+
+具体实现允许根据性能与真实效果调整。
+
+所有视觉层必须可以独立启用、关闭和调节。
+
+不得将所有视觉效果硬编码到单个组件中。
+
+### 4.3 Dark Matter
+
+暗物质应当表现为：
+
+- 缓慢流动的深色雾状结构。
+- 具有自然变化的空间纹理。
+- 非均匀的密度。
+- 柔和边缘。
+- 连续的时间演化。
+- 若隐若现的光照变化。
+
+避免：
+
+- 普通 CSS 圆形模糊色块。
+- 大面积廉价紫色渐变。
+- 明显重复的动画循环。
+- 高频闪烁。
+- 过度明亮的背景。
+
+如果 CSS 无法达到目标视觉质量，评估 Canvas 或 WebGL Shader。
+
+不得为了使用 Three.js 而强行引入 Three.js。
+
+### 4.4 Golden Dust
+
+金色星尘应当具有：
+
+- 不同粒子尺寸。
+- 不同空间深度。
+- 不同亮度。
+- 缓慢自然漂浮。
+- 克制的闪烁。
+- 微弱的光照响应。
+
+避免所有粒子使用相同速度、相同尺寸和相同运动轨迹。
+
+粒子不能像普通下雪特效。
+
+### 4.5 Sacred Geometry
+
+建立可选的神秘学几何图层。
+
+包括：
+
+- 古老占星圆环。
+- 星象轨道。
+- 太阳与月亮符号。
+- 炼金术几何元素。
+- 精细的金色线条。
+
+旋转必须缓慢。
+
+装饰不得抢夺页面内容的视觉焦点。
+
+---
+
+# 5. Interactive Design Controls
+
+在 `/design-lab` 中建立可折叠的开发者控制面板。
+
+控制面板应与实际产品视觉层分离。
+
+支持实时调节：
+
+## Background
+
+- Background opacity
+- Background scale
+- Background position
+- Background brightness
+- Background contrast
+- Vignette intensity
+
+## Dark Matter
+
+- Enable / Disable
+- Density
+- Opacity
+- Flow speed
+- Spatial scale
+- Turbulence
+- Color
+
+## Nebula
+
+- Enable / Disable
+- Opacity
+- Intensity
+- Motion speed
+- Color
+
+## Starfield
+
+- Star count
+- Star size
+- Brightness
+- Twinkle intensity
+
+## Golden Dust
+
+- Particle count
+- Particle size
+- Particle speed
+- Glow intensity
+- Depth variation
+
+## Sacred Geometry
+
+- Enable / Disable
+- Scale
+- Opacity
+- Rotation speed
+- Line brightness
+
+## Parallax
+
+- Enable / Disable
+- Movement strength
+- Smoothing
+- Depth intensity
+
+## Global Lighting
+
+- Ambient brightness
+- Gold glow
+- Contrast
+- Shadow intensity
+
+所有参数调整必须实时反映在真实渲染结果中。
+
+不允许使用没有实际效果的假控制器。
+
+---
+
+# 6. Visual Presets
+
+在同一套渲染引擎上建立三个可切换的候选视觉方案。
+
+## Preset A — Gothic Sanctuary
+
+强调：
+
+- 深黑背景。
+- 古老哥特式氛围。
+- 暗金色。
+- 庄严。
+- 克制。
+- 神秘学仪式感。
+
+## Preset B — Astral Abyss
+
+强调：
+
+- 深邃宇宙。
+- 暗物质流动。
+- 深蓝与深紫色。
+- 星尘。
+- 强烈空间纵深。
+- 超自然氛围。
+
+## Preset C — Golden Arcana
+
+强调：
+
+- 古典鎏金。
+- 神圣几何。
+- 精细占星圆环。
+- 黑金对比。
+- 高级收藏品质感。
+
+三个方案必须共享：
+
+- 同一个原始背景。
+- 同一个渲染引擎。
+- 同一个参数配置体系。
+
+禁止复制三套独立代码。
+
+允许 Owner 实时修改任意方案。
+
+不得自行决定最终产品使用哪个方案。
+
+---
+
+# 7. Design Configuration Persistence
+
+建立机器可读的视觉配置文件，例如：
+
+```text
+src/config/visual-presets.ts
+src/config/atmosphere.defaults.ts
+```
+
+支持：
+
+- Reset to defaults。
+- Save current configuration locally。
+- Export configuration as JSON。
+- Import configuration from JSON。
+- Copy configuration。
+- Switch presets。
+
+Owner 在视觉实验室中调整出来的参数，必须能够导出并成为未来页面的统一视觉配置。
+
+不得让设计参数只存在于临时 React State 中。
+
+配置导入必须验证数据类型、范围和版本。
+
+---
+
+# 8. Preview Modes
+
+视觉实验室至少提供：
+
+1. Background Only：只展示动态背景。
+2. Card Preview：背景中央展示真实卡背或牌面。
+3. Content Preview：背景上展示候选标题和少量正文。
+4. Mobile Preview：检查移动端表现。
+5. Clean Preview：隐藏所有开发者控制面板。
+
+其中 Card Preview 仅用于检查背景与素材之间的视觉关系。
+
+当前阶段不得提前实现完整抽牌动画。
+
+---
+
+# 9. Performance & Accessibility
+
+必须支持：
+
+- 自动降低移动端粒子密度。
+- prefers-reduced-motion。
+- 手动暂停动画。
+- 后台标签页暂停。
+- WebGL 或 Canvas 降级。
+- 页面卸载后释放资源。
+- 无明显内存泄漏。
+
+提供开发环境中的性能诊断：
+
+- FPS。
+- Frame time。
+- Active particle count。
+- Rendering backend。
+- Device pixel ratio。
+
+如果无法可靠测量某项指标，明确标记为不可用。
+
+不得伪造性能数据。
+
+---
+
+# 10. Visual Evidence
+
+M1.1 完成后提供：
+
+- 三种 Preset 的桌面截图。
+- 三种 Preset 的移动端截图。
+- 隐藏控制面板后的纯视觉截图。
+- 实际动态效果录屏。
+- 本地可访问的 Design Lab URL。
+- 参数配置文件。
+- 性能测试结果。
+- 已知视觉缺陷。
+
+截图和录屏必须来自真实运行的网站。
+
+禁止使用 AI 生成的设计图冒充实现结果。
+
+---
+
+# 11. Future M1 Sub-Milestones
+
+以下内容仅更新 Roadmap，不允许当前实现。
+
+M1.2 — Gothic Typography & Art Direction
+
+M1.3 — Tarot Card Material & Lighting System
+
+M1.4 — Illuminated Manuscript Reading Layout
+
+M1.5 — Reusable Gothic UI Components
+
+M1.6 — Unified Design System Integration
+
+每个子阶段独立审批。
+
+---
+
+# 12. Stop Conditions
+
+当前仅批准：
+
+- M0.1 修复。
+- M1.1 动态背景与可交互视觉实验室。
+
+禁止进入 M1.2–M8。
+
+完成后提交：
+
+1. M0.1 修复报告。
+2. M1.1 实现报告。
+3. 三种视觉方案对比。
+4. 实际浏览器截图。
+5. 动态效果录屏。
+6. 测试与性能结果。
+7. Git commit hash。
+8. 本地访问地址。
+9. 尚未解决的问题。
+10. 需要 Owner 决定的视觉参数。
+
+完成后停止，等待 Owner 亲自操作视觉实验室并确认最终背景风格。
+
+本阶段的核心原则：
+
+Build a controllable visual system, not a fixed visual guess.
+
+不要替 Owner 决定审美，而是提供足够高质量、可实时调整、可持久化的视觉系统，让 Owner 能够亲自确定产品的最终艺术方向。

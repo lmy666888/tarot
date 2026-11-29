@@ -9,3 +9,8 @@ D006 Background is pale gray damask, back ivory/gold. Preserve both. Proposed M1
 D007 License status unverified for all exact Owner-provided files; no rights inferred from RWS age. Integrity gate warns; release gate fails. Request provenance/license/permission for exact images before release.
 D008 Next.js/React/TypeScript recommended; CSS 3D + Canvas first; optional lazy Motion, no initial WebGL dependency. No product dependencies installed before approval. Python audit environment isolated, Pillow pinned.
 D009 Local diagnostic audit viewer only, no registration, remote repository, public deployment, sounds/fonts download, AI call or paid service. Browser evidence proves asset display, not M1 visuals or tarot interaction.
+
+D010 Owner conditional approval: M0 accepted with five unresolved issues; M0.1 gate must pass before M1.1, which is preauthorized on gate success. M1.2–M8 prohibited. Exact asset rights remain local-development-only; no public distribution.
+
+D011 M0.1 uses min(native,160/600/1200) width Q88 derivatives, retains complete source pixels/composition and all lossless baselines. Independent quality and rights registries added. Low resolution remains technical debt, not an automatic M1 blocker.
+D012 Exact viewport verification remains blocking: IAB requests 1920/1440/1280/768/390 yielded 516/387/344/206/104 CSS px; screenshot sizing is unreliable. Supported reset/keyboard recovery did not fix it. Native Safari input was interrupted twice. Do not change app security, browser internals, or compensate CSS to fabricate evidence. Per Owner §2.4 stop before M1.1.

@@ -1,0 +1,1058 @@
+{
+  "environment": "Pillow 13.0.0, Python 3.14.7 macOS arm64; 7 cached-memory CPU decodes, not browser GPU timing",
+  "assets": [
+    {
+      "id": "major-00",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 40.42,
+      "lossless": {
+        "bytes": 705134,
+        "medianPillowDecodeMs": 7.442
+      },
+      "lossy": {
+        "bytes": 157660,
+        "medianPillowDecodeMs": 6.424
+      }
+    },
+    {
+      "id": "major-01",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.0,
+      "lossless": {
+        "bytes": 2611150,
+        "medianPillowDecodeMs": 25.0
+      },
+      "lossy": {
+        "bytes": 647196,
+        "medianPillowDecodeMs": 24.235
+      }
+    },
+    {
+      "id": "major-02",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.61,
+      "lossless": {
+        "bytes": 964868,
+        "medianPillowDecodeMs": 9.396
+      },
+      "lossy": {
+        "bytes": 227640,
+        "medianPillowDecodeMs": 8.878
+      }
+    },
+    {
+      "id": "major-03",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.95,
+      "lossless": {
+        "bytes": 969170,
+        "medianPillowDecodeMs": 8.492
+      },
+      "lossy": {
+        "bytes": 240426,
+        "medianPillowDecodeMs": 9.136
+      }
+    },
+    {
+      "id": "major-04",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.56,
+      "lossless": {
+        "bytes": 2642410,
+        "medianPillowDecodeMs": 25.995
+      },
+      "lossy": {
+        "bytes": 550738,
+        "medianPillowDecodeMs": 22.239
+      }
+    },
+    {
+      "id": "major-05",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.51,
+      "lossless": {
+        "bytes": 2896892,
+        "medianPillowDecodeMs": 29.318
+      },
+      "lossy": {
+        "bytes": 618756,
+        "medianPillowDecodeMs": 24.162
+      }
+    },
+    {
+      "id": "major-06",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 40.49,
+      "lossless": {
+        "bytes": 1596214,
+        "medianPillowDecodeMs": 16.955
+      },
+      "lossy": {
+        "bytes": 305010,
+        "medianPillowDecodeMs": 13.019
+      }
+    },
+    {
+      "id": "major-07",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.46,
+      "lossless": {
+        "bytes": 1270130,
+        "medianPillowDecodeMs": 14.9
+      },
+      "lossy": {
+        "bytes": 260844,
+        "medianPillowDecodeMs": 11.402
+      }
+    },
+    {
+      "id": "major-08",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.44,
+      "lossless": {
+        "bytes": 3201204,
+        "medianPillowDecodeMs": 29.381
+      },
+      "lossy": {
+        "bytes": 840576,
+        "medianPillowDecodeMs": 30.889
+      }
+    },
+    {
+      "id": "major-09",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.88,
+      "lossless": {
+        "bytes": 3017448,
+        "medianPillowDecodeMs": 28.639
+      },
+      "lossy": {
+        "bytes": 900416,
+        "medianPillowDecodeMs": 33.884
+      }
+    },
+    {
+      "id": "major-10",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.97,
+      "lossless": {
+        "bytes": 3337580,
+        "medianPillowDecodeMs": 28.774
+      },
+      "lossy": {
+        "bytes": 952864,
+        "medianPillowDecodeMs": 35.435
+      }
+    },
+    {
+      "id": "major-11",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.71,
+      "lossless": {
+        "bytes": 1902644,
+        "medianPillowDecodeMs": 18.279
+      },
+      "lossy": {
+        "bytes": 454698,
+        "medianPillowDecodeMs": 17.061
+      }
+    },
+    {
+      "id": "major-12",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.67,
+      "lossless": {
+        "bytes": 326028,
+        "medianPillowDecodeMs": 3.032
+      },
+      "lossy": {
+        "bytes": 97760,
+        "medianPillowDecodeMs": 3.684
+      }
+    },
+    {
+      "id": "major-13",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.28,
+      "lossless": {
+        "bytes": 181016,
+        "medianPillowDecodeMs": 1.842
+      },
+      "lossy": {
+        "bytes": 56104,
+        "medianPillowDecodeMs": 2.101
+      }
+    },
+    {
+      "id": "major-14",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.38,
+      "lossless": {
+        "bytes": 807426,
+        "medianPillowDecodeMs": 7.442
+      },
+      "lossy": {
+        "bytes": 220048,
+        "medianPillowDecodeMs": 8.175
+      }
+    },
+    {
+      "id": "major-15",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.43,
+      "lossless": {
+        "bytes": 760232,
+        "medianPillowDecodeMs": 6.418
+      },
+      "lossy": {
+        "bytes": 207756,
+        "medianPillowDecodeMs": 7.927
+      }
+    },
+    {
+      "id": "major-16",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 37.92,
+      "lossless": {
+        "bytes": 117460,
+        "medianPillowDecodeMs": 1.215
+      },
+      "lossy": {
+        "bytes": 27984,
+        "medianPillowDecodeMs": 1.055
+      }
+    },
+    {
+      "id": "major-17",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 40.53,
+      "lossless": {
+        "bytes": 576476,
+        "medianPillowDecodeMs": 6.123
+      },
+      "lossy": {
+        "bytes": 124172,
+        "medianPillowDecodeMs": 5.161
+      }
+    },
+    {
+      "id": "major-18",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.75,
+      "lossless": {
+        "bytes": 2041336,
+        "medianPillowDecodeMs": 20.924
+      },
+      "lossy": {
+        "bytes": 433860,
+        "medianPillowDecodeMs": 16.988
+      }
+    },
+    {
+      "id": "major-19",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.81,
+      "lossless": {
+        "bytes": 1150142,
+        "medianPillowDecodeMs": 14.605
+      },
+      "lossy": {
+        "bytes": 184854,
+        "medianPillowDecodeMs": 9.063
+      }
+    },
+    {
+      "id": "major-20",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 36.33,
+      "lossless": {
+        "bytes": 151436,
+        "medianPillowDecodeMs": 1.341
+      },
+      "lossy": {
+        "bytes": 41364,
+        "medianPillowDecodeMs": 1.521
+      }
+    },
+    {
+      "id": "major-21",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.87,
+      "lossless": {
+        "bytes": 933540,
+        "medianPillowDecodeMs": 9.43
+      },
+      "lossy": {
+        "bytes": 206568,
+        "medianPillowDecodeMs": 8.084
+      }
+    },
+    {
+      "id": "swords-01",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 44.07,
+      "lossless": {
+        "bytes": 158114,
+        "medianPillowDecodeMs": 1.817
+      },
+      "lossy": {
+        "bytes": 28592,
+        "medianPillowDecodeMs": 1.273
+      }
+    },
+    {
+      "id": "swords-02",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 43.82,
+      "lossless": {
+        "bytes": 124390,
+        "medianPillowDecodeMs": 1.58
+      },
+      "lossy": {
+        "bytes": 21826,
+        "medianPillowDecodeMs": 0.956
+      }
+    },
+    {
+      "id": "swords-03",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 43.91,
+      "lossless": {
+        "bytes": 138564,
+        "medianPillowDecodeMs": 1.762
+      },
+      "lossy": {
+        "bytes": 24056,
+        "medianPillowDecodeMs": 1.029
+      }
+    },
+    {
+      "id": "swords-04",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.74,
+      "lossless": {
+        "bytes": 151596,
+        "medianPillowDecodeMs": 1.931
+      },
+      "lossy": {
+        "bytes": 28838,
+        "medianPillowDecodeMs": 1.215
+      }
+    },
+    {
+      "id": "swords-05",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.46,
+      "lossless": {
+        "bytes": 171396,
+        "medianPillowDecodeMs": 1.784
+      },
+      "lossy": {
+        "bytes": 44370,
+        "medianPillowDecodeMs": 1.692
+      }
+    },
+    {
+      "id": "swords-06",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 42.76,
+      "lossless": {
+        "bytes": 161330,
+        "medianPillowDecodeMs": 1.773
+      },
+      "lossy": {
+        "bytes": 29750,
+        "medianPillowDecodeMs": 1.292
+      }
+    },
+    {
+      "id": "swords-07",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.36,
+      "lossless": {
+        "bytes": 152454,
+        "medianPillowDecodeMs": 1.642
+      },
+      "lossy": {
+        "bytes": 28782,
+        "medianPillowDecodeMs": 1.201
+      }
+    },
+    {
+      "id": "swords-08",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.36,
+      "lossless": {
+        "bytes": 158026,
+        "medianPillowDecodeMs": 1.621
+      },
+      "lossy": {
+        "bytes": 46182,
+        "medianPillowDecodeMs": 1.724
+      }
+    },
+    {
+      "id": "swords-09",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.99,
+      "lossless": {
+        "bytes": 164642,
+        "medianPillowDecodeMs": 2.001
+      },
+      "lossy": {
+        "bytes": 31718,
+        "medianPillowDecodeMs": 1.333
+      }
+    },
+    {
+      "id": "swords-10",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 42.16,
+      "lossless": {
+        "bytes": 153594,
+        "medianPillowDecodeMs": 1.8
+      },
+      "lossy": {
+        "bytes": 28356,
+        "medianPillowDecodeMs": 1.229
+      }
+    },
+    {
+      "id": "swords-11",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 42.72,
+      "lossless": {
+        "bytes": 170760,
+        "medianPillowDecodeMs": 1.81
+      },
+      "lossy": {
+        "bytes": 32616,
+        "medianPillowDecodeMs": 1.376
+      }
+    },
+    {
+      "id": "swords-12",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.98,
+      "lossless": {
+        "bytes": 184784,
+        "medianPillowDecodeMs": 1.859
+      },
+      "lossy": {
+        "bytes": 36624,
+        "medianPillowDecodeMs": 1.55
+      }
+    },
+    {
+      "id": "swords-13",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 43.49,
+      "lossless": {
+        "bytes": 150888,
+        "medianPillowDecodeMs": 1.653
+      },
+      "lossy": {
+        "bytes": 32338,
+        "medianPillowDecodeMs": 1.388
+      }
+    },
+    {
+      "id": "swords-14",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.75,
+      "lossless": {
+        "bytes": 164928,
+        "medianPillowDecodeMs": 1.759
+      },
+      "lossy": {
+        "bytes": 48842,
+        "medianPillowDecodeMs": 1.816
+      }
+    },
+    {
+      "id": "wands-01",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 44.09,
+      "lossless": {
+        "bytes": 157470,
+        "medianPillowDecodeMs": 1.805
+      },
+      "lossy": {
+        "bytes": 28234,
+        "medianPillowDecodeMs": 1.27
+      }
+    },
+    {
+      "id": "wands-02",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 42.7,
+      "lossless": {
+        "bytes": 154682,
+        "medianPillowDecodeMs": 1.804
+      },
+      "lossy": {
+        "bytes": 28634,
+        "medianPillowDecodeMs": 1.27
+      }
+    },
+    {
+      "id": "wands-03",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.95,
+      "lossless": {
+        "bytes": 174746,
+        "medianPillowDecodeMs": 1.915
+      },
+      "lossy": {
+        "bytes": 45020,
+        "medianPillowDecodeMs": 1.689
+      }
+    },
+    {
+      "id": "wands-04",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.14,
+      "lossless": {
+        "bytes": 160250,
+        "medianPillowDecodeMs": 1.771
+      },
+      "lossy": {
+        "bytes": 30262,
+        "medianPillowDecodeMs": 1.318
+      }
+    },
+    {
+      "id": "wands-05",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.62,
+      "lossless": {
+        "bytes": 181686,
+        "medianPillowDecodeMs": 1.86
+      },
+      "lossy": {
+        "bytes": 32620,
+        "medianPillowDecodeMs": 1.418
+      }
+    },
+    {
+      "id": "wands-06",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.12,
+      "lossless": {
+        "bytes": 176956,
+        "medianPillowDecodeMs": 1.803
+      },
+      "lossy": {
+        "bytes": 45282,
+        "medianPillowDecodeMs": 1.683
+      }
+    },
+    {
+      "id": "wands-07",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 42.36,
+      "lossless": {
+        "bytes": 145362,
+        "medianPillowDecodeMs": 1.635
+      },
+      "lossy": {
+        "bytes": 25212,
+        "medianPillowDecodeMs": 1.148
+      }
+    },
+    {
+      "id": "wands-08",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.57,
+      "lossless": {
+        "bytes": 152194,
+        "medianPillowDecodeMs": 1.767
+      },
+      "lossy": {
+        "bytes": 25752,
+        "medianPillowDecodeMs": 1.183
+      }
+    },
+    {
+      "id": "wands-09",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.5,
+      "lossless": {
+        "bytes": 178072,
+        "medianPillowDecodeMs": 1.828
+      },
+      "lossy": {
+        "bytes": 34440,
+        "medianPillowDecodeMs": 1.487
+      }
+    },
+    {
+      "id": "wands-10",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.39,
+      "lossless": {
+        "bytes": 168986,
+        "medianPillowDecodeMs": 1.757
+      },
+      "lossy": {
+        "bytes": 30622,
+        "medianPillowDecodeMs": 1.335
+      }
+    },
+    {
+      "id": "wands-11",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.57,
+      "lossless": {
+        "bytes": 179596,
+        "medianPillowDecodeMs": 1.906
+      },
+      "lossy": {
+        "bytes": 32224,
+        "medianPillowDecodeMs": 1.407
+      }
+    },
+    {
+      "id": "wands-12",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.47,
+      "lossless": {
+        "bytes": 199604,
+        "medianPillowDecodeMs": 2.05
+      },
+      "lossy": {
+        "bytes": 54814,
+        "medianPillowDecodeMs": 2.024
+      }
+    },
+    {
+      "id": "wands-13",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.14,
+      "lossless": {
+        "bytes": 192094,
+        "medianPillowDecodeMs": 1.941
+      },
+      "lossy": {
+        "bytes": 58358,
+        "medianPillowDecodeMs": 2.192
+      }
+    },
+    {
+      "id": "wands-14",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.35,
+      "lossless": {
+        "bytes": 202834,
+        "medianPillowDecodeMs": 2.111
+      },
+      "lossy": {
+        "bytes": 59154,
+        "medianPillowDecodeMs": 2.208
+      }
+    },
+    {
+      "id": "cups-01",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 40.15,
+      "lossless": {
+        "bytes": 145954,
+        "medianPillowDecodeMs": 1.784
+      },
+      "lossy": {
+        "bytes": 45932,
+        "medianPillowDecodeMs": 1.737
+      }
+    },
+    {
+      "id": "cups-02",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.6,
+      "lossless": {
+        "bytes": 175596,
+        "medianPillowDecodeMs": 1.918
+      },
+      "lossy": {
+        "bytes": 33230,
+        "medianPillowDecodeMs": 1.422
+      }
+    },
+    {
+      "id": "cups-03",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.56,
+      "lossless": {
+        "bytes": 186442,
+        "medianPillowDecodeMs": 1.99
+      },
+      "lossy": {
+        "bytes": 48642,
+        "medianPillowDecodeMs": 1.864
+      }
+    },
+    {
+      "id": "cups-04",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 42.16,
+      "lossless": {
+        "bytes": 159516,
+        "medianPillowDecodeMs": 1.751
+      },
+      "lossy": {
+        "bytes": 26948,
+        "medianPillowDecodeMs": 1.241
+      }
+    },
+    {
+      "id": "cups-05",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 44.11,
+      "lossless": {
+        "bytes": 104644,
+        "medianPillowDecodeMs": 1.38
+      },
+      "lossy": {
+        "bytes": 18292,
+        "medianPillowDecodeMs": 0.89
+      }
+    },
+    {
+      "id": "cups-06",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.36,
+      "lossless": {
+        "bytes": 215652,
+        "medianPillowDecodeMs": 2.021
+      },
+      "lossy": {
+        "bytes": 68862,
+        "medianPillowDecodeMs": 2.546
+      }
+    },
+    {
+      "id": "cups-07",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.35,
+      "lossless": {
+        "bytes": 167338,
+        "medianPillowDecodeMs": 1.803
+      },
+      "lossy": {
+        "bytes": 49650,
+        "medianPillowDecodeMs": 1.903
+      }
+    },
+    {
+      "id": "cups-08",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 42.7,
+      "lossless": {
+        "bytes": 144452,
+        "medianPillowDecodeMs": 1.609
+      },
+      "lossy": {
+        "bytes": 25480,
+        "medianPillowDecodeMs": 1.109
+      }
+    },
+    {
+      "id": "cups-09",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.87,
+      "lossless": {
+        "bytes": 160028,
+        "medianPillowDecodeMs": 1.815
+      },
+      "lossy": {
+        "bytes": 45070,
+        "medianPillowDecodeMs": 1.725
+      }
+    },
+    {
+      "id": "cups-10",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.01,
+      "lossless": {
+        "bytes": 191298,
+        "medianPillowDecodeMs": 2.001
+      },
+      "lossy": {
+        "bytes": 53028,
+        "medianPillowDecodeMs": 1.982
+      }
+    },
+    {
+      "id": "cups-11",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.93,
+      "lossless": {
+        "bytes": 149806,
+        "medianPillowDecodeMs": 1.64
+      },
+      "lossy": {
+        "bytes": 45166,
+        "medianPillowDecodeMs": 1.723
+      }
+    },
+    {
+      "id": "cups-12",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.83,
+      "lossless": {
+        "bytes": 158602,
+        "medianPillowDecodeMs": 1.664
+      },
+      "lossy": {
+        "bytes": 45176,
+        "medianPillowDecodeMs": 1.707
+      }
+    },
+    {
+      "id": "cups-13",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.6,
+      "lossless": {
+        "bytes": 161176,
+        "medianPillowDecodeMs": 1.836
+      },
+      "lossy": {
+        "bytes": 46946,
+        "medianPillowDecodeMs": 1.788
+      }
+    },
+    {
+      "id": "cups-14",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.86,
+      "lossless": {
+        "bytes": 154422,
+        "medianPillowDecodeMs": 1.649
+      },
+      "lossy": {
+        "bytes": 46704,
+        "medianPillowDecodeMs": 1.749
+      }
+    },
+    {
+      "id": "pentacles-01",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 40.97,
+      "lossless": {
+        "bytes": 1503448,
+        "medianPillowDecodeMs": 17.518
+      },
+      "lossy": {
+        "bytes": 408228,
+        "medianPillowDecodeMs": 16.545
+      }
+    },
+    {
+      "id": "pentacles-02",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 42.91,
+      "lossless": {
+        "bytes": 1060340,
+        "medianPillowDecodeMs": 17.151
+      },
+      "lossy": {
+        "bytes": 154586,
+        "medianPillowDecodeMs": 8.206
+      }
+    },
+    {
+      "id": "pentacles-03",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.84,
+      "lossless": {
+        "bytes": 154128,
+        "medianPillowDecodeMs": 1.559
+      },
+      "lossy": {
+        "bytes": 55638,
+        "medianPillowDecodeMs": 2.095
+      }
+    },
+    {
+      "id": "pentacles-04",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 43.81,
+      "lossless": {
+        "bytes": 153468,
+        "medianPillowDecodeMs": 1.687
+      },
+      "lossy": {
+        "bytes": 24572,
+        "medianPillowDecodeMs": 1.126
+      }
+    },
+    {
+      "id": "pentacles-05",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.1,
+      "lossless": {
+        "bytes": 184484,
+        "medianPillowDecodeMs": 1.925
+      },
+      "lossy": {
+        "bytes": 65662,
+        "medianPillowDecodeMs": 2.404
+      }
+    },
+    {
+      "id": "pentacles-06",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.52,
+      "lossless": {
+        "bytes": 159034,
+        "medianPillowDecodeMs": 1.904
+      },
+      "lossy": {
+        "bytes": 43122,
+        "medianPillowDecodeMs": 1.743
+      }
+    },
+    {
+      "id": "pentacles-07",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.4,
+      "lossless": {
+        "bytes": 178442,
+        "medianPillowDecodeMs": 1.805
+      },
+      "lossy": {
+        "bytes": 34458,
+        "medianPillowDecodeMs": 1.51
+      }
+    },
+    {
+      "id": "pentacles-08",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 42.55,
+      "lossless": {
+        "bytes": 161248,
+        "medianPillowDecodeMs": 1.779
+      },
+      "lossy": {
+        "bytes": 28290,
+        "medianPillowDecodeMs": 1.291
+      }
+    },
+    {
+      "id": "pentacles-09",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.16,
+      "lossless": {
+        "bytes": 189480,
+        "medianPillowDecodeMs": 1.974
+      },
+      "lossy": {
+        "bytes": 46990,
+        "medianPillowDecodeMs": 1.792
+      }
+    },
+    {
+      "id": "pentacles-10",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.13,
+      "lossless": {
+        "bytes": 208878,
+        "medianPillowDecodeMs": 2.116
+      },
+      "lossy": {
+        "bytes": 60032,
+        "medianPillowDecodeMs": 2.232
+      }
+    },
+    {
+      "id": "pentacles-11",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 42.59,
+      "lossless": {
+        "bytes": 136808,
+        "medianPillowDecodeMs": 1.678
+      },
+      "lossy": {
+        "bytes": 25920,
+        "medianPillowDecodeMs": 1.117
+      }
+    },
+    {
+      "id": "pentacles-12",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 41.9,
+      "lossless": {
+        "bytes": 152480,
+        "medianPillowDecodeMs": 1.675
+      },
+      "lossy": {
+        "bytes": 27148,
+        "medianPillowDecodeMs": 1.194
+      }
+    },
+    {
+      "id": "pentacles-13",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 38.16,
+      "lossless": {
+        "bytes": 217286,
+        "medianPillowDecodeMs": 2.144
+      },
+      "lossy": {
+        "bytes": 62498,
+        "medianPillowDecodeMs": 2.328
+      }
+    },
+    {
+      "id": "pentacles-14",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 39.0,
+      "lossless": {
+        "bytes": 179728,
+        "medianPillowDecodeMs": 1.824
+      },
+      "lossy": {
+        "bytes": 53546,
+        "medianPillowDecodeMs": 2.017
+      }
+    },
+    {
+      "id": "background",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 40.31,
+      "lossless": {
+        "bytes": 537968,
+        "medianPillowDecodeMs": 4.958
+      },
+      "lossy": {
+        "bytes": 253368,
+        "medianPillowDecodeMs": 9.537
+      }
+    },
+    {
+      "id": "card-back",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 36.17,
+      "lossless": {
+        "bytes": 3285584,
+        "medianPillowDecodeMs": 24.503
+      },
+      "lossy": {
+        "bytes": 651024,
+        "medianPillowDecodeMs": 25.666
+      }
+    },
+    {
+      "id": "reading-decoration",
+      "comparison": "native RGB vs Q88 at detail dimensions; resized originals for >1200px",
+      "psnrDb": 21.04,
+      "lossless": {
+        "bytes": 2301944,
+        "medianPillowDecodeMs": 28.104
+      },
+      "lossy": {
+        "bytes": 775478,
+        "medianPillowDecodeMs": 23.782
+      }
+    }
+  ]
+}

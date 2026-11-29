@@ -1,7 +1,7 @@
 # Tarot — durable engineering instructions
 
 ## Scope and authority
-Read docs/MASTER_PROMPT.txt (unaltered Owner brief), docs/DECISIONS.md and docs/ROADMAP.md before work. Owner instructions override this file. Current stage: M0 implemented, pending Owner approval. Do not enter M1–M8 without explicit approval. Do not treat a passing integrity test as milestone or visual approval.
+Read docs/MASTER_PROMPT.txt (unaltered Owner brief), docs/DECISIONS.md and docs/ROADMAP.md before work. Owner instructions override this file. Current authorization: Owner conditionally approved M0; execute M0.1 remediation first, then M1.1 only after functional gate passes without further approval. If M0.1 remains blocking, stop and report. M1.2–M8 are NOT authorized. Read docs/M0_CONDITIONAL_APPROVAL_M1_LAB.txt. Do not treat a passing integrity test as milestone or visual approval.
 
 ## Isolation
 Only modify this independent repository /Users/mingyi/Projects/tarot. Never modify sibling snowmate, vibelearning-ai or other projects. Independent Git, dependencies, environment, server and deployment. No remote repository, public deployment or paid API calls without separate Owner authorization. No secrets in source or browser bundles. Do not use any sibling node_modules, virtualenv, browser installation or assets.

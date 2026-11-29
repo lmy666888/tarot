@@ -1,0 +1,19 @@
+npm notice run tarot@0.0.0 test
+npm notice run .venv/bin/python -m unittest discover -s tests -v
+test_actual_assets (test_assets.AssetTests.test_actual_assets) ... ok
+test_duplicate_bytes (test_assets.AssetTests.test_duplicate_bytes) ... ok
+test_duplicate_id (test_assets.AssetTests.test_duplicate_id) ... ok
+test_license_gate (test_assets.AssetTests.test_license_gate) ... ok
+test_missing_card (test_assets.AssetTests.test_missing_card) ... ok
+test_missing_file (test_assets.AssetTests.test_missing_file) ... ok
+test_unreviewed (test_assets.AssetTests.test_unreviewed) ... ok
+test_wrong_suit (test_assets.AssetTests.test_wrong_suit) ... ok
+test_all_assets_and_sizes (test_variants.VariantTests.test_all_assets_and_sizes) ... ok
+test_license_separation_and_no_distribution (test_variants.VariantTests.test_license_separation_and_no_distribution) ... ok
+test_low_native_count (test_variants.VariantTests.test_low_native_count) ... ok
+test_original_source_unchanged (test_variants.VariantTests.test_original_source_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 4.173s
+
+OK
