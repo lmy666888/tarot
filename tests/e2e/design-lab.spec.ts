@@ -1,7 +1,7 @@
 import {test,expect,type Page} from '@playwright/test';
 import {mkdir,writeFile} from 'node:fs/promises';
 import {viewports,metrics} from './helpers/viewport';
-const evidence='docs/evidence/mvp/lab-regression';
+const evidence='docs/evidence/static-silver/lab-regression';
 const diag=async(page:Page)=>JSON.parse(await page.locator('main.design-lab:visible #current-diagnostics').textContent()??'{}');
 const config=async(page:Page)=>JSON.parse(await page.locator('main.design-lab:visible #current-configuration').textContent()??'{}');
 async function ready(page:Page){await page.goto('/design-lab');await expect(page.locator('#current-diagnostics')).toHaveCount(1);await expect.poll(async()=>(await diag(page)).backend).not.toBe('Initializing');await expect(page.getByTestId('atmosphere')).toBeVisible()}

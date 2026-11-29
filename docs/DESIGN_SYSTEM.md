@@ -1,3 +1,5 @@
+> Active branch: `design/static-silver` uses the supplied static damask and silver-gray theme; see [STATIC_SILVER.md](STATIC_SILVER.md). The astral gold implementation described below remains intact on `main`. Reading functionality is unchanged.
+
 # Gilded Astral Gothic — implemented system
 
 Midnight ink, antique gold, ivory parchment, celestial geometry and illuminated manuscript structure. CSS tokens and actual component rules live in `src/app/product.css`; the full layered atmosphere is exact `config/owner-atmosphere-v1.json`. Original gray damask, ivory floral card back and reading decoration are retained as supplied.

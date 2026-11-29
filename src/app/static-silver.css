@@ -1,0 +1,63 @@
+/* Branch-specific silver manuscript theme. Original image files are unchanged. */
+:root{--silver-ink:#414850;--silver-muted:#5b646e;--silver-line:#737e8b66;--color-text-primary:#414850;--color-text-secondary:#5b646e;--color-text-muted:#66717b;--color-antique-gold:#7b8592;--color-bright-gold:#454e5a;--product-border:#737e8b66}
+html,body{background:#c4c6c5}
+.product-shell{color:var(--silver-ink)}
+.product-world.static-world{background:#c4c6c5 url('/assets/backgrounds/background.webp') center center/cover no-repeat}
+.product-shell :is(h1,h2,h3,p,span,label,small,legend,figcaption,summary,li,a,button,select,input,textarea,strong){color:var(--silver-ink)!important}
+.product-shell :is(.overline,.hero-caption,.subtle-text,.page-intro,.question-meta,.result-meta,.interpretation-note,.history-card-names){color:var(--silver-muted)!important}
+.product-shell :is(a,button,input,select,textarea,summary):focus-visible{outline-color:#485564}
+.product-header{border-color:var(--silver-line);background:linear-gradient(180deg,#edf0ed88,#edf0ed22);box-shadow:0 10px 36px #fff1}
+.brand-lockup,.hero-brand{text-shadow:0 1px 0 #ffffffe0!important}
+.product-header nav a[aria-current=page]:after,.ornate-divider span{background:linear-gradient(90deg,transparent,#66738099,transparent)}
+.hero-deck .hero-card-center{animation:none;transform:translateY(-20px) rotateY(-5deg) rotateX(3deg)}
+.hero-orbit{border-color:#69788755;box-shadow:none}
+.hero-copy>p{text-shadow:0 1px 1px #fff9}
+.card-edge{border-color:#7b838c;background:linear-gradient(118deg,#777f88,#d5d8da 13%,#f5f5f2 16%,#8c9299 18%,#8a9198 80%,#c5cbd0 86%,#f0f0ec 88%,#7b838b);box-shadow:0 2px 0 #bcc2c7,0 4px 0 #6e747b,0 6px 0 #c3c6c8,0 8px 0 #72767b,inset 0 0 0 2px #b3b8bc}
+.material-sheen{border-color:#eef1f344;background:linear-gradient(120deg,transparent 25%,#ffffff12 42%,transparent 60%)}
+.tarot-material{filter:drop-shadow(0 15px 22px #29344033)}
+.gothic-button{background:linear-gradient(135deg,#f2f3f0dd,#d8dee1dd 55%,#e8ecebdd)!important;border-color:#77838f!important;box-shadow:inset 0 0 0 3px #f2f3f080,inset 0 0 0 4px #8c969d66,0 5px 18px #30394522}
+.gothic-button.secondary{background:#e5e9e4c9!important}
+.gothic-button:hover{border-color:#434f5c!important;box-shadow:inset 0 0 0 3px #f2f3f080,inset 0 0 0 4px #6d788366,0 7px 24px #30394533}
+.product-shell button:hover{background-color:#eef1ef99}
+.gold-border,.reading-panel{border-color:var(--silver-line);background:linear-gradient(120deg,#f0f1eefa,#e0e5e2ed);box-shadow:inset 0 0 0 4px #fafbf344,0 18px 45px #30394516}
+.manuscript-edge{opacity:.95;width:100px;background-size:100px auto;mask-image:linear-gradient(90deg,#000 72%,transparent)}
+.reading-panel-content{padding-left:118px}
+.gateway-entry{border-color:var(--silver-line);background:linear-gradient(90deg,#eef0edbf,#e4e8e02b)}
+.gateway-entry:hover{background:#f3f4f0bb}
+.product-shell :is(.spread-choice,.history-entry,.library-image,.library-card,.settings-row,.position-reading,.knowledge-section,.history-toolbar,.knowledge-navigation,.detail-navigation,.result-actions,.spread-stories details){border-color:var(--silver-line)}
+.spread-choice{background:#e8ece5b8;box-shadow:inset 0 0 0 3px #f5f6ed66}
+.spread-choice.selected{background:#f2f4edf2;border-color:#586779;box-shadow:inset 0 0 0 3px #d4dce188}
+.product-shell :is(textarea,input[type=search],select){background:#f3f5eeeb;color:var(--silver-ink);border-color:#7b879477}
+.product-shell :is(textarea,input)::placeholder{color:#69727c!important;opacity:1}
+.question-examples button,.keyword-list span,.library-filters button{background:#edf0e9d9;border-color:#86909b66}
+.library-filters button[aria-pressed=true]{background:#f8f9f1;border-color:#4b5b6d}
+.library-image{background:#eef0e9cc;box-shadow:0 10px 25px #25354525}
+.history-entry{background:#e9ece4d9}
+.product-footer{border-color:var(--silver-line);background:#e8ece3a6}
+.product-notice{--silver-ink:#414850;background:#f0f3edfa;border-color:#788896;box-shadow:0 10px 35px #27384922}
+.resume-banner,.daily-note,.image-error{background:#eff2e8d9;border-color:#7b879477}
+.settings-row input[type=checkbox],.spread-choice input{accent-color:#64768a}
+.stacked-deck>i{background:#e1e5df;border-color:#858d96;box-shadow:0 7px 20px #27384922}
+.deck-card{border-color:#8a939d;box-shadow:0 5px 16px #29394944;background:#e3e5df}
+.deck-gilt{border-color:#a8b2bc;box-shadow:inset 0 0 0 1px #e9edf2aa}
+.deck-index,.chosen-seal{background:#eef2ecee;border-color:#7c8996}
+.product-modal-backdrop{background:#46515f99;backdrop-filter:blur(5px)}
+.product-modal{background:#e8ede4;border-color:#7b8997;box-shadow:inset 0 0 0 5px #f3f5ee66,0 30px 100px #26364655}
+.product-modal .tarot-material{filter:drop-shadow(0 12px 20px #28374433)}
+.revelation-overlay{--silver-ink:#e0e4e8;--silver-muted:#c0cad2;background:#222b36db}
+.revelation-caption h2{text-shadow:0 2px 18px #070b1188}
+.reveal-skip{background:#313e4be8;border-color:#b2bdc688!important}
+.reveal-skip:hover{background:#465563!important}
+.reveal-metal{border-color:#d9e0e5;box-shadow:0 0 0 2px #7d8c99,0 18px 38px #15233766}
+.shuffle-light{background:radial-gradient(ellipse,#c8d4e25c,transparent 65%)}
+.shuffle-card{border-color:#929da7;box-shadow:0 10px 25px #24334133}
+@media(max-width:800px){.product-header nav.open{background:#e8ece4f7;border-color:#83909b;box-shadow:0 18px 40px #293a4b33}.reading-panel-content{padding-left:90px}.manuscript-edge{width:76px;background-size:76px auto}}
+@media(max-width:480px){.reading-panel-content{padding-left:56px}.manuscript-edge{width:45px;background-size:58px auto;left:2px}}
+
+.revelation-focus{background:#192531e8}
+.static-world:after{content:'';position:absolute;inset:0;background:#f4f5f029}
+.hero-deck{overflow:visible}
+.hero-orbit{display:none}
+.hero-deck-note{top:calc(100% + 18px);bottom:auto;width:100%;text-align:center;font-size:14px;font-style:normal}
+@media(max-width:480px){.hero-deck-note{font-size:12px;top:calc(100% + 12px)}}
+.product-shell .illuminated-initial:first-letter{color:#7c8793!important;text-shadow:1px 1px #f7f9f0;border-color:#8190a077}

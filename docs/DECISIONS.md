@@ -26,3 +26,7 @@ D019 M1.1 stops for Owner review; keep preview loopback service running per late
 
 ## v3 implemented decisions — 2026-11-28
 Owner v3 supersedes previous internal approval stops. Product is the primary delivery, laboratory preserved. Exact Owner config is a checked-in production constant. Use WebCrypto fixed hidden deck, native guarded reducer and versioned localStorage; dynamically loaded local symbolic provider generates both languages from actual results. No paid AI or semantic-comprehension claim. Official OFL fonts are self-hosted. CSS3D/shared five-element effects reuse supplied art; no generative replacements. Body portals prevent transformed-layout clipping of reveal/dialogs. Browser snapshots are actual running pages; video is continuous Playwright capture. All public release gates for supplied-art licensing remain in force.
+
+
+## Owner static silver branch request
+Back up the completed MVP in private GitHub repository lmy666888/tarot; keep main at 0c3edc8. Implement design/static-silver as a separate alternative: original static damask, silver-gray ink, original back and stronger reading ornament. Remove product background renderer rather than running a paused renderer. Preserve core logic, image bytes, fonts, all reading features, and independent lab. No public deployment.

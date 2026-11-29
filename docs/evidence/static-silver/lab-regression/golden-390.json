@@ -1,0 +1,110 @@
+{
+  "viewport": {
+    "requested": {
+      "width": 390,
+      "height": 844
+    },
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "clientWidth": 390,
+    "clientHeight": 844,
+    "dpr": 1,
+    "visualViewport": {
+      "width": 390,
+      "height": 844,
+      "scale": 1
+    },
+    "screenshot": {
+      "pixelWidth": 390,
+      "pixelHeight": 844
+    }
+  },
+  "diagnostics": {
+    "fps": 60,
+    "frameTime": 16.67,
+    "stars": 27,
+    "dust": 34,
+    "particles": 61,
+    "backend": "WebGL 1 · FBM fields",
+    "dpr": 1,
+    "renderDpr": 1,
+    "width": 390,
+    "height": 690,
+    "status": "Running",
+    "frames": 287
+  },
+  "config": {
+    "version": 1,
+    "preset": "golden",
+    "config": {
+      "background": {
+        "enabled": true,
+        "opacity": 0.78,
+        "scale": 1,
+        "positionX": 50,
+        "positionY": 50,
+        "brightness": 0.32,
+        "contrast": 1.48
+      },
+      "depth": {
+        "enabled": true,
+        "intensity": 0.3
+      },
+      "darkMatter": {
+        "enabled": true,
+        "density": 0.58,
+        "opacity": 0.64,
+        "flowSpeed": 0.16,
+        "spatialScale": 2.1,
+        "turbulence": 0.65,
+        "color": "#18130f"
+      },
+      "nebula": {
+        "enabled": true,
+        "opacity": 0.26,
+        "intensity": 0.7,
+        "motionSpeed": 0.12,
+        "color": "#624b28"
+      },
+      "starfield": {
+        "enabled": true,
+        "count": 70,
+        "size": 0.8,
+        "brightness": 0.65,
+        "twinkle": 0.2
+      },
+      "goldenDust": {
+        "enabled": true,
+        "count": 90,
+        "size": 1.1,
+        "speed": 0.22,
+        "glow": 0.8,
+        "depthVariation": 0.8
+      },
+      "geometry": {
+        "enabled": true,
+        "scale": 0.94,
+        "opacity": 0.57,
+        "rotationSpeed": 0.12,
+        "lineBrightness": 1.15
+      },
+      "parallax": {
+        "enabled": true,
+        "strength": 10,
+        "smoothing": 0.07,
+        "depthIntensity": 0.8
+      },
+      "lighting": {
+        "enabled": true,
+        "ambient": 0.95,
+        "goldGlow": 0.34,
+        "contrast": 1.1,
+        "shadow": 0.35
+      },
+      "vignette": {
+        "enabled": true,
+        "intensity": 0.65
+      }
+    }
+  }
+}

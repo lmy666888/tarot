@@ -1,0 +1,33 @@
+npm notice run tarot@0.0.0 test:config
+npm notice run node --test tests/unit/*.test.ts
+(node:17043) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/mingyi/Projects/tarot/tests/unit/config.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/mingyi/Projects/tarot/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ all presets validate and JSON round trip retains values (1.173958ms)
+✔ reject invalid JSON schema versions, ranges, types, colors and unknown parameters (0.269416ms)
+✔ configuration must be complete and stays detached from source (0.095375ms)
+✔ mobile and reduced motion budgets are explicit and bounded (0.075875ms)
+(node:17044) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/mingyi/Projects/tarot/tests/unit/tarot.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/mingyi/Projects/tarot/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ knowledge covers exact78, manifest mapping, real resources, complete distinct bilingual meanings (7.681792ms)
+✔ owner atmosphere is exact, versioned and distinct from lab drafts (0.116875ms)
+✔ bounded crypto adapter rejects modulo tail and invalid bounds (0.126833ms)
+✔ Fisher–Yates has78 unique cards and reproducible independent orientation decisions (0.22375ms)
+✔ selection binds fixed deck position77, guards repeats and enforces spread capacity (1.816625ms)
+✔ legal state sequence, skip equivalence, cancel and recovery preserve actual selected cards (0.163708ms)
+✔ all six spreads complete with correct positions without an API key (1.097333ms)
+✔ interpretation uses real orientation/category/position and rejects incomplete or wrong positions (0.215959ms)
+✔ versioned history/favorites/preferences round trip, damaged and unsupported data stay untouched (1.084334ms)
+✔ quota/access failures return a failure rather than claiming a durable save (0.120792ms)
+✔ local calendar key is stable within the same date and changes at midnight (0.046917ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 75.167417

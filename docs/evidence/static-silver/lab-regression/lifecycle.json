@@ -1,0 +1,8 @@
+{
+  "method": "Instrumented pending rAF across three navigation/unmount/remount cycles, not a heap leak proof",
+  "counts": [
+    1,
+    1,
+    1
+  ]
+}

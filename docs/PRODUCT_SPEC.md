@@ -1,3 +1,5 @@
+> Active branch: `design/static-silver` uses the supplied static damask and silver-gray theme; see [STATIC_SILVER.md](STATIC_SILVER.md). The astral gold implementation described below remains intact on `main`. Reading functionality is unchanged.
+
 # Implemented product — v3 MVP
 
 The primary experience is Home → reading type and optional question → intention → shuffle → choose hidden cards → reveal → local interpretation → explicit save → history. Six structured spreads: single; past/present/possible direction; situation/challenge/advice; love; career; stable daily tarot. Three-card spreads use distinct position meanings and holistic synthesis. Free-text questions remain local intentions; only unambiguous category keywords affect general readings.

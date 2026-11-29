@@ -1,0 +1,33 @@
+npm notice run tarot@0.0.0 build
+npm notice run next build
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 11ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 89ms
+  Running TypeScript ...
+  Finished TypeScript in 611ms ...
+  Collecting page data using 13 workers ...
+  Generating static pages using 13 workers (0/89) ...
+  Generating static pages using 13 workers (22/89)
+  Generating static pages using 13 workers (44/89)
+  Generating static pages using 13 workers (66/89)
+✓ Generating static pages using 13 workers (89/89) in 253ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /design-lab
+├ ○ /encyclopedia
+├ ƒ /encyclopedia/[id]
+├ ○ /favorites
+├ ○ /history
+├ ○ /reading
+├ ƒ /reading/result
+├ ○ /reading/session
+└ ○ /settings
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand

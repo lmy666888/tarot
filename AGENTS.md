@@ -1,5 +1,8 @@
 # Tarot — durable engineering instructions
 
+## Active branch directive
+Owner explicitly authorized GitHub push and a separate static silver design branch. `main` preserves the complete astral gold MVP at 0c3edc83ba3f40c354ff8997eb9370e685c83e52. Repository is private lmy666888/tarot. On design/static-silver, use the supplied original damask as a static background, silver-gray text and the original back/reading ornament. Do not mount the product AtmosphereEngine. Preserve all reading functions, card art, source assets and the independent Design Lab. This branch directive overrides the older product atmosphere/art constraints below; it does not authorize public deployment.
+
 ## Scope and authority
 The latest Owner Directive docs/MVP_MASTER_V3.txt overrides previous milestone order and per-stage approval stops. Complete the entire functional MVP continuously: product pages, 78-card bilingual knowledge, local interpretation, secure drawing, state/persistence, shuffle/reveal/VFX, encyclopedia, history, favorites, settings, responsive/accessibility/performance tests. Preserve M0–M1.1 history and working code. No approval between internal steps. Separately authorize actual costs/paid AI, public deployment, remote repo, commercial release, unknown-license new external assets, other-project changes, destructive work or a major unsafe blocker. Default product atmosphere is exact docs/config/owner-atmosphere-v1.json, separate from lab drafts. Keep service local127.0.0.1:4317 for handoff. Final style is Gilded Astral Gothic; The Arcana is provisional configured branding.
 

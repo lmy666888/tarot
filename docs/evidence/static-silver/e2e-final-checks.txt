@@ -1,0 +1,12 @@
+npm notice run tarot@0.0.0 test:e2e
+npm notice run PLAYWRIGHT_BROWSERS_PATH=.local/browsers playwright test --grep silver branch|all78 library|static original background --reporter=list
+
+Running 3 tests using 1 worker
+
+(node:17618) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/mvp.spec.ts:23:1 › all78 library, bilingual keyword search, detail, independent knowledge switch, favorites persist and delete confirms (3.4s)
+  ✓  2 tests/e2e/mvp.spec.ts:39:1 › static original background ignores lab drafts, settings persist, reduced motion and no-WebGL reading work (1.4s)
+  ✓  3 tests/e2e/static-silver.spec.ts:2:1 › silver branch uses one original static background and neutral text while source art keeps its colors (1.1s)
+
+  3 passed (6.3s)

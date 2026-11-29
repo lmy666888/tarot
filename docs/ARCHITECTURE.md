@@ -1,3 +1,5 @@
+> Active branch: `design/static-silver` uses the supplied static damask and silver-gray theme; see [STATIC_SILVER.md](STATIC_SILVER.md). The astral gold implementation described below remains intact on `main`. Reading functionality is unchanged.
+
 # Current architecture
 
 Next16 App Router, React19 and TypeScript6; local Node24. Root ProductProvider owns versioned store and ProductShell owns one persistent atmosphere instance across client navigation. Route pages compose product components; Design Lab retains its own shell/controls and /audit.html remains a static integrity viewer. No server API, database or secret is used.
